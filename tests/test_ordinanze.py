@@ -59,7 +59,7 @@ Copia del presente atto è pubblicata all'Albo Pretorio dal 20/10/2026 al 04/11/
         routes = json.loads((ROOT / "data/network_data.json").read_text())["features"]
         expected = {f["id"] for f in routes if (f["properties"].get("cantiere") or {}).get("id_ordinanza") ==
                     "PM-COLLE-ORD-118-2026"}
-        self.assertEqual(len(expected), 4)
+        self.assertEqual(len(expected), 6)
         self.assertEqual(set(by_id["PM-COLLE-ORD-118-2026"]["localizzazione"]["matched_feature_ids"]), expected)
         concession = by_id["CONCESSIONE_SUOLO-COLLE-86-2026"]
         self.assertEqual(concession["occupazione"], {"superficie_mq": 60, "giorni": 19})

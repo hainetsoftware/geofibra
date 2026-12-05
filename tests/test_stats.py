@@ -287,6 +287,65 @@ class TestSnapshot8Survey(unittest.TestCase):
         self.assertEqual(read("public/data/network_data.json"), read("data/network_data.json"))
 
 
+class TestSnapshot9Survey(unittest.TestCase):
+    def test_snapshot9_vicarello_cantiere2_and_wholesale(self):
+        from kml_to_geojson import parse_kml
+
+        previous = {f["id"]: f for f in parse_kml(p(snapshot_kml_path(8)))["features"]}
+        current = parse_kml(p(snapshot_kml_path(9)))
+        features = {f["id"]: f for f in current["features"]}
+
+        self.assertEqual(len(features), 96)
+        self.assertEqual(len(features.keys() - previous.keys()), 19)
+        self.assertEqual(previous.keys() - features.keys(), set())
+
+        # Vicarello 17 new features
+        vicarello_added = {
+            i for i in (features.keys() - previous.keys())
+            if features[i]["properties"]["frazione"] == "Vicarello"
+        }
+        self.assertEqual(len(vicarello_added), 17)
+        self.assertEqual(
+            {i for i in vicarello_added if features[i]["properties"]["category"] == "internal_backbone_prep"},
+            {"0EE86AF60F437763D920", "0EE9DE3BB143776E85EB"},
+        )
+        self.assertEqual(
+            sum(1 for i in vicarello_added if features[i]["properties"]["category"] == "pte_drop"), 7
+        )
+        self.assertEqual(
+            sum(1 for i in vicarello_added if features[i]["properties"]["category"] == "legacy_manhole"), 6
+        )
+        self.assertEqual(
+            {i for i in vicarello_added if features[i]["properties"]["category"] == "materials_depot"},
+            {"074AC561CE43777818A4", "08FD5A6F0D4377787C4F"},
+        )
+
+        # C [14] ARLO
+        cabinet = features["0667475FB04339508B70"]["properties"]
+        self.assertEqual(cabinet["name"], "C [14] ARLO")
+        self.assertEqual(cabinet["wholesale"]["element_id"], "LIVOITA0062")
+        self.assertEqual(cabinet["wholesale_binding"], "verified")
+
+        # Collesalvetti Cantiere 2
+        for i in ("031048DE5942FB3FB694", "0AFA98819242FB416540", "00FDE72DB8435E807A3F", "070431457A435E825D6A"):
+            props = features[i]["properties"]
+            self.assertEqual((props["frazione"], props["status"], props["civil_status"]),
+                             ("Collesalvetti", "completato", "civil_works_done"))
+        self.assertEqual(features["044555C2D642FB404208"]["properties"]["cantiere"]["stato_base"], "staged_for_digging")
+
+        # Cantiere 1 SIP reuse transitions
+        self.assertEqual(features["0C11108026419D776229"]["properties"]["status"], "completato")
+        for i in ("099D51459541BFC79191", "0B6DD449B041BFC99520"):
+            self.assertEqual(features[i]["properties"]["status"], "probable_sip_reuse_done")
+
+        # Wholesale LIVOITA0064
+        wholesale = current["metadata"]["wholesale_records"]
+        self.assertIn("LIVOITA0064", wholesale)
+        self.assertEqual((wholesale["LIVOITA0064"]["acl"], wholesale["LIVOITA0064"]["availability_date"]),
+                         ("58601M", "2026-11-23"))
+        self.assertEqual(read("public/data/network_data.json"), read("data/network_data.json"))
+
+
 class TestSnapshot7ExecutiveDesign(unittest.TestCase):
     def test_collesalvetti_staging_is_scoped_to_four_routes(self):
         from kml_to_geojson import CANTIERE_2_SURVEY, parse_kml

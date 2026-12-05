@@ -1,13 +1,13 @@
 ---
 title: "La Rete FTTH nel Comune di Collesalvetti"
-summary: "Analisi tecnica e geospaziale della rete in fibra ottica nel Comune di Collesalvetti (LI): dati quantitativi certificati da Snapshot 8 (77 feature, 24,673 km), distribuzione per frazione, censimento apparati e registro delle ordinanze comunali con riscontri di campo al 20 novembre 2026."
+summary: "Analisi tecnica e geospaziale della rete in fibra ottica nel Comune di Collesalvetti (LI): dati quantitativi certificati da Snapshot 9 (96 feature, 25,275 km), distribuzione per frazione, censimento apparati e registro delle ordinanze comunali con riscontri di campo al 4–5 dicembre 2026."
 updated: "2026-11-20"
 sources:
   - id: "snapshot8-kml"
     title: "Rilievo Geospaziale Indipendente: Snapshot 8 (20/11/2026)"
     url: "data/kml_snapshots/FTTH%20Collesalvetti_snapshot8.kml"
     type: "dati"
-    note: "Rilievo GIS di campo: 77 feature, 24,673 km di tracciato, 37 apparati nel territorio comunale (+1 esterno), 4 poligoni"
+    note: "Rilievo GIS di campo: 96 feature, 25,275 km di tracciato, 37 apparati nel territorio comunale (+1 esterno), 4 poligoni"
   - id: "ordinanze-collesalvetti"
     title: "Albo Pretorio del Comune di Collesalvetti: Ordinanze di Polizia Municipale n. 75, 95, 102/104, 105, 110, 111, 112 e 118/2026"
     url: "data/ordinanze.json"
@@ -32,21 +32,21 @@ Questa pagina offre un quadro oggettivo, verificabile e documentato dello stato 
 
 Lo **Snapshot 8** aggiunge il secondo ARLO del capoluogo e documenta il completamento di quattro tratte. Le geometrie delle tratte e dei poligoni sono le stesse dello Snapshot 7.
 
-| Parametro Rilevato | Snapshot 3 (04/10/2026) | Snapshot 4 (11/10/2026) | **Snapshot 8 (20/11/2026)** | Variazione rispetto a Snapshot 7 |
+| Parametro Rilevato | Snapshot 3 (04/10/2026) | Snapshot 4 (11/10/2026) | **Snapshot 9 (05/12/2026)** | Variazione rispetto a Snapshot 8 |
 |---|:---:|:---:|:---:|:---:|
-| **Totale Feature Geospaziali** | 63 | 68 | **77** | +1 |
-| **Elementi Puntuali (punti censiti)** | 34 | 37 | **40** | +1 |
-| **di cui Apparati (armadi e centrali, comune)** | 32 | 35 | **37** | +1 |
-| **Elementi Lineari (Tratte e Scavi)** | 25 | 27 | **33** | 0 |
+| **Totale Feature Geospaziali** | 63 | 68 | **96** | +19 |
+| **Elementi Puntuali (punti censiti)** | 34 | 37 | **48** | +8 |
+| **di cui Apparati (armadi e centrali, comune)** | 32 | 35 | **37** | 0 |
+| **Elementi Lineari (Tratte e Scavi)** | 25 | 27 | **44** | +11 |
 | **Elementi Areali (Poligoni)** | 4 | 4 | **4** | 0 |
-| **Chilometri Totali Tracciati** | 21,716 km | 21,778 km | **24,673 km** | 0,000 km |
+| **Chilometri Totali Tracciati** | 21,716 km | 21,778 km | **25,275 km** | +0,602 km |
 
 ---
 
 ## 2. Censimento Apparati sul Territorio
 
 <!-- AUTO-STATS:BEGIN equipment -->
-Apparato = punto di rete censito (armadio ARL/ARLO o centrale). Linee, poligoni e punti di infrastruttura non sono apparati. Dei 40 punti dello Snapshot, 38 sono apparati (37 nel territorio comunale + 1 esterno al Comune) e i restanti (2) sono esclusi dal conteggio.
+Apparato = punto di rete censito (armadio ARL/ARLO o centrale). Linee, poligoni e punti di infrastruttura non sono apparati. Dei 48 punti dello Snapshot, 38 sono apparati (37 nel territorio comunale + 1 esterno al Comune) e i restanti (10) sono esclusi dal conteggio.
 
 | Tipologia | Categoria GIS | Quantità | Note |
 |---|---|:---:|---|
@@ -57,8 +57,16 @@ Apparato = punto di rete censito (armadio ARL/ARLO o centrale). Linee, poligoni 
 | **Centrali di Frazione** | `centrale_frazione` | **6** | |
 | **Totale apparati sul territorio comunale** | | **37** | |
 | Apparati esterni al Comune (non inclusi nel totale): Centrale Feeder (Livorno Nord) | `centrale_feeder` | 1 | fuori dal territorio comunale |
+| Punti non-apparato (esclusi dal conteggio): Coppia di fibre | `materials_depot` | 1 | punto di infrastruttura, non apparato |
 | Punti non-apparato (esclusi dal conteggio): Coppie di corrugati scoperti | `infrastruttura` | 1 | punto di infrastruttura, non apparato |
 | Punti non-apparato (esclusi dal conteggio): Coppie di fibre | `materials_depot` | 1 | punto di infrastruttura, non apparato |
+| Punti non-apparato (esclusi dal conteggio): Coppie di fibre | `materials_depot` | 1 | punto di infrastruttura, non apparato |
+| Punti non-apparato (esclusi dal conteggio): Pozzetto SIP | `legacy_manhole` | 1 | punto di infrastruttura, non apparato |
+| Punti non-apparato (esclusi dal conteggio): Pozzetto SIP | `legacy_manhole` | 1 | punto di infrastruttura, non apparato |
+| Punti non-apparato (esclusi dal conteggio): Pozzetto SIP | `legacy_manhole` | 1 | punto di infrastruttura, non apparato |
+| Punti non-apparato (esclusi dal conteggio): Pozzetto SIP | `legacy_manhole` | 1 | punto di infrastruttura, non apparato |
+| Punti non-apparato (esclusi dal conteggio): Pozzetto SIP | `legacy_manhole` | 1 | punto di infrastruttura, non apparato |
+| Punti non-apparato (esclusi dal conteggio): Pozzetto Telecom | `legacy_manhole` | 1 | punto di infrastruttura, non apparato |
 <!-- AUTO-STATS:END equipment -->
 
 ---
@@ -70,15 +78,15 @@ La suddivisione chilometrica e infrastrutturale evidenzia l'avanzamento su **Sta
 <!-- AUTO-STATS:BEGIN frazioni -->
 | Frazione | Apparati | ARLO | ARL | Centrali | Tratte (km) | Quota % km |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Stagno** | 11 | 4 | 6 | 1 | 10,535 km | 42,7% |
-| **Collesalvetti** | 10 | 2 | 7 | 1 | 4,143 km | 16,8% |
-| **Vicarello** | 9 | 0 | 8 | 1 | 0,000 km | 0,0% |
+| **Stagno** | 11 | 4 | 6 | 1 | 10,535 km | 41,7% |
+| **Collesalvetti** | 10 | 2 | 7 | 1 | 4,233 km | 16,7% |
+| **Vicarello** | 9 | 0 | 8 | 1 | 0,512 km | 2,0% |
 | **Guasticce** | 4 | 0 | 3 | 1 | 0,000 km | 0,0% |
 | **Nugola** | 1 | 0 | 0 | 1 | 0,000 km | 0,0% |
 | **Parrana San Martino** | 1 | 0 | 0 | 1 | 0,000 km | 0,0% |
 | **Parrana San Giusto** | 1 | 0 | 0 | 1 | 0,000 km | 0,0% |
-| **Altro / non attribuito** | 0 | 0 | 0 | 0 | 9,995 km | 40,5% |
-| **Totale** | 37 | 6 | 24 | 7 | 24,673 km | 100,0% |
+| **Altro / non attribuito** | 0 | 0 | 0 | 0 | 9,995 km | 39,5% |
+| **Totale** | 37 | 6 | 24 | 7 | 25,275 km | 100,0% |
 
 *Gli apparati sono contati per frazione dal solo territorio comunale; i km delle tratte comprendono anche la dorsale INFRATEL BUL e le tratte senza frazione (`Altro`).*
 <!-- AUTO-STATS:END frazioni -->

@@ -4,6 +4,18 @@ Registro delle versioni dei dati cartografici della rete FTTH e cantieri nel Com
 
 ---
 
+## Snapshot 9 — Rilievo del 4–5 dicembre 2026
+- **File sorgente** `data/kml_snapshots/FTTH Collesalvetti_snapshot9.kml`.
+- **Feature totali censite:** **96** (48 punti, 44 linee, 4 poligoni) — +19 aggiunte, 7 modificate, 0 rimosse rispetto a Snapshot 8.
+- **Sviluppo lineare tracciato** **25,275 km** (+0,602 km netti da Vicarello Case Rosa e raccordi Cantiere 2 Collesalvetti).
+- **Apparati censiti (Snapshot 9):** **37** nel territorio comunale (24 ARL, 6 ARLO, 7 centrali) e un feeder esterno.
+- **Vicarello — Avvio cantiere FTTH ("Case Rosa", Via Giovanni Falcone).** Attivato il comparto di Vicarello con 17 nuovi elementi rilevati dal 2 dicembre 2026 via riuso di cavidotti e pozzetti SIP/Telecom esistenti senza scavi stradali: 2 dorsali interne (`0EE86AF60F437763D920`, `0EE9DE3BB143776E85EB`), 7 raccordi pozzetto–PTE, 6 pozzetti SIP/Telecom e 2 bobine di cavo (`074AC561CE43777818A4` Tecnikabel 144 fibre, `08FD5A6F0D4377787C4F` Prysmian 24 fibre).
+- **Collesalvetti Capoluogo — `C [14] ARLO` e Cantiere 2.** `0667475FB04339508B70` rinominato da `C [] ARLO` a `C [14] ARLO` (etichetta ufficiale 14 verificata il 27/11) e associato a `LIVOITA0062` (`58601M`, `ATTIVO` dal 09/11). Nel Cantiere 2 (Ord. P.M. 118/2026, scadenza 04/12): `031048DE5942FB3FB694` e `0AFA98819242FB416540` passano a `Cantiere 2 ESEGUITO`, aggiunti `00FDE72DB8435E807A3F` e `070431457A435E825D6A` (`Cantiere 2 ESEGUITO`), mentre `044555C2D642FB404208` resta `Cantiere 2 PROG. ESECUTIVA` con segni pre-scavo al 04/12.
+- **Collesalvetti Cantiere 1 — Riuso pozzetti SIP.** `0C11108026419D776229` passa a `Cantiere 1 ESEGUITO` (riuso pozzetti SIP preesistenti); `099D51459541BFC79191` e `0B6DD449B041BFC99520` passano a `Cantiere 1 ESEGUITO?` (`probable_sip_reuse_done`).
+- **Wholesale e audit pre-vendita (23/11 e 04/12).** Aggiunto `LIVOITA0064` (`58601M`, `ATTIVO` dal 23/11/2026) in `data/wholesale/ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261123.csv` (8 CRO totali attivi sul comune). Audit `fiberfinder.it` / `fibercop.com` del 04/12/2026 registrato in `data/commercial_availability.json`.
+
+---
+
 ## Snapshot 8 — Rilievo del 20 novembre 2026
 - **File sorgente** `data/kml_snapshots/FTTH Collesalvetti_snapshot8.kml`.
 - **Feature totali censite:** **77** (40 punti, 33 linee, 4 poligoni)

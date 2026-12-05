@@ -15,18 +15,34 @@ import re
 import math
 import os
 
-SNAPSHOT_DATES = {4: "2026-10-11", 5: "2026-10-17", 6: "2026-11-05", 7: "2026-11-05", 8: "2026-11-20"}
-LATEST_KML = "data/kml_snapshots/FTTH Collesalvetti_snapshot8.kml"
+SNAPSHOT_DATES = {
+    4: "2026-10-11",
+    5: "2026-10-17",
+    6: "2026-11-05",
+    7: "2026-11-05",
+    8: "2026-11-20",
+    9: "2026-12-05",
+}
+LATEST_KML = "data/kml_snapshots/FTTH Collesalvetti_snapshot9.kml"
 DATA_DIR = Path(__file__).resolve().parents[1] / "data"
 WHOLESALE_REPORTS = {
     6: "ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261102.csv",
     7: "ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261102.csv",
     8: "ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261116.csv",
+    9: "ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261123.csv",
 }
 ORDINANCE_ARCHIVE = DATA_DIR / "ordinanze/ordinanze.json"
 COLLESALVETTI_CANTIERE_2 = "cantiere 2 prog. esecutiva"
 VIA_ROMA_ARLO = "0667475FB04339508B70"
 LOWER_VALICO_ROUTE = "0DE7916F26423746716E"
+COLLESALVETTI_CANTIERE_2_DONE_IDS = {
+    LOWER_VALICO_ROUTE,
+    "031048DE5942FB3FB694",
+    "0AFA98819242FB416540",
+    "00FDE72DB8435E807A3F",
+    "070431457A435E825D6A",
+}
+VICARELLO_REEL_IDS = {"074AC561CE43777818A4", "08FD5A6F0D4377787C4F"}
 CANTIERE_2_SURVEY = (
     "Survey 05/11/2026: Road spray paint markings and staged industrial Fender microduct reels "
     "already observed on-site. Tied to Municipal Ordinance PM n. 118/2026 (Aut. 28/2026), "
@@ -177,11 +193,26 @@ def categorize(name, geom_type, desc):
         category = "arl"
         icon = "copper-cabinet"
         color = "#ff3366"
-    elif nl == "coppie di fibre" and geom_type == "Point":
+    elif nl in ("coppia di fibre", "coppie di fibre") and geom_type == "Point":
         category = "materials_depot"
         icon = "cable-reel"
         color = "#f59e0b"
         frazione = "Collesalvetti"
+    elif "pozzetto sip" in nl or "pozzetto telecom" in nl:
+        category = "legacy_manhole"
+        icon = "manhole"
+        color = "#64748b"
+        frazione = "Vicarello"
+    elif "dorsale interna case rosa" in nl:
+        category = "internal_backbone_prep"
+        icon = "fiber-cable"
+        color = "#8b5cf6"
+        frazione = "Vicarello"
+    elif "fibre dal pozzetto ai pte" in nl:
+        category = "pte_drop"
+        icon = "fiber-cable"
+        color = "#bc47ab"
+        frazione = "Vicarello"
     elif "corrugati" in nl:
         category = "infrastruttura"
         icon = "conduit"
@@ -284,7 +315,7 @@ def parse_kml(kml_path):
     snapshot_date = SNAPSHOT_DATES.get(snapshot_number)
     wholesale_source = WHOLESALE_REPORTS.get(snapshot_number)
     wholesale_records = load_wholesale(wholesale_source) if wholesale_source else None
-    rollout = json.loads((DATA_DIR / "commercial_availability.json").read_text(encoding="utf-8")) if snapshot_number == 8 else None
+    rollout = json.loads((DATA_DIR / "commercial_availability.json").read_text(encoding="utf-8")) if snapshot_number in (8, 9) else None
     tree = ET.parse(kml_path)
     root = tree.getroot()
     ns = {"kml": "http://www.opengis.net/kml/2.2", "gx": "http://www.google.com/kml/ext/2.2"}
@@ -361,17 +392,20 @@ def parse_kml(kml_path):
             area_m2 = polygon_area_m2(pts)
             
         category, frazione, icon, color = categorize(name, geom_type, clean_desc)
+        collesalvetti_c2_done = pid in COLLESALVETTI_CANTIERE_2_DONE_IDS and name == "Cantiere 2 ESEGUITO"
         lower_valico_done = pid == LOWER_VALICO_ROUTE and name == "Cantiere 2 ESEGUITO"
         cantiere_4_survey_done = "cantiere 4" in name.lower() and "20/11: eseguito" in clean_desc.lower()
-        if lower_valico_done:
+        if pid in VICARELLO_REEL_IDS:
+            frazione = "Vicarello"
+        if collesalvetti_c2_done:
             frazione = "Collesalvetti"
         elif cantiere_4_survey_done:
             category = "cantiere_eseguito"
 
         # Sincronizzazione dinamica dello stile da KML (es. colore LineStyle)
         style_el = p.find("kml:styleUrl", ns)
-        # La progettazione esecutiva usa la palette della mappa.
-        if category != "cantiere_progettazione_esecutiva" and style_el is not None and style_el.text:
+        # La progettazione esecutiva e i drop/dorsali Vicarello usano la palette della mappa.
+        if category not in {"cantiere_progettazione_esecutiva", "pte_drop", "internal_backbone_prep"} and style_el is not None and style_el.text:
             surl = style_el.text.strip().replace("#", "")
             if surl in kml_styles:
                 info = kml_styles[surl]
@@ -433,6 +467,33 @@ def parse_kml(kml_path):
 
         if category == "materials_depot":
             status_label = "Deposito materiali attivo"
+            if pid in VICARELLO_REEL_IDS:
+                data_rilevamento = "2026-12-02"
+        elif category == "legacy_manhole":
+            operatore_str = "TIM / FiberCop"
+            status_code = "riuso_esistente"
+            status_label = "Pozzetto SIP/Telecom preesistente (riuso cavidotti)"
+            data_rilevamento = "2026-12-02"
+            if not clean_desc:
+                clean_desc = f"{name} censito nel complesso Case Rosa (Via Giovanni Falcone, Vicarello) per il riuso dei cavidotti interrati esistenti."
+        elif category == "internal_backbone_prep":
+            operatore_str = "FiberCop"
+            status_code = "splicing_blowing"
+            status_label = "Soffiaggio / predisposizione dorsale interna (Case Rosa)"
+            data_rilevamento = "2026-12-02"
+            clean_desc = (
+                "Started December 2, 2026 inside the 'Case Rosa' condominium complex (Via Giovanni Falcone). "
+                "FiberCop is pre-deploying internal optical spines and splicing building PTEs via legacy "
+                "underground ducts without requiring municipal road-cut ordinances, ahead of the primary "
+                "feeder/ARLO connection in Vicarello."
+            )
+        elif category == "pte_drop":
+            operatore_str = "FiberCop"
+            status_code = "splicing_blowing"
+            status_label = "Raccordo ottico pozzetto–PTE (Case Rosa)"
+            data_rilevamento = "2026-12-02"
+            if not clean_desc:
+                clean_desc = "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello)."
         elif category == "arlo":
             operatore_str = "FiberCop"
             if frazione == "Collesalvetti":
@@ -441,7 +502,15 @@ def parse_kml(kml_path):
                 ordinanza_str = "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)"
                 if pid == VIA_ROMA_ARLO:
                     ordinanza_str = None
-                    clean_desc += ". Secondo ARLO 384 del capoluogo, montato su plinto in calcestruzzo in Via Roma, accanto a C [01] ARL. Numerazione esterna in attesa."
+                    if snapshot_number is not None and snapshot_number >= 9:
+                        clean_desc = (
+                            "Secondo ARLO 384 del capoluogo (C [14] ARLO), montato su plinto in calcestruzzo "
+                            "il 20/11/2026 in Via Roma / Via del Valico a Pisa accanto a C [01] ARL. "
+                            "Etichetta numerica ufficiale 14 verificata sul posto il 27/11/2026; "
+                            "associato a CRO LIVOITA0062 (58601M, ATTIVO dal 09/11/2026)."
+                        )
+                    else:
+                        clean_desc += ". Secondo ARLO 384 del capoluogo, montato su plinto in calcestruzzo in Via Roma, accanto a C [01] ARL. Numerazione esterna in attesa."
                 elif pid == "01D156648742616017BB" and (not clean_desc or "Primo ARLO" not in clean_desc):
                     clean_desc = "Primo armadio ottico del capoluogo (C [] ARLO, futuro ARLO 01), situato nell'aiuola/marciapiede della rotatoria tra Via Roma, Via Nenni e Via Piero Ciampi. Plinto gettato, cabinet montato, 4 pozzetti di smistamento FiberCop posati a corona della rotatoria e raccordati a cavidotti TIM preesistenti. Stato: Installato (Opere civili completate - In attesa di soffiaggio fibra/PTE)."
             elif frazione == "Stagno":
@@ -485,18 +554,24 @@ def parse_kml(kml_path):
 
         # Arricchimento Cantieri da Ordinanze Ufficiali Albo Pretorio
         cantiere_info = None
-        if lower_valico_done or name.lower() == COLLESALVETTI_CANTIERE_2:
+        if collesalvetti_c2_done or name.lower() == COLLESALVETTI_CANTIERE_2:
             ordinance = ordinances["PM-COLLE-ORD-118-2026"]
-            if lower_valico_done:
+            if collesalvetti_c2_done:
                 status_code = "completato"
                 status_label = "Completato (Opere civili)"
                 color = "#388e3c"
-                clean_desc += ". Via del Valico a Pisa, tratto basso: nuovo pozzetto prefabbricato FiberCop posato, calcestruzzo perimetrale in maturazione e minitrincea dei microtubi sigillata con malta cementizia."
+                if lower_valico_done and not clean_desc:
+                    clean_desc = "Via del Valico a Pisa, tratto basso: nuovo pozzetto prefabbricato FiberCop posato, calcestruzzo perimetrale in maturazione e minitrincea dei microtubi sigillata con malta cementizia."
+                elif lower_valico_done:
+                    clean_desc += ". Via del Valico a Pisa, tratto basso: nuovo pozzetto prefabbricato FiberCop posato, calcestruzzo perimetrale in maturazione e minitrincea dei microtubi sigillata con malta cementizia."
+                elif not clean_desc:
+                    clean_desc = "Tratta Cantiere 2 Collesalvetti completata al rilievo del 04/12/2026 (Ordinanza P.M. n. 118/2026)."
             else:
                 status_code = "executive_design"
                 status_label = "Progettazione esecutiva (Marcature e corrugati sul posto)"
                 color = "#ffd700"
-                clean_desc = "\n".join(filter(None, (clean_desc, CANTIERE_2_SURVEY)))
+                if "rilievo del 04/12" not in clean_desc.lower():
+                    clean_desc = "\n".join(filter(None, (clean_desc, CANTIERE_2_SURVEY)))
             ordinanza_str = f"Ordinanza P.M. n. {ordinance['numero_atto']} (Reg. Gen. 125/2026, Aut. 28/2026)"
             cantiere_info = {
                 "id_ordinanza": ordinance["id"],
@@ -508,11 +583,11 @@ def parse_kml(kml_path):
                 "richiedente": ordinance["richiedente"],
                 "vie_interessate": ordinance["localizzazione"]["strade"],
                 "file_pdf": ordinance["file_pdf"]["url_path"],
-                "stato_base": "eseguito" if lower_valico_done else "staged_for_digging",
-                "note_slittamento": clean_desc if lower_valico_done else CANTIERE_2_SURVEY,
+                "stato_base": "eseguito" if collesalvetti_c2_done else "staged_for_digging",
+                "note_slittamento": clean_desc if collesalvetti_c2_done else CANTIERE_2_SURVEY,
             }
             concession = ordinances.get("CONCESSIONE_SUOLO-COLLE-86-2026")
-            if snapshot_number == 8 and concession:
+            if snapshot_number in (8, 9) and concession:
                 cantiere_info["concessione"] = {
                     "numero": concession["numero_atto"],
                     "file_pdf": concession["file_pdf"]["url_path"],
@@ -661,6 +736,25 @@ def parse_kml(kml_path):
                 "note_slittamento": "Anello di raccordo rotatoria (71,8 m) eseguito con minitrincea sigillata (microtubi Fender 4x10/14), 4 pozzetti FiberCop e riuso cavidotti TIM preesistenti. Posato ARLO 01."
             }
             clean_desc = "Anello di raccordo rotatoria Via Roma / Via Nenni / Via Ciampi (71,8 m). Opere civili completate: minitrincea sigillata (microtubi Fender 4x10/14), 4 pozzetti FiberCop e riuso cavidotti TIM. Posato ARLO 01. Ord. 88/2026."
+        elif "cantiere 1 eseguito?" in name.lower():
+            status_code = "probable_sip_reuse_done"
+            status_label = "Eseguito (Probabile riuso pozzetti SIP/Telecom)"
+            ordinanza_str = "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)"
+            operatore_str = "FiberCop"
+            cantiere_info = {
+                "codice_ordinanza": ordinanza_str,
+                "data_ordinanza": "02/09/2026",
+                "inizio_lavori": "2026-09-14T08:00:00+02:00",
+                "fine_lavori": "2026-10-02T18:00:00+02:00",
+                "orario_giornaliero": "08:00 - 18:00 feriali",
+                "richiedente": "Fastweb S.p.A. per rete FTTH FiberCop",
+                "vie_interessate": ["Via Nenni", "Via Roma"],
+                "file_pdf": "data/ordinanze/ordinanza_95_2026_collesalvetti_cantiere1.pdf",
+                "stato_base": "probable_sip_reuse_done",
+                "note_slittamento": "Tratta inferita come eseguita mediante riuso dei pozzetti e cavidotti interrati SIP/Telecom esistenti senza nuovi scavi stradali."
+            }
+            if not clean_desc:
+                clean_desc = cantiere_info["note_slittamento"]
         elif "cantiere 1 eseguito" in name.lower():
             status_code = "completato"
             status_label = "Completato (Minitrincea sigillata + riuso TIM)"
@@ -682,7 +776,12 @@ def parse_kml(kml_path):
                 "stato_base": "eseguito",
                 "note_slittamento": "Tratta Eseguita (Sud-Est): Via del Valico a Pisa, Via Peppino Impastato, Via di Cerretello. Tipologia di posa: minitrincea sigillata (microtubi Fender 4x10/14) + riuso cavidotti storici TIM."
             }
-            clean_desc = "Tratta Eseguita Sud-Est (Via del Valico a Pisa, Via Peppino Impastato, Via di Cerretello). Minitrincea sigillata (microtubi Fender 4x10/14) e riuso cavidotti TIM. Ord. 88/2026."
+            if pid == "0C11108026419D776229" and "pozzetti sip" in clean_desc.lower():
+                status_label = "Completato (Riuso pozzetti SIP preesistenti)"
+                cantiere_info["vie_interessate"] = ["Via Roma", "Via del Valico a Pisa"]
+                cantiere_info["note_slittamento"] = clean_desc
+            else:
+                clean_desc = "Tratta Eseguita Sud-Est (Via del Valico a Pisa, Via Peppino Impastato, Via di Cerretello). Minitrincea sigillata (microtubi Fender 4x10/14) e riuso cavidotti TIM. Ord. 88/2026."
         elif category == "cantiere_progettazione_esecutiva":
             blowing = pid == "0DE7916F26423746716E"
             status_code = "infilage_in_progress" if blowing else "executive_design"
@@ -761,13 +860,13 @@ def parse_kml(kml_path):
             feature["properties"]["kml_visibility"] = visibility.strip() == "1"
         if pid == VIA_ROMA_ARLO:
             feature["properties"].update(cabinet_model="ARLO 384", installation_date="2026-11-20")
-        if lower_valico_done or cantiere_4_survey_done or pid == VIA_ROMA_ARLO:
+        if collesalvetti_c2_done or cantiere_4_survey_done or pid == VIA_ROMA_ARLO:
             feature["properties"]["civil_status"] = "civil_works_done"
         element_id = "LIVOITA0062" if pid == VIA_ROMA_ARLO else WHOLESALE_ELEMENTS.get(pid)
         if wholesale_records is not None and element_id in wholesale_records:
             feature["properties"]["wholesale"] = wholesale_records[element_id]
             if pid == VIA_ROMA_ARLO:
-                feature["properties"]["wholesale_binding"] = "tentative"
+                feature["properties"]["wholesale_binding"] = "verified" if (snapshot_number is not None and snapshot_number >= 9) else "tentative"
             elif rollout is None and element_id in ROLLOUT:
                 feature["properties"]["commercial_rollout"] = ROLLOUT[element_id]
             if category == "arlo" and wholesale_records[element_id]["status"] == "ATTIVO":

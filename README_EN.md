@@ -65,11 +65,11 @@ All metrics are deterministically computed from the official geospatial survey *
 
 | Category | Quantity | Details / Notes |
 |---|:---:|---|
-| **Total Geospatial Features** | **77** | 40 point elements, 33 line traces, 4 area polygons |
-| **Total Mapped Route Length** | **24.673 km** | Cumulative length of microtrenches and backbone lines |
+| **Total Geospatial Features** | **96** | 48 point elements, 44 line traces, 4 area polygons |
+| **Total Mapped Route Length** | **25.275 km** | Cumulative length of microtrenches and backbone lines |
 
 <!-- AUTO-STATS:BEGIN equipment -->
-Equipment = a surveyed network point (ARL/ARLO cabinet or central office). Lines, polygons and infrastructure points are not equipment. Of the 40 points in the snapshot, 38 are equipment (37 inside the municipality + 1 outside it) and the remaining points (2) are excluded.
+Equipment = a surveyed network point (ARL/ARLO cabinet or central office). Lines, polygons and infrastructure points are not equipment. Of the 48 points in the snapshot, 38 are equipment (37 inside the municipality + 1 outside it) and the remaining points (10) are excluded.
 
 | Equipment type | GIS category | Quantity | Notes |
 |---|---|:---:|---|
@@ -80,8 +80,16 @@ Equipment = a surveyed network point (ARL/ARLO cabinet or central office). Lines
 | **Fraction central offices** | `centrale_frazione` | **6** | |
 | **Total equipment within the municipality** | | **37** | |
 | Equipment outside the municipality (not included in the total): Centrale Feeder (Livorno Nord) | `centrale_feeder` | 1 | outside the municipal territory |
+| Non-equipment points (excluded from the count): Coppia di fibre | `materials_depot` | 1 | infrastructure point, not equipment |
 | Non-equipment points (excluded from the count): Coppie di corrugati scoperti | `infrastruttura` | 1 | infrastructure point, not equipment |
 | Non-equipment points (excluded from the count): Coppie di fibre | `materials_depot` | 1 | infrastructure point, not equipment |
+| Non-equipment points (excluded from the count): Coppie di fibre | `materials_depot` | 1 | infrastructure point, not equipment |
+| Non-equipment points (excluded from the count): Pozzetto SIP | `legacy_manhole` | 1 | infrastructure point, not equipment |
+| Non-equipment points (excluded from the count): Pozzetto SIP | `legacy_manhole` | 1 | infrastructure point, not equipment |
+| Non-equipment points (excluded from the count): Pozzetto SIP | `legacy_manhole` | 1 | infrastructure point, not equipment |
+| Non-equipment points (excluded from the count): Pozzetto SIP | `legacy_manhole` | 1 | infrastructure point, not equipment |
+| Non-equipment points (excluded from the count): Pozzetto SIP | `legacy_manhole` | 1 | infrastructure point, not equipment |
+| Non-equipment points (excluded from the count): Pozzetto Telecom | `legacy_manhole` | 1 | infrastructure point, not equipment |
 <!-- AUTO-STATS:END equipment -->
 
 ### Route Length and Apparatus by Fraction
@@ -89,15 +97,15 @@ Equipment = a surveyed network point (ARL/ARLO cabinet or central office). Lines
 <!-- AUTO-STATS:BEGIN frazioni -->
 | Fraction | Equipment | ARLO | ARL | Central offices | Routes (km) | Share % km |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Stagno** | 11 | 4 | 6 | 1 | 10.535 km | 42.7% |
-| **Collesalvetti** | 10 | 2 | 7 | 1 | 4.143 km | 16.8% |
-| **Vicarello** | 9 | 0 | 8 | 1 | 0.000 km | 0.0% |
+| **Stagno** | 11 | 4 | 6 | 1 | 10.535 km | 41.7% |
+| **Collesalvetti** | 10 | 2 | 7 | 1 | 4.233 km | 16.7% |
+| **Vicarello** | 9 | 0 | 8 | 1 | 0.512 km | 2.0% |
 | **Guasticce** | 4 | 0 | 3 | 1 | 0.000 km | 0.0% |
 | **Nugola** | 1 | 0 | 0 | 1 | 0.000 km | 0.0% |
 | **Parrana San Martino** | 1 | 0 | 0 | 1 | 0.000 km | 0.0% |
 | **Parrana San Giusto** | 1 | 0 | 0 | 1 | 0.000 km | 0.0% |
-| **Other / unassigned** | 0 | 0 | 0 | 0 | 9.995 km | 40.5% |
-| **Total** | 37 | 6 | 24 | 7 | 24.673 km | 100.0% |
+| **Other / unassigned** | 0 | 0 | 0 | 0 | 9.995 km | 39.5% |
+| **Total** | 37 | 6 | 24 | 7 | 25.275 km | 100.0% |
 
 *Equipment is counted per fraction inside the municipality only; route km also include the INFRATEL BUL backbone and routes with no fraction (`Altro`).*
 <!-- AUTO-STATS:END frazioni -->

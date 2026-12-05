@@ -1,6 +1,6 @@
 {
-  "survey_date": "2026-11-20",
-  "provenance": "Esiti delle verifiche ai civici comunicati con il rilievo del 20/11/2026.",
+  "survey_date": "2026-12-04",
+  "provenance": "Verifiche FiberFinder (DB 04/12/2026), FiberCop.com e Wholesale del 23/11/2026.",
   "areas": {
     "Stagno": {
       "acl": "58602A",
@@ -10,22 +10,47 @@
           "label": "ARLO 27",
           "feature_id": "0A2895209441C56CED8C",
           "cro_id": "LIVOITA0060",
-          "fiberfinder": { "status": "PIANIFICATA", "month": "2026-11", "speeds_gbps": [1, 2.5] },
-          "fibercop": { "message": "Fibra ultraveloce in arrivo", "offers": 22 }
+          "fiberfinder": {
+            "status": "PIANIFICATA",
+            "month": "2026-11",
+            "speeds_gbps": [1, 2.5],
+            "verified_on": "2026-12-04"
+          },
+          "fibercop": {
+            "message": "In arrivo la rete ultraveloce",
+            "offers": 22,
+            "verified_on": "2026-12-04"
+          },
+          "note": "Attivazione retail in attesa di chiusura formale di fine lavori (giunzioni PTE secondarie e collaudi OTDR); il tag nov-26 resta congelato su NetMap fino alla sincronizzazione settimanale del lunedì/martedì."
         },
         {
           "label": "ARLO 28",
           "feature_id": "073CCE441A419DEDF933",
           "cro_id": "LIVOITA005Y",
-          "fiberfinder": { "status": "PIANIFICATA", "month": "2026-11", "speeds_gbps": [1, 2.5] },
-          "fibercop": { "message": "Fibra ultraveloce in arrivo", "offers": 22 }
+          "fiberfinder": {
+            "status": "PIANIFICATA",
+            "month": "2026-11",
+            "speeds_gbps": [1, 2.5],
+            "verified_on": "2026-12-04"
+          },
+          "fibercop": {
+            "message": "In arrivo la rete ultraveloce",
+            "offers": 22,
+            "verified_on": "2026-12-04"
+          },
+          "note": "Attivazione retail in attesa di chiusura formale di fine lavori (giunzioni PTE secondarie e collaudi OTDR); il tag nov-26 resta congelato su NetMap fino alla sincronizzazione settimanale del lunedì/martedì."
         },
         {
           "label": "Via Romita · ARLO presso S [04] ARL",
           "feature_id": "01D91831AC4261623108",
           "cro_id": "LIVOITA005X",
-          "fiberfinder": { "status": "PIANIFICATA", "month": "2026-12", "speeds_gbps": [1, 2.5] },
-          "note": "Finestra stimata a 35–45 giorni dall’attivazione wholesale del 9 novembre."
+          "fiberfinder": {
+            "status": "PIANIFICATA",
+            "month": "2026-12",
+            "speeds_gbps": [1, 2.5],
+            "verified_on": "2026-12-04"
+          },
+          "note": "Pianificato dic-26 (GPON 1G / 2.5G) dopo l’attivazione wholesale del 9 novembre."
         }
       ]
     },
@@ -43,15 +68,26 @@
             "month": "2026-11",
             "speeds_gbps": [1, 2.5],
             "undated_speeds_gbps": [10],
-            "verified_on": "2026-11-22"
+            "verified_on": "2026-12-04"
           },
-          "fibercop": { "message": "In arrivo la rete ultraveloce", "offers": 24, "verified_on": "2026-11-22" }
+          "fibercop": {
+            "message": "In arrivo la rete ultraveloce",
+            "offers": 24,
+            "verified_on": "2026-12-04"
+          },
+          "note": "Attivazione retail in attesa di chiusura formale di fine lavori (giunzioni PTE secondarie e collaudi OTDR); il tag nov-26 resta congelato su NetMap fino al passaggio ad ATTIVO nella sincronizzazione settimanale."
         },
         {
-          "label": "Via del Valico a Pisa · tratto basso",
+          "label": "C [14] ARLO · Via Roma / Via del Valico a Pisa",
           "feature_id": "0667475FB04339508B70",
-          "fiberfinder": { "status": "FTTC", "month": null, "speeds_gbps": [] },
-          "note": "Calcestruzzo del pozzetto in maturazione e giunzioni della fibra secondaria in corso. Associazione civico–CRO in attesa dell’aggiornamento settimanale del lunedì."
+          "cro_id": "LIVOITA0062",
+          "fiberfinder": {
+            "status": "FTTC",
+            "month": null,
+            "speeds_gbps": [],
+            "verified_on": "2026-12-04"
+          },
+          "note": "Etichetta ufficiale 14 verificata il 27/11. CRO LIVOITA0062 ATTIVO in wholesale dal 09/11 (58601M); associazione civici in attesa di fine lavori e sync settimanale."
         }
       ]
     }

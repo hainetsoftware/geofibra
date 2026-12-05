@@ -65,11 +65,11 @@ Tutti i conteggi sono calcolati deterministicamente sul rilievo geospaziale **Sn
 
 | Categoria Elemento | Quantità | Dettaglio / Note |
 |---|:---:|---|
-| **Feature Geospaziali Totali** | **77** | 40 punti, 33 linee, 4 poligoni di perimetro |
-| **Estensione Tracciati Rete** | **24,673 km** | Somma metrica di tutte le tratte stradali e dorsali |
+| **Feature Geospaziali Totali** | **96** | 48 punti, 44 linee, 4 poligoni di perimetro |
+| **Estensione Tracciati Rete** | **25,275 km** | Somma metrica di tutte le tratte stradali e dorsali |
 
 <!-- AUTO-STATS:BEGIN equipment -->
-Apparato = punto di rete censito (armadio ARL/ARLO o centrale). Linee, poligoni e punti di infrastruttura non sono apparati. Dei 40 punti dello Snapshot, 38 sono apparati (37 nel territorio comunale + 1 esterno al Comune) e i restanti (2) sono esclusi dal conteggio.
+Apparato = punto di rete censito (armadio ARL/ARLO o centrale). Linee, poligoni e punti di infrastruttura non sono apparati. Dei 48 punti dello Snapshot, 38 sono apparati (37 nel territorio comunale + 1 esterno al Comune) e i restanti (10) sono esclusi dal conteggio.
 
 | Tipologia | Categoria GIS | Quantità | Note |
 |---|---|:---:|---|
@@ -80,8 +80,16 @@ Apparato = punto di rete censito (armadio ARL/ARLO o centrale). Linee, poligoni 
 | **Centrali di Frazione** | `centrale_frazione` | **6** | |
 | **Totale apparati sul territorio comunale** | | **37** | |
 | Apparati esterni al Comune (non inclusi nel totale): Centrale Feeder (Livorno Nord) | `centrale_feeder` | 1 | fuori dal territorio comunale |
+| Punti non-apparato (esclusi dal conteggio): Coppia di fibre | `materials_depot` | 1 | punto di infrastruttura, non apparato |
 | Punti non-apparato (esclusi dal conteggio): Coppie di corrugati scoperti | `infrastruttura` | 1 | punto di infrastruttura, non apparato |
 | Punti non-apparato (esclusi dal conteggio): Coppie di fibre | `materials_depot` | 1 | punto di infrastruttura, non apparato |
+| Punti non-apparato (esclusi dal conteggio): Coppie di fibre | `materials_depot` | 1 | punto di infrastruttura, non apparato |
+| Punti non-apparato (esclusi dal conteggio): Pozzetto SIP | `legacy_manhole` | 1 | punto di infrastruttura, non apparato |
+| Punti non-apparato (esclusi dal conteggio): Pozzetto SIP | `legacy_manhole` | 1 | punto di infrastruttura, non apparato |
+| Punti non-apparato (esclusi dal conteggio): Pozzetto SIP | `legacy_manhole` | 1 | punto di infrastruttura, non apparato |
+| Punti non-apparato (esclusi dal conteggio): Pozzetto SIP | `legacy_manhole` | 1 | punto di infrastruttura, non apparato |
+| Punti non-apparato (esclusi dal conteggio): Pozzetto SIP | `legacy_manhole` | 1 | punto di infrastruttura, non apparato |
+| Punti non-apparato (esclusi dal conteggio): Pozzetto Telecom | `legacy_manhole` | 1 | punto di infrastruttura, non apparato |
 <!-- AUTO-STATS:END equipment -->
 
 ### Ripartizione Chilometrica e Apparati per Frazione
@@ -89,15 +97,15 @@ Apparato = punto di rete censito (armadio ARL/ARLO o centrale). Linee, poligoni 
 <!-- AUTO-STATS:BEGIN frazioni -->
 | Frazione | Apparati | ARLO | ARL | Centrali | Tratte (km) | Quota % km |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Stagno** | 11 | 4 | 6 | 1 | 10,535 km | 42,7% |
-| **Collesalvetti** | 10 | 2 | 7 | 1 | 4,143 km | 16,8% |
-| **Vicarello** | 9 | 0 | 8 | 1 | 0,000 km | 0,0% |
+| **Stagno** | 11 | 4 | 6 | 1 | 10,535 km | 41,7% |
+| **Collesalvetti** | 10 | 2 | 7 | 1 | 4,233 km | 16,7% |
+| **Vicarello** | 9 | 0 | 8 | 1 | 0,512 km | 2,0% |
 | **Guasticce** | 4 | 0 | 3 | 1 | 0,000 km | 0,0% |
 | **Nugola** | 1 | 0 | 0 | 1 | 0,000 km | 0,0% |
 | **Parrana San Martino** | 1 | 0 | 0 | 1 | 0,000 km | 0,0% |
 | **Parrana San Giusto** | 1 | 0 | 0 | 1 | 0,000 km | 0,0% |
-| **Altro / non attribuito** | 0 | 0 | 0 | 0 | 9,995 km | 40,5% |
-| **Totale** | 37 | 6 | 24 | 7 | 24,673 km | 100,0% |
+| **Altro / non attribuito** | 0 | 0 | 0 | 0 | 9,995 km | 39,5% |
+| **Totale** | 37 | 6 | 24 | 7 | 25,275 km | 100,0% |
 
 *Gli apparati sono contati per frazione dal solo territorio comunale; i km delle tratte comprendono anche la dorsale INFRATEL BUL e le tratte senza frazione (`Altro`).*
 <!-- AUTO-STATS:END frazioni -->
@@ -166,7 +174,7 @@ geofibra/
 │   ├── app.css                  # Stili principali per la mappa e i pannelli
 │   └── wiki.css                 # Stili per la lettura prose e tabelle a scorrimento
 ├── data/
-│   ├── network_data.json        # GeoJSON FeatureCollection consolidato (Snapshot 8, 77 feature)
+│   ├── network_data.json        # GeoJSON FeatureCollection consolidato (Snapshot 9, 96 feature)
 │   ├── ordinanze.json           # Fonte di verita' ordinanze e prescrizioni viabilita'
 │   ├── rete_ftth_collesalvetti.xlsx # Export Microsoft Excel nativo completo
 │   ├── rete_ftth_collesalvetti_*.csv # Export CSV standard e per Excel italiano

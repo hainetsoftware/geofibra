@@ -58,12 +58,44 @@ window.FTTH_STATS = {
     "definition": "Point con category in arl, arlo, centrale_comunale, centrale_frazione, centrale_feeder",
     "excluded_points": [
       {
+        "category": "materials_depot",
+        "name": "Coppia di fibre"
+      },
+      {
         "category": "infrastruttura",
         "name": "Coppie di corrugati scoperti"
       },
       {
         "category": "materials_depot",
         "name": "Coppie di fibre"
+      },
+      {
+        "category": "materials_depot",
+        "name": "Coppie di fibre"
+      },
+      {
+        "category": "legacy_manhole",
+        "name": "Pozzetto SIP"
+      },
+      {
+        "category": "legacy_manhole",
+        "name": "Pozzetto SIP"
+      },
+      {
+        "category": "legacy_manhole",
+        "name": "Pozzetto SIP"
+      },
+      {
+        "category": "legacy_manhole",
+        "name": "Pozzetto SIP"
+      },
+      {
+        "category": "legacy_manhole",
+        "name": "Pozzetto SIP"
+      },
+      {
+        "category": "legacy_manhole",
+        "name": "Pozzetto Telecom"
       }
     ],
     "external": [
@@ -80,9 +112,8 @@ window.FTTH_STATS = {
     "by_category": {
       "arl": 24,
       "arlo": 6,
-      "cantiere_eseguito": 12,
-      "cantiere_non_eseguito": 2,
-      "cantiere_progettazione_esecutiva": 4,
+      "cantiere_eseguito": 19,
+      "cantiere_progettazione_esecutiva": 1,
       "cantiere_programmato": 4,
       "centrale_comunale": 1,
       "centrale_feeder": 1,
@@ -91,29 +122,33 @@ window.FTTH_STATS = {
       "copertura_ok": 2,
       "infrastruttura": 1,
       "infratel": 2,
-      "materials_depot": 1,
+      "internal_backbone_prep": 2,
+      "legacy_manhole": 6,
+      "materials_depot": 3,
+      "pte_drop": 7,
       "rete_sanita": 1,
       "rete_scuole": 1,
       "tratta_backbone": 1,
       "tratta_stagno": 6
     },
-    "lines": 33,
-    "points": 40,
+    "lines": 44,
+    "points": 48,
     "polygons": 4,
-    "total": 77
+    "total": 96
   },
   "length_km": {
     "by_frazione": {
       "Altro": 9.995,
-      "Collesalvetti": 4.143,
-      "Stagno": 10.535
+      "Collesalvetti": 4.233,
+      "Stagno": 10.535,
+      "Vicarello": 0.512
     },
-    "total": 24.673
+    "total": 25.275
   },
   "methodology_version": "1.0",
   "snapshot": {
-    "date": "2026-11-20",
-    "id": "Snapshot 8",
-    "source_kml": "data/kml_snapshots/FTTH Collesalvetti_snapshot8.kml"
+    "date": "2026-12-05",
+    "id": "Snapshot 9",
+    "source_kml": "data/kml_snapshots/FTTH Collesalvetti_snapshot9.kml"
   }
 };

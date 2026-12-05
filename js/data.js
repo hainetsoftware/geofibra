@@ -1,15 +1,15 @@
-// Generato automaticamente da data/kml_snapshots/FTTH Collesalvetti_snapshot8.kml con dati Ordinanze Albo Pretorio
+// Generato automaticamente da data/kml_snapshots/FTTH Collesalvetti_snapshot9.kml con dati Ordinanze Albo Pretorio
 window.FTTH_NETWORK_DATA = {
   "type": "FeatureCollection",
   "metadata": {
     "title": "Geo Fibra - Rete FTTH & Tracker Cantieri - Comune di Collesalvetti",
     "author": "Mappatura Originale Cittadina integrata con Albo Pretorio",
-    "total_features": 77,
-    "generated_at": "2026-11-20",
-    "source_snapshot": "Snapshot 8",
-    "source_kml": "data/kml_snapshots/FTTH Collesalvetti_snapshot8.kml",
+    "total_features": 96,
+    "generated_at": "2026-12-05",
+    "source_snapshot": "Snapshot 9",
+    "source_kml": "data/kml_snapshots/FTTH Collesalvetti_snapshot9.kml",
     "timezone": "Europe/Rome",
-    "wholesale_source": "data/wholesale/ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261116.csv",
+    "wholesale_source": "data/wholesale/ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261123.csv",
     "wholesale_records": {
       "LIVOITA005Y": {
         "element_id": "LIVOITA005Y",
@@ -59,11 +59,18 @@ window.FTTH_NETWORK_DATA = {
         "central_office": "Collesalvetti",
         "status": "ATTIVO",
         "availability_date": "2026-11-09"
+      },
+      "LIVOITA0064": {
+        "element_id": "LIVOITA0064",
+        "acl": "58601M",
+        "central_office": "Collesalvetti",
+        "status": "ATTIVO",
+        "availability_date": "2026-11-23"
       }
     },
     "commercial_availability": {
-      "survey_date": "2026-11-20",
-      "provenance": "Esiti delle verifiche ai civici comunicati con il rilievo del 20/11/2026.",
+      "survey_date": "2026-12-04",
+      "provenance": "Verifiche FiberFinder (DB 04/12/2026), FiberCop.com e Wholesale del 23/11/2026.",
       "areas": {
         "Stagno": {
           "acl": "58602A",
@@ -79,12 +86,15 @@ window.FTTH_NETWORK_DATA = {
                 "speeds_gbps": [
                   1,
                   2.5
-                ]
+                ],
+                "verified_on": "2026-12-04"
               },
               "fibercop": {
-                "message": "Fibra ultraveloce in arrivo",
-                "offers": 22
-              }
+                "message": "In arrivo la rete ultraveloce",
+                "offers": 22,
+                "verified_on": "2026-12-04"
+              },
+              "note": "Attivazione retail in attesa di chiusura formale di fine lavori (giunzioni PTE secondarie e collaudi OTDR); il tag nov-26 resta congelato su NetMap fino alla sincronizzazione settimanale del lunedì/martedì."
             },
             {
               "label": "ARLO 28",
@@ -96,12 +106,15 @@ window.FTTH_NETWORK_DATA = {
                 "speeds_gbps": [
                   1,
                   2.5
-                ]
+                ],
+                "verified_on": "2026-12-04"
               },
               "fibercop": {
-                "message": "Fibra ultraveloce in arrivo",
-                "offers": 22
-              }
+                "message": "In arrivo la rete ultraveloce",
+                "offers": 22,
+                "verified_on": "2026-12-04"
+              },
+              "note": "Attivazione retail in attesa di chiusura formale di fine lavori (giunzioni PTE secondarie e collaudi OTDR); il tag nov-26 resta congelato su NetMap fino alla sincronizzazione settimanale del lunedì/martedì."
             },
             {
               "label": "Via Romita · ARLO presso S [04] ARL",
@@ -113,9 +126,10 @@ window.FTTH_NETWORK_DATA = {
                 "speeds_gbps": [
                   1,
                   2.5
-                ]
+                ],
+                "verified_on": "2026-12-04"
               },
-              "note": "Finestra stimata a 35–45 giorni dall’attivazione wholesale del 9 novembre."
+              "note": "Pianificato dic-26 (GPON 1G / 2.5G) dopo l’attivazione wholesale del 9 novembre."
             }
           ]
         },
@@ -138,23 +152,26 @@ window.FTTH_NETWORK_DATA = {
                 "undated_speeds_gbps": [
                   10
                 ],
-                "verified_on": "2026-11-22"
+                "verified_on": "2026-12-04"
               },
               "fibercop": {
                 "message": "In arrivo la rete ultraveloce",
                 "offers": 24,
-                "verified_on": "2026-11-22"
-              }
+                "verified_on": "2026-12-04"
+              },
+              "note": "Attivazione retail in attesa di chiusura formale di fine lavori (giunzioni PTE secondarie e collaudi OTDR); il tag nov-26 resta congelato su NetMap fino al passaggio ad ATTIVO nella sincronizzazione settimanale."
             },
             {
-              "label": "Via del Valico a Pisa · tratto basso",
+              "label": "C [14] ARLO · Via Roma / Via del Valico a Pisa",
               "feature_id": "0667475FB04339508B70",
+              "cro_id": "LIVOITA0062",
               "fiberfinder": {
                 "status": "FTTC",
                 "month": null,
-                "speeds_gbps": []
+                "speeds_gbps": [],
+                "verified_on": "2026-12-04"
               },
-              "note": "Calcestruzzo del pozzetto in maturazione e giunzioni della fibra secondaria in corso. Associazione civico–CRO in attesa dell’aggiornamento settimanale del lunedì."
+              "note": "Etichetta ufficiale 14 verificata il 27/11. CRO LIVOITA0062 ATTIVO in wholesale dal 09/11 (58601M); associazione civici in attesa di fine lavori e sync settimanale."
             }
           ]
         }
@@ -252,14 +269,14 @@ window.FTTH_NETWORK_DATA = {
       },
       "properties": {
         "id": "0C11108026419D776229",
-        "name": "Cantiere 1 PROGETTAZIONE ESECUTIVA",
-        "category": "cantiere_progettazione_esecutiva",
+        "name": "Cantiere 1 ESEGUITO",
+        "category": "cantiere_eseguito",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
-        "description": "NEW: Si notano nuovo segni e operai lavorare dove la fibra non era arrivata nell'ultimo sopralluogo\nOLD: Si notano solamente dei segni blu (oltre ai soliti colori), che indicano Fibercop , sull'asfalto",
-        "raw_description": "<div>NEW: Si notano nuovo segni e operai lavorare dove la fibra non era arrivata nell'ultimo sopralluogo</div><div>OLD: Si notano solamente dei segni blu (oltre ai soliti colori), che indicano Fibercop , sull'asfalto<br></div>",
+        "description": "NEW2: Suppongo siano stati utilizzati i pozzetti SIP preesistenti\nNEW: Si notano nuovo segni e operai lavorare dove la fibra non era arrivata nell'ultimo sopralluogo\nOLD: Si notano solamente dei segni blu (oltre ai soliti colori), che indicano Fibercop , sull'asfalto",
+        "raw_description": "<div>NEW2: Suppongo siano stati utilizzati i pozzetti SIP preesistenti<br></div><div>NEW: Si notano nuovo segni e operai lavorare dove la fibra non era arrivata nell'ultimo sopralluogo<br></div><div>OLD: Si notano solamente dei segni blu (oltre ai soliti colori), che indicano Fibercop , sull'asfalto<br></div>",
         "icon": "traffic-cone",
-        "color": "#007cf5",
+        "color": "#f57c00",
         "length_m": 374.7,
         "length_km": 0.375,
         "area_m2": 0,
@@ -272,15 +289,32 @@ window.FTTH_NETWORK_DATA = {
           "tilt": 0.0,
           "range": 1107.31602100961
         },
-        "cantiere": null,
-        "status": "executive_design",
-        "status_label": "Progettazione esecutiva (Marcature e tecnici sul posto)",
+        "cantiere": {
+          "codice_ordinanza": "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)",
+          "data_ordinanza": "02/09/2026",
+          "inizio_lavori": "2026-09-14T08:00:00+02:00",
+          "fine_lavori": "2026-10-02T18:00:00+02:00",
+          "orario_giornaliero": "08:00 - 18:00 feriali",
+          "richiedente": "Fastweb S.p.A. per rete FTTH FiberCop",
+          "vie_interessate": [
+            "Via Roma",
+            "Via del Valico a Pisa"
+          ],
+          "file_pdf": "data/ordinanze/ordinanza_95_2026_collesalvetti_cantiere1.pdf",
+          "stato_base": "eseguito",
+          "note_slittamento": "NEW2: Suppongo siano stati utilizzati i pozzetti SIP preesistenti\nNEW: Si notano nuovo segni e operai lavorare dove la fibra non era arrivata nell'ultimo sopralluogo\nOLD: Si notano solamente dei segni blu (oltre ai soliti colori), che indicano Fibercop , sull'asfalto"
+        },
+        "status": "completato",
+        "status_label": "Completato (Riuso pozzetti SIP preesistenti)",
         "ordinanza": "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
-        "start_date": null,
-        "end_date": null,
-        "streets": null
+        "data_rilevamento": "2026-12-05",
+        "start_date": "2026-09-14",
+        "end_date": "2026-10-02",
+        "streets": [
+          "Via Roma",
+          "Via del Valico a Pisa"
+        ]
       }
     },
     {
@@ -383,7 +417,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Minitrincea sigillata + riuso TIM)",
         "ordinanza": "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-09-14",
         "end_date": "2026-10-02",
         "streets": [
@@ -438,7 +472,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Installato (Opere civili completate)",
         "ordinanza": "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null,
@@ -489,7 +523,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -533,7 +567,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -577,7 +611,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -621,7 +655,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -665,7 +699,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -709,7 +743,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -753,7 +787,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -797,7 +831,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -841,7 +875,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -885,7 +919,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -929,7 +963,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -973,7 +1007,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1017,7 +1051,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1061,7 +1095,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1105,7 +1139,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1149,7 +1183,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Armadio ottico infrastrutturato",
         "ordinanza": "Ordinanza P.M. n. 95/2026 (Reg. Gen. 102/104/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null,
@@ -1200,7 +1234,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Armadio ottico infrastrutturato",
         "ordinanza": "Ordinanza P.M. n. 95/2026 (Reg. Gen. 102/104/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null,
@@ -1251,7 +1285,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Armadio ottico infrastrutturato",
         "ordinanza": "Ordinanza P.M. n. 95/2026 (Reg. Gen. 102/104/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null,
@@ -1302,7 +1336,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Installato (Opere civili completate)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1346,7 +1380,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1390,7 +1424,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1434,7 +1468,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1478,7 +1512,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1522,7 +1556,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1566,7 +1600,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1610,7 +1644,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1654,7 +1688,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1698,7 +1732,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1742,7 +1776,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1786,7 +1820,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1830,7 +1864,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1874,7 +1908,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1918,7 +1952,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1962,7 +1996,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -2006,7 +2040,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -2050,7 +2084,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -2216,7 +2250,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Posa Fibra Maggio-Giugno 2026 - Ripristino definitivo manto stradale Ord. 112/2026)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -2277,7 +2311,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Posa Fibra Maggio-Giugno 2026 - Ripristino definitivo manto stradale Ord. 112/2026)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -2678,7 +2712,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Infrastruttura BUL Infratel)",
         "ordinanza": null,
         "operatore": "Infratel / Open Fiber",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -2744,14 +2778,14 @@ window.FTTH_NETWORK_DATA = {
       },
       "properties": {
         "id": "099D51459541BFC79191",
-        "name": "Cantiere 1 NON ESEGUITO",
-        "category": "cantiere_non_eseguito",
+        "name": "Cantiere 1 ESEGUITO?",
+        "category": "cantiere_eseguito",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
-        "description": "Probabile riuso di pozzetti e cavidotti interrati SIP/Telecom sui corridoi Via Roma / Via Nenni. Con il riuso non sarebbero necessari nuovi scavi stradali o nuove ordinanze di viabilità.",
-        "raw_description": "<div>NEW: È probabile che verranno usati i vecchi pozzetti SIP (onnipresenti in questa zona) quindi non serviranno opere sull'asfalto e né tantomeno Ordinanze.<br></div><div>OLD: Si notano solamente dei segni blu (oltre ai soliti colori), che indicano Fibercop , sull'asfalto<br></div>",
+        "description": "NEW: È probabile che verranno usati i vecchi pozzetti SIP quindi non serviranno opere sull'asfalto e né tantomeno Ordinanze.\nOLD: Si notano solamente dei segni blu (oltre ai soliti colori), che indicano Fibercop , sull'asfalto",
+        "raw_description": "<div>NEW: È probabile che verranno usati i vecchi pozzetti SIP quindi non serviranno opere sull'asfalto e né tantomeno Ordinanze.<br></div><div>OLD: Si notano solamente dei segni blu (oltre ai soliti colori), che indicano Fibercop , sull'asfalto<br></div>",
         "icon": "traffic-cone",
-        "color": "#fbc02d",
+        "color": "#f57c00",
         "length_m": 513.7,
         "length_km": 0.514,
         "area_m2": 0,
@@ -2772,23 +2806,23 @@ window.FTTH_NETWORK_DATA = {
           "orario_giornaliero": "08:00 - 18:00 feriali",
           "richiedente": "Fastweb S.p.A. per rete FTTH FiberCop",
           "vie_interessate": [
-            "Via Roma",
-            "Via Nenni"
+            "Via Nenni",
+            "Via Roma"
           ],
           "file_pdf": "data/ordinanze/ordinanza_95_2026_collesalvetti_cantiere1.pdf",
-          "stato_base": "riuso_previsto",
-          "note_slittamento": "Probabile riuso di pozzetti e cavidotti interrati SIP/Telecom sui corridoi Via Roma / Via Nenni. Con il riuso non sarebbero necessari nuovi scavi stradali o nuove ordinanze di viabilità."
+          "stato_base": "probable_sip_reuse_done",
+          "note_slittamento": "Tratta inferita come eseguita mediante riuso dei pozzetti e cavidotti interrati SIP/Telecom esistenti senza nuovi scavi stradali."
         },
-        "status": "riuso_previsto",
-        "status_label": "Riuso probabile dei cavidotti SIP/Telecom",
+        "status": "probable_sip_reuse_done",
+        "status_label": "Eseguito (Probabile riuso pozzetti SIP/Telecom)",
         "ordinanza": "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-09-14",
         "end_date": "2026-10-02",
         "streets": [
-          "Via Roma",
-          "Via Nenni"
+          "Via Nenni",
+          "Via Roma"
         ]
       }
     },
@@ -2882,7 +2916,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Minitrincea sigillata + riuso TIM)",
         "ordinanza": "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-09-14",
         "end_date": "2026-10-02",
         "streets": [
@@ -2964,14 +2998,14 @@ window.FTTH_NETWORK_DATA = {
       },
       "properties": {
         "id": "0B6DD449B041BFC99520",
-        "name": "Cantiere 1 NON ESEGUITO",
-        "category": "cantiere_non_eseguito",
+        "name": "Cantiere 1 ESEGUITO?",
+        "category": "cantiere_eseguito",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
-        "description": "Probabile riuso di pozzetti e cavidotti interrati SIP/Telecom sui corridoi Via Roma / Via Nenni. Con il riuso non sarebbero necessari nuovi scavi stradali o nuove ordinanze di viabilità.",
+        "description": "NEW: È probabile che verranno usati i vecchi pozzetti SIP (onnipresenti in questa zona) quindi non serviranno opere sull'asfalto e né tantomeno Ordinanze.\nOLD: Si notano solamente dei segni blu (oltre ai soliti colori), che indicano Fibercop , sull'asfalto",
         "raw_description": "<div>NEW: È probabile che verranno usati i vecchi pozzetti SIP (onnipresenti in questa zona) quindi non serviranno opere sull'asfalto e né tantomeno Ordinanze.<br></div><div>OLD: Si notano solamente dei segni blu (oltre ai soliti colori), che indicano Fibercop , sull'asfalto<br></div>",
         "icon": "traffic-cone",
-        "color": "#fbc02d",
+        "color": "#f57c00",
         "length_m": 340.9,
         "length_km": 0.341,
         "area_m2": 0,
@@ -2992,23 +3026,23 @@ window.FTTH_NETWORK_DATA = {
           "orario_giornaliero": "08:00 - 18:00 feriali",
           "richiedente": "Fastweb S.p.A. per rete FTTH FiberCop",
           "vie_interessate": [
-            "Via Roma",
-            "Via Nenni"
+            "Via Nenni",
+            "Via Roma"
           ],
           "file_pdf": "data/ordinanze/ordinanza_95_2026_collesalvetti_cantiere1.pdf",
-          "stato_base": "riuso_previsto",
-          "note_slittamento": "Probabile riuso di pozzetti e cavidotti interrati SIP/Telecom sui corridoi Via Roma / Via Nenni. Con il riuso non sarebbero necessari nuovi scavi stradali o nuove ordinanze di viabilità."
+          "stato_base": "probable_sip_reuse_done",
+          "note_slittamento": "Tratta inferita come eseguita mediante riuso dei pozzetti e cavidotti interrati SIP/Telecom esistenti senza nuovi scavi stradali."
         },
-        "status": "riuso_previsto",
-        "status_label": "Riuso probabile dei cavidotti SIP/Telecom",
+        "status": "probable_sip_reuse_done",
+        "status_label": "Eseguito (Probabile riuso pozzetti SIP/Telecom)",
         "ordinanza": "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-09-14",
         "end_date": "2026-10-02",
         "streets": [
-          "Via Roma",
-          "Via Nenni"
+          "Via Nenni",
+          "Via Roma"
         ]
       }
     },
@@ -3204,7 +3238,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -3377,7 +3411,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -3463,7 +3497,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Piano PA Connessa)",
         "ordinanza": null,
         "operatore": "Fastweb / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null,
@@ -3591,7 +3625,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Piano PA Connessa)",
         "ordinanza": null,
         "operatore": "Fastweb / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null,
@@ -3796,7 +3830,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -3964,7 +3998,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4113,7 +4147,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Posa condotte ultimata)",
         "ordinanza": "Ordinanza P.M. n. 95/2026 (Reg. Gen. 102/104/2026) + Proroga Ord. n. 111 del 16/10/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-09-21",
         "end_date": "2026-10-23",
         "streets": [
@@ -4197,7 +4231,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Posa condotte ultimata)",
         "ordinanza": "Ordinanza P.M. n. 95/2026 (Reg. Gen. 102/104/2026) + Proroga Ord. n. 111 del 16/10/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-09-21",
         "end_date": "2026-10-23",
         "streets": [
@@ -4301,7 +4335,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Posa condotte ultimata)",
         "ordinanza": "Ordinanza P.M. n. 95/2026 (Reg. Gen. 102/104/2026) + Proroga Ord. n. 111 del 16/10/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-09-21",
         "end_date": "2026-10-23",
         "streets": [
@@ -4367,7 +4401,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Dorsale Fibra SP555)",
         "ordinanza": "Autorizzazione Provinciale SP555 (Luglio 2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4503,7 +4537,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Infrastruttura BUL Infratel)",
         "ordinanza": null,
         "operatore": "Infratel / Open Fiber",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4569,7 +4603,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Posa Fibra Maggio-Giugno 2026 - Ripristino definitivo manto stradale Ord. 112/2026)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4625,7 +4659,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Posa Fibra Maggio-Giugno 2026 - Ripristino definitivo manto stradale Ord. 112/2026)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4676,7 +4710,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Posa Fibra Maggio-Giugno 2026 - Ripristino definitivo manto stradale Ord. 112/2026)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4737,7 +4771,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Posa Fibra Maggio-Giugno 2026 - Ripristino definitivo manto stradale Ord. 112/2026)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4781,7 +4815,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4849,7 +4883,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Autorizzato / Avvio programmato (19/10 - 23/10)",
         "ordinanza": "Ordinanza P.M. n. 105/2026 + Concessione Suolo n. 77/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-10-19",
         "end_date": "2026-10-23",
         "streets": [
@@ -4960,7 +4994,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Autorizzato / Avvio programmato (19/10 - 23/10)",
         "ordinanza": "Ordinanza P.M. n. 105/2026 + Concessione Suolo n. 77/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-10-19",
         "end_date": "2026-10-23",
         "streets": [
@@ -5051,7 +5085,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Autorizzato / Avvio programmato (19/10 - 23/10)",
         "ordinanza": "Ordinanza P.M. n. 105/2026 + Concessione Suolo n. 77/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-10-19",
         "end_date": "2026-10-23",
         "streets": [
@@ -5132,7 +5166,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Autorizzato / Avvio programmato (19/10 - 23/10)",
         "ordinanza": "Ordinanza P.M. n. 105/2026 + Concessione Suolo n. 77/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-10-19",
         "end_date": "2026-10-23",
         "streets": [
@@ -5249,7 +5283,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Anello raccordo rotatoria + 4 pozzetti)",
         "ordinanza": "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-09-14",
         "end_date": "2026-10-02",
         "streets": [
@@ -5383,7 +5417,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Posa condotte ultimata)",
         "ordinanza": "Ordinanza P.M. n. 95/2026 (Reg. Gen. 102/104/2026) + Proroga Ord. n. 111 del 16/10/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-09-21",
         "end_date": "2026-10-23",
         "streets": [
@@ -5473,7 +5507,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Opere civili)",
         "ordinanza": "110/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-10-26",
         "end_date": "2026-11-20",
         "streets": [
@@ -5587,7 +5621,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Opere civili)",
         "ordinanza": "110/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-10-26",
         "end_date": "2026-11-20",
         "streets": [
@@ -5687,7 +5721,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Opere civili)",
         "ordinanza": "110/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-10-26",
         "end_date": "2026-11-20",
         "streets": [
@@ -5769,7 +5803,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Opere civili)",
         "ordinanza": "110/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-10-26",
         "end_date": "2026-11-20",
         "streets": [
@@ -5823,7 +5857,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Deposito materiali attivo",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -5879,14 +5913,14 @@ window.FTTH_NETWORK_DATA = {
       },
       "properties": {
         "id": "031048DE5942FB3FB694",
-        "name": "Cantiere 2 PROG. ESECUTIVA",
-        "category": "cantiere_progettazione_esecutiva",
+        "name": "Cantiere 2 ESEGUITO",
+        "category": "cantiere_eseguito",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
-        "description": "Survey 05/11/2026: Road spray paint markings and staged industrial Fender microduct reels already observed on-site. Tied to Municipal Ordinance PM n. 118/2026 (Aut. 28/2026), operative 16/11/2026 - 04/12/2026.",
+        "description": "Tratta Cantiere 2 Collesalvetti completata al rilievo del 04/12/2026 (Ordinanza P.M. n. 118/2026).",
         "raw_description": "",
         "icon": "traffic-cone",
-        "color": "#ffd700",
+        "color": "#388e3c",
         "length_m": 288.1,
         "length_km": 0.288,
         "area_m2": 0,
@@ -5914,18 +5948,18 @@ window.FTTH_NETWORK_DATA = {
             "Via Guido Rossa"
           ],
           "file_pdf": "data/ordinanze/17991_AltreOrdinanze_Copia_125_2026.pdf",
-          "stato_base": "staged_for_digging",
-          "note_slittamento": "Survey 05/11/2026: Road spray paint markings and staged industrial Fender microduct reels already observed on-site. Tied to Municipal Ordinance PM n. 118/2026 (Aut. 28/2026), operative 16/11/2026 - 04/12/2026.",
+          "stato_base": "eseguito",
+          "note_slittamento": "Tratta Cantiere 2 Collesalvetti completata al rilievo del 04/12/2026 (Ordinanza P.M. n. 118/2026).",
           "concessione": {
             "numero": "86/2026",
             "file_pdf": "data/ordinanze/pdf/2026-11-11_COLLE_CONC_86_Fibercop_Collesalvetti.pdf"
           }
         },
-        "status": "executive_design",
-        "status_label": "Progettazione esecutiva (Marcature e corrugati sul posto)",
+        "status": "completato",
+        "status_label": "Completato (Opere civili)",
         "ordinanza": "Ordinanza P.M. n. 118/2026 (Reg. Gen. 125/2026, Aut. 28/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-11-16",
         "end_date": "2026-12-04",
         "streets": [
@@ -5933,7 +5967,8 @@ window.FTTH_NETWORK_DATA = {
           "Via del Valico a Pisa",
           "Via del Vione",
           "Via Guido Rossa"
-        ]
+        ],
+        "civil_status": "civil_works_done"
       }
     },
     {
@@ -5970,8 +6005,8 @@ window.FTTH_NETWORK_DATA = {
         "category": "cantiere_progettazione_esecutiva",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
-        "description": "Survey 05/11/2026: Road spray paint markings and staged industrial Fender microduct reels already observed on-site. Tied to Municipal Ordinance PM n. 118/2026 (Aut. 28/2026), operative 16/11/2026 - 04/12/2026.",
-        "raw_description": "",
+        "description": "Non ancora eseguito stando al rilievo del 04/12. Ma sono visibili segni pre-scavo",
+        "raw_description": "<div>Non ancora eseguito stando al rilievo del 04/12. Ma sono visibili segni pre-scavo<br></div>",
         "icon": "traffic-cone",
         "color": "#ffd700",
         "length_m": 105.9,
@@ -6012,7 +6047,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Progettazione esecutiva (Marcature e corrugati sul posto)",
         "ordinanza": "Ordinanza P.M. n. 118/2026 (Reg. Gen. 125/2026, Aut. 28/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-11-16",
         "end_date": "2026-12-04",
         "streets": [
@@ -6030,18 +6065,18 @@ window.FTTH_NETWORK_DATA = {
         "type": "LineString",
         "coordinates": [
           [
-            10.47400153158203,
-            43.59547372657929,
+            10.47477706104646,
+            43.59589467336551,
             0.0
           ],
           [
-            10.47463787364811,
-            43.59532359134106,
+            10.47475228571793,
+            43.59608427367818,
             0.0
           ],
           [
-            10.47479839983258,
-            43.59542394875644,
+            10.47473206590407,
+            43.5963222406731,
             0.0
           ],
           [
@@ -6068,16 +6103,16 @@ window.FTTH_NETWORK_DATA = {
       },
       "properties": {
         "id": "0AFA98819242FB416540",
-        "name": "Cantiere 2 PROG. ESECUTIVA",
-        "category": "cantiere_progettazione_esecutiva",
+        "name": "Cantiere 2 ESEGUITO",
+        "category": "cantiere_eseguito",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
-        "description": "Survey 05/11/2026: Road spray paint markings and staged industrial Fender microduct reels already observed on-site. Tied to Municipal Ordinance PM n. 118/2026 (Aut. 28/2026), operative 16/11/2026 - 04/12/2026.",
-        "raw_description": "",
+        "description": "Rilievo del 04/12",
+        "raw_description": "<div>Rilievo del 04/12</div>",
         "icon": "traffic-cone",
-        "color": "#ffd700",
-        "length_m": 493.7,
-        "length_km": 0.494,
+        "color": "#388e3c",
+        "length_m": 370.4,
+        "length_km": 0.37,
         "area_m2": 0,
         "area_km2": 0.0,
         "lookAt": {
@@ -6103,18 +6138,18 @@ window.FTTH_NETWORK_DATA = {
             "Via Guido Rossa"
           ],
           "file_pdf": "data/ordinanze/17991_AltreOrdinanze_Copia_125_2026.pdf",
-          "stato_base": "staged_for_digging",
-          "note_slittamento": "Survey 05/11/2026: Road spray paint markings and staged industrial Fender microduct reels already observed on-site. Tied to Municipal Ordinance PM n. 118/2026 (Aut. 28/2026), operative 16/11/2026 - 04/12/2026.",
+          "stato_base": "eseguito",
+          "note_slittamento": "Rilievo del 04/12",
           "concessione": {
             "numero": "86/2026",
             "file_pdf": "data/ordinanze/pdf/2026-11-11_COLLE_CONC_86_Fibercop_Collesalvetti.pdf"
           }
         },
-        "status": "executive_design",
-        "status_label": "Progettazione esecutiva (Marcature e corrugati sul posto)",
+        "status": "completato",
+        "status_label": "Completato (Opere civili)",
         "ordinanza": "Ordinanza P.M. n. 118/2026 (Reg. Gen. 125/2026, Aut. 28/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-11-16",
         "end_date": "2026-12-04",
         "streets": [
@@ -6122,7 +6157,8 @@ window.FTTH_NETWORK_DATA = {
           "Via del Valico a Pisa",
           "Via del Vione",
           "Via Guido Rossa"
-        ]
+        ],
+        "civil_status": "civil_works_done"
       }
     },
     {
@@ -6211,7 +6247,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Completato (Opere civili)",
         "ordinanza": "Ordinanza P.M. n. 118/2026 (Reg. Gen. 125/2026, Aut. 28/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": "2026-11-16",
         "end_date": "2026-12-04",
         "streets": [
@@ -6236,11 +6272,11 @@ window.FTTH_NETWORK_DATA = {
       },
       "properties": {
         "id": "0667475FB04339508B70",
-        "name": "C [] ARLO",
+        "name": "C [14] ARLO",
         "category": "arlo",
         "frazione": "Collesalvetti",
         "geom_type": "Point",
-        "description": "Installato il 20/11. Secondo ARLO 384 del capoluogo, montato su plinto in calcestruzzo in Via Roma, accanto a C [01] ARL. Numerazione esterna in attesa.",
+        "description": "Secondo ARLO 384 del capoluogo (C [14] ARLO), montato su plinto in calcestruzzo il 20/11/2026 in Via Roma / Via del Valico a Pisa accanto a C [01] ARL. Etichetta numerica ufficiale 14 verificata sul posto il 27/11/2026; associato a CRO LIVOITA0062 (58601M, ATTIVO dal 09/11/2026).",
         "raw_description": "<div>Installato il 20/11<br></div>",
         "icon": "optical-cabinet",
         "color": "#fbc02d",
@@ -6261,7 +6297,7 @@ window.FTTH_NETWORK_DATA = {
         "status_label": "Installato (Opere civili completate)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-11-20",
+        "data_rilevamento": "2026-12-05",
         "start_date": null,
         "end_date": null,
         "streets": null,
@@ -6275,7 +6311,1019 @@ window.FTTH_NETWORK_DATA = {
           "status": "ATTIVO",
           "availability_date": "2026-11-09"
         },
-        "wholesale_binding": "tentative"
+        "wholesale_binding": "verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "00FDE72DB8435E807A3F",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.47402612889312,
+            43.59650255570573,
+            0.0
+          ],
+          [
+            10.47369258850184,
+            43.59644635251229,
+            0.0
+          ],
+          [
+            10.47366200571657,
+            43.59639374264482,
+            0.0
+          ],
+          [
+            10.47387408175005,
+            43.59591151832645,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "00FDE72DB8435E807A3F",
+        "name": "Cantiere 2 ESEGUITO",
+        "category": "cantiere_eseguito",
+        "frazione": "Collesalvetti",
+        "geom_type": "LineString",
+        "description": "Tratta Cantiere 2 Collesalvetti completata al rilievo del 04/12/2026 (Ordinanza P.M. n. 118/2026).",
+        "raw_description": "",
+        "icon": "traffic-cone",
+        "color": "#388e3c",
+        "length_m": 90.2,
+        "length_km": 0.09,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.4738685333067,
+          "latitude": 43.59591490870989,
+          "altitude": 13.35289614121514,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 325.8299501164583
+        },
+        "cantiere": {
+          "id_ordinanza": "PM-COLLE-ORD-118-2026",
+          "codice_ordinanza": "Ordinanza P.M. n. 118/2026 (Reg. Gen. 125/2026, Aut. 28/2026)",
+          "data_ordinanza": "09/11/2026",
+          "inizio_lavori": "2026-11-16T08:00:00+01:00",
+          "fine_lavori": "2026-12-04T18:00:00+01:00",
+          "orario_giornaliero": "08:00 - 18:00 feriali",
+          "richiedente": "Fastweb",
+          "vie_interessate": [
+            "Via Roma",
+            "Via del Valico a Pisa",
+            "Via del Vione",
+            "Via Guido Rossa"
+          ],
+          "file_pdf": "data/ordinanze/17991_AltreOrdinanze_Copia_125_2026.pdf",
+          "stato_base": "eseguito",
+          "note_slittamento": "Tratta Cantiere 2 Collesalvetti completata al rilievo del 04/12/2026 (Ordinanza P.M. n. 118/2026).",
+          "concessione": {
+            "numero": "86/2026",
+            "file_pdf": "data/ordinanze/pdf/2026-11-11_COLLE_CONC_86_Fibercop_Collesalvetti.pdf"
+          }
+        },
+        "status": "completato",
+        "status_label": "Completato (Opere civili)",
+        "ordinanza": "Ordinanza P.M. n. 118/2026 (Reg. Gen. 125/2026, Aut. 28/2026)",
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-05",
+        "start_date": "2026-11-16",
+        "end_date": "2026-12-04",
+        "streets": [
+          "Via Roma",
+          "Via del Valico a Pisa",
+          "Via del Vione",
+          "Via Guido Rossa"
+        ],
+        "civil_status": "civil_works_done"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "070431457A435E825D6A",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.47476842251023,
+            43.59567497555213,
+            0.0
+          ],
+          [
+            10.47479705468804,
+            43.59542720764282,
+            0.0
+          ],
+          [
+            10.47461200216402,
+            43.59532903795294,
+            0.0
+          ],
+          [
+            10.47412893925798,
+            43.5954506784061,
+            0.0
+          ],
+          [
+            10.47398700731219,
+            43.59576327765565,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "070431457A435E825D6A",
+        "name": "Cantiere 2 ESEGUITO",
+        "category": "cantiere_eseguito",
+        "frazione": "Collesalvetti",
+        "geom_type": "LineString",
+        "description": "Tratta Cantiere 2 Collesalvetti completata al rilievo del 04/12/2026 (Ordinanza P.M. n. 118/2026).",
+        "raw_description": "",
+        "icon": "traffic-cone",
+        "color": "#388e3c",
+        "length_m": 123.9,
+        "length_km": 0.124,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.47398228157608,
+          "latitude": 43.59576322381305,
+          "altitude": 13.38212901431135,
+          "heading": 7.239574755133246e-11,
+          "tilt": 0.0,
+          "range": 213.7025651689328
+        },
+        "cantiere": {
+          "id_ordinanza": "PM-COLLE-ORD-118-2026",
+          "codice_ordinanza": "Ordinanza P.M. n. 118/2026 (Reg. Gen. 125/2026, Aut. 28/2026)",
+          "data_ordinanza": "09/11/2026",
+          "inizio_lavori": "2026-11-16T08:00:00+01:00",
+          "fine_lavori": "2026-12-04T18:00:00+01:00",
+          "orario_giornaliero": "08:00 - 18:00 feriali",
+          "richiedente": "Fastweb",
+          "vie_interessate": [
+            "Via Roma",
+            "Via del Valico a Pisa",
+            "Via del Vione",
+            "Via Guido Rossa"
+          ],
+          "file_pdf": "data/ordinanze/17991_AltreOrdinanze_Copia_125_2026.pdf",
+          "stato_base": "eseguito",
+          "note_slittamento": "Tratta Cantiere 2 Collesalvetti completata al rilievo del 04/12/2026 (Ordinanza P.M. n. 118/2026).",
+          "concessione": {
+            "numero": "86/2026",
+            "file_pdf": "data/ordinanze/pdf/2026-11-11_COLLE_CONC_86_Fibercop_Collesalvetti.pdf"
+          }
+        },
+        "status": "completato",
+        "status_label": "Completato (Opere civili)",
+        "ordinanza": "Ordinanza P.M. n. 118/2026 (Reg. Gen. 125/2026, Aut. 28/2026)",
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-05",
+        "start_date": "2026-11-16",
+        "end_date": "2026-12-04",
+        "streets": [
+          "Via Roma",
+          "Via del Valico a Pisa",
+          "Via del Vione",
+          "Via Guido Rossa"
+        ],
+        "civil_status": "civil_works_done"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0EE86AF60F437763D920",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46274967403253,
+            43.60750541438711,
+            0.0
+          ],
+          [
+            10.46299948514406,
+            43.60749486292764,
+            0.0
+          ],
+          [
+            10.46418890020666,
+            43.60752783997844,
+            0.0
+          ],
+          [
+            10.46482949300315,
+            43.60755291286915,
+            0.0
+          ],
+          [
+            10.46557097663471,
+            43.60758272297589,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0EE86AF60F437763D920",
+        "name": "[?] Dorsale interna Case Rosa",
+        "category": "internal_backbone_prep",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Started December 2, 2026 inside the 'Case Rosa' condominium complex (Via Giovanni Falcone). FiberCop is pre-deploying internal optical spines and splicing building PTEs via legacy underground ducts without requiring municipal road-cut ordinances, ahead of the primary feeder/ARLO connection in Vicarello.",
+        "raw_description": "<div>Il giorno 2 dicembre, nell'ombra, nel complesso di condomini \"Case Rosa\" in via Giovanni Falcone, è cominciata la preparazione di una espansione interna di infrastruttura FTTH. Questo nonostante manchi un collegamento ad un ARLO. Probabilmente Fibercop, senza chiedere permessi al comune (perché non ne ha bisogno) si sta preparando a portare la dorsale secondaria a Vicarello e intanto porta le fibre (con giunzione ai PTE) nel complesso di condomini più denso e moderno di Vicarello.<br></div>",
+        "icon": "fiber-cable",
+        "color": "#8b5cf6",
+        "length_m": 227.4,
+        "length_km": 0.227,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46453377499205,
+          "latitude": 43.60781522005345,
+          "altitude": 9.68866553299831,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 274.172852365773
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Soffiaggio / predisposizione dorsale interna (Case Rosa)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "076689776843776430AC",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46387687516088,
+            43.60789261435949,
+            0.0
+          ],
+          [
+            10.4641352130599,
+            43.60775816169055,
+            0.0
+          ],
+          [
+            10.46435922996366,
+            43.60790181189368,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "076689776843776430AC",
+        "name": "[?] Fibre dal pozzetto ai PTE",
+        "category": "pte_drop",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
+        "raw_description": "",
+        "icon": "fiber-cable",
+        "color": "#bc47ab",
+        "length_m": 49.7,
+        "length_km": 0.05,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46453377499205,
+          "latitude": 43.60781522005345,
+          "altitude": 9.68866553299831,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 274.172852365773
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Raccordo ottico pozzetto–PTE (Case Rosa)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "087323BDFD4377647A0F",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46418409525796,
+            43.60730457621548,
+            0.0
+          ],
+          [
+            10.46442496889962,
+            43.60716792753175,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "087323BDFD4377647A0F",
+        "name": "[?] Fibre dal pozzetto ai PTE",
+        "category": "pte_drop",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
+        "raw_description": "",
+        "icon": "fiber-cable",
+        "color": "#bc47ab",
+        "length_m": 24.6,
+        "length_km": 0.025,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46440186336551,
+          "latitude": 43.60747662117959,
+          "altitude": 9.225054867602005,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 169.9136597833058
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Raccordo ottico pozzetto–PTE (Case Rosa)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "079477D3DB4377649B10",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46416710969365,
+            43.60728703260887,
+            0.0
+          ],
+          [
+            10.46393982038899,
+            43.60717091680464,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "079477D3DB4377649B10",
+        "name": "[?] Fibre dal pozzetto ai PTE",
+        "category": "pte_drop",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
+        "raw_description": "",
+        "icon": "fiber-cable",
+        "color": "#bc47ab",
+        "length_m": 22.4,
+        "length_km": 0.022,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46439792652776,
+          "latitude": 43.60759706177365,
+          "altitude": 9.089641681410859,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 363.3241208247637
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Raccordo ottico pozzetto–PTE (Case Rosa)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0291DFC0B8437764CF88",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46500480287033,
+            43.60741729193681,
+            0.0
+          ],
+          [
+            10.46496793208635,
+            43.60756576643125,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0291DFC0B8437764CF88",
+        "name": "[?] Fibre dal pozzetto ai PTE",
+        "category": "pte_drop",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
+        "raw_description": "",
+        "icon": "fiber-cable",
+        "color": "#bc47ab",
+        "length_m": 16.8,
+        "length_km": 0.017,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46439792656083,
+          "latitude": 43.60759706176854,
+          "altitude": 9.064567266307195,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 363.3491526320722
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Raccordo ottico pozzetto–PTE (Case Rosa)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0419A4FC52437764F817",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46495792614511,
+            43.60756990934417,
+            0.0
+          ],
+          [
+            10.46508103445896,
+            43.60770447745848,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0419A4FC52437764F817",
+        "name": "[?] Fibre dal pozzetto ai PTE",
+        "category": "pte_drop",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
+        "raw_description": "",
+        "icon": "fiber-cable",
+        "color": "#bc47ab",
+        "length_m": 17.9,
+        "length_km": 0.018,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46439792656083,
+          "latitude": 43.60759706176854,
+          "altitude": 9.064567266307195,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 363.3491526320722
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Raccordo ottico pozzetto–PTE (Case Rosa)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0FF1C65B234377653F1E",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46363085985058,
+            43.6075218234482,
+            0.0
+          ],
+          [
+            10.46328104833654,
+            43.60766237864749,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0FF1C65B234377653F1E",
+        "name": "[?] Fibre dal pozzetto ai PTE",
+        "category": "pte_drop",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
+        "raw_description": "",
+        "icon": "fiber-cable",
+        "color": "#bc47ab",
+        "length_m": 32.2,
+        "length_km": 0.032,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46343274636504,
+          "latitude": 43.60751916981951,
+          "altitude": 9.300405684490915,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 108.3023161923848
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Raccordo ottico pozzetto–PTE (Case Rosa)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0D9D207EA14377655B33",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46362903973518,
+            43.60750762489187,
+            0.0
+          ],
+          [
+            10.46332643895163,
+            43.60734143026492,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0D9D207EA14377655B33",
+        "name": "[?] Fibre dal pozzetto ai PTE",
+        "category": "pte_drop",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
+        "raw_description": "",
+        "icon": "fiber-cable",
+        "color": "#bc47ab",
+        "length_m": 30.6,
+        "length_km": 0.031,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46343274636504,
+          "latitude": 43.60751916981951,
+          "altitude": 9.300405684490915,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 108.3023161923848
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Raccordo ottico pozzetto–PTE (Case Rosa)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0EE9DE3BB143776E85EB",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46413588873793,
+            43.6079240274987,
+            0.0
+          ],
+          [
+            10.46418758955394,
+            43.60711101543914,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0EE9DE3BB143776E85EB",
+        "name": "[?] Dorsale interna Case Rosa",
+        "category": "internal_backbone_prep",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Started December 2, 2026 inside the 'Case Rosa' condominium complex (Via Giovanni Falcone). FiberCop is pre-deploying internal optical spines and splicing building PTEs via legacy underground ducts without requiring municipal road-cut ordinances, ahead of the primary feeder/ARLO connection in Vicarello.",
+        "raw_description": "<div>Il giorno 2 dicembre, nell'ombra, nel complesso di condomini \"Case Rosa\" in via Giovanni Falcone, è cominciata la preparazione di una espansione interna di infrastruttura FTTH. Questo nonostante manchi un collegamento ad un ARLO. Probabilmente Fibercop, senza chiedere permessi al comune (perché non ne ha bisogno) si sta preparando a portare la dorsale secondaria a Vicarello e intanto porta le fibre (con giunzione ai PTE) nel complesso di condomini più denso e moderno di Vicarello.<br></div>",
+        "icon": "fiber-cable",
+        "color": "#8b5cf6",
+        "length_m": 90.5,
+        "length_km": 0.09,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46425350150022,
+          "latitude": 43.60754853604304,
+          "altitude": 9.457897424042503,
+          "heading": 82.55693040533326,
+          "tilt": 0.0,
+          "range": 207.9666887673739
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Soffiaggio / predisposizione dorsale interna (Case Rosa)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "05C8049E464377729416",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.46418036881717,
+          43.60753253118486,
+          9.143036647297462
+        ]
+      },
+      "properties": {
+        "id": "05C8049E464377729416",
+        "name": "Pozzetto SIP",
+        "category": "legacy_manhole",
+        "frazione": "Vicarello",
+        "geom_type": "Point",
+        "description": "Pozzetto SIP censito nel complesso Case Rosa (Via Giovanni Falcone, Vicarello) per il riuso dei cavidotti interrati esistenti.",
+        "raw_description": "",
+        "icon": "manhole",
+        "color": "#fbc02d",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46413081289964,
+          "latitude": 43.60753732391084,
+          "altitude": 9.140660950436327,
+          "heading": 94.25018180229057,
+          "tilt": 0.0,
+          "range": 86.89831309082365
+        },
+        "cantiere": null,
+        "status": "riuso_esistente",
+        "status_label": "Pozzetto SIP/Telecom preesistente (riuso cavidotti)",
+        "ordinanza": null,
+        "operatore": "TIM / FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "03CF54096C437773B080",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.46417519718677,
+          43.60728109185501,
+          17.29105754367557
+        ]
+      },
+      "properties": {
+        "id": "03CF54096C437773B080",
+        "name": "Pozzetto SIP",
+        "category": "legacy_manhole",
+        "frazione": "Vicarello",
+        "geom_type": "Point",
+        "description": "Pozzetto SIP censito nel complesso Case Rosa (Via Giovanni Falcone, Vicarello) per il riuso dei cavidotti interrati esistenti.",
+        "raw_description": "",
+        "icon": "manhole",
+        "color": "#fbc02d",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46411774848505,
+          "latitude": 43.60731859796059,
+          "altitude": 15.10320798420702,
+          "heading": 94.25017279167669,
+          "tilt": 0.0,
+          "range": 80.93575976752618
+        },
+        "cantiere": null,
+        "status": "riuso_esistente",
+        "status_label": "Pozzetto SIP/Telecom preesistente (riuso cavidotti)",
+        "ordinanza": null,
+        "operatore": "TIM / FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0B7B67AF9D437773E730",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.46363920322445,
+          43.60752899610814,
+          9.102012957071473
+        ]
+      },
+      "properties": {
+        "id": "0B7B67AF9D437773E730",
+        "name": "Pozzetto Telecom",
+        "category": "legacy_manhole",
+        "frazione": "Vicarello",
+        "geom_type": "Point",
+        "description": "Pozzetto Telecom censito nel complesso Case Rosa (Via Giovanni Falcone, Vicarello) per il riuso dei cavidotti interrati esistenti.",
+        "raw_description": "",
+        "icon": "manhole",
+        "color": "#fbc02d",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46400603952433,
+          "latitude": 43.60749892137855,
+          "altitude": 9.105059234054318,
+          "heading": 94.25010374481985,
+          "tilt": 0.0,
+          "range": 68.25014973073849
+        },
+        "cantiere": null,
+        "status": "riuso_esistente",
+        "status_label": "Pozzetto SIP/Telecom preesistente (riuso cavidotti)",
+        "ordinanza": null,
+        "operatore": "TIM / FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "07E680FDAF4377741F2C",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.46414375563382,
+          43.6077603659287,
+          9.517042028879075
+        ]
+      },
+      "properties": {
+        "id": "07E680FDAF4377741F2C",
+        "name": "Pozzetto SIP",
+        "category": "legacy_manhole",
+        "frazione": "Vicarello",
+        "geom_type": "Point",
+        "description": "Pozzetto SIP censito nel complesso Case Rosa (Via Giovanni Falcone, Vicarello) per il riuso dei cavidotti interrati esistenti.",
+        "raw_description": "",
+        "icon": "manhole",
+        "color": "#fbc02d",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46420471364862,
+          "latitude": 43.60779096787408,
+          "altitude": 9.67666181411387,
+          "heading": 94.25025196397117,
+          "tilt": 0.0,
+          "range": 82.54656236223127
+        },
+        "cantiere": null,
+        "status": "riuso_esistente",
+        "status_label": "Pozzetto SIP/Telecom preesistente (riuso cavidotti)",
+        "ordinanza": null,
+        "operatore": "TIM / FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "005741F40E4377744513",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.46496243700172,
+          43.60756123387339,
+          9.758798218389565
+        ]
+      },
+      "properties": {
+        "id": "005741F40E4377744513",
+        "name": "Pozzetto SIP",
+        "category": "legacy_manhole",
+        "frazione": "Vicarello",
+        "geom_type": "Point",
+        "description": "Pozzetto SIP censito nel complesso Case Rosa (Via Giovanni Falcone, Vicarello) per il riuso dei cavidotti interrati esistenti.",
+        "raw_description": "",
+        "icon": "manhole",
+        "color": "#fbc02d",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46472344523818,
+          "latitude": 43.60761725517208,
+          "altitude": 9.696299828789188,
+          "heading": 94.2506097411701,
+          "tilt": 0.0,
+          "range": 82.5269251411737
+        },
+        "cantiere": null,
+        "status": "riuso_esistente",
+        "status_label": "Pozzetto SIP/Telecom preesistente (riuso cavidotti)",
+        "ordinanza": null,
+        "operatore": "TIM / FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0D79B194934377747989",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.46558209871159,
+          43.60758275503873,
+          10.0910928772626
+        ]
+      },
+      "properties": {
+        "id": "0D79B194934377747989",
+        "name": "Pozzetto SIP",
+        "category": "legacy_manhole",
+        "frazione": "Vicarello",
+        "geom_type": "Point",
+        "description": "Pozzetto SIP censito nel complesso Case Rosa (Via Giovanni Falcone, Vicarello) per il riuso dei cavidotti interrati esistenti.",
+        "raw_description": "",
+        "icon": "manhole",
+        "color": "#fbc02d",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46541694588811,
+          "latitude": 43.60766118251414,
+          "altitude": 10.23120863624514,
+          "heading": 94.25108805965564,
+          "tilt": 0.0,
+          "range": 81.99200932554959
+        },
+        "cantiere": null,
+        "status": "riuso_esistente",
+        "status_label": "Pozzetto SIP/Telecom preesistente (riuso cavidotti)",
+        "ordinanza": null,
+        "operatore": "TIM / FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "074AC561CE43777818A4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.46276089721009,
+          43.60754697590122,
+          9.225087622371023
+        ]
+      },
+      "properties": {
+        "id": "074AC561CE43777818A4",
+        "name": "Coppia di fibre",
+        "category": "materials_depot",
+        "frazione": "Vicarello",
+        "geom_type": "Point",
+        "description": "Bobina Tecnikabel – Cavo dorsale/secondaria da 144 fibre (guaina nera)",
+        "raw_description": "<div>Bobina Tecnikabel – Cavo dorsale/secondaria da 144 fibre (guaina nera)<br></div>",
+        "icon": "cable-reel",
+        "color": "#fbc02d",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46324369335763,
+          "latitude": 43.60747510016529,
+          "altitude": 9.379606608460975,
+          "heading": 207.5716896218566,
+          "tilt": 0.0,
+          "range": 198.1212617561324
+        },
+        "cantiere": null,
+        "status": "attivo",
+        "status_label": "Deposito materiali attivo",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "08FD5A6F0D4377787C4F",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.46405124131228,
+          43.60748201582562,
+          12.35301756754847
+        ]
+      },
+      "properties": {
+        "id": "08FD5A6F0D4377787C4F",
+        "name": "Coppie di fibre",
+        "category": "materials_depot",
+        "frazione": "Vicarello",
+        "geom_type": "Point",
+        "description": "Bobina Prysmian – Cavo di adduzione/verticale da 24 fibre (guaina grigia)",
+        "raw_description": "<div>Bobina Prysmian – Cavo di adduzione/verticale da 24 fibre (guaina grigia)<br></div>",
+        "icon": "cable-reel",
+        "color": "#fbc02d",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46399897448357,
+          "latitude": 43.60742393076958,
+          "altitude": 10.29813340975684,
+          "heading": 207.5722094589826,
+          "tilt": 0.0,
+          "range": 197.2027334935046
+        },
+        "cantiere": null,
+        "status": "attivo",
+        "status_label": "Deposito materiali attivo",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
       }
     }
   ]
