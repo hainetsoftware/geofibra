@@ -45,6 +45,11 @@
                     <select id="frazioni-nav">
                         <option value="">Tutto il territorio</option>
                     </select>
+                    <div class="filter-options" role="group" aria-label="Accesso rapido frazioni" style="margin-top: 6px;">
+                        <button type="button" class="ui-button" data-area-preset="Collesalvetti" aria-pressed="false">Collesalvetti</button>
+                        <button type="button" class="ui-button" data-area-preset="Stagno" aria-pressed="false">Stagno</button>
+                        <button type="button" class="ui-button" data-area-preset="Vicarello" aria-pressed="false">Vicarello</button>
+                    </div>
                     <div id="cantieri-legend-filter" role="group" aria-label="Filtra per stato delle tratte">
                         <div class="filter-heading">
                             <span class="field-label">Stato delle tratte</span>
@@ -89,9 +94,10 @@
                         <dl id="frazioni-stats" class="frazione-stats"></dl>
                     </section>
                     <section class="survey-notes">
-                        <h3>Dal rilievo del 20 novembre 2026</h3>
-                        <p><strong>Stagno.</strong> Opere civili al 95% circa (stima di campo), Cantieri 1–4 eseguiti e <strong id="stat-arlo-stagno">–</strong> ARLO installati. Disponibilità commerciale prevista tra nov-26 e dic-26.</p>
-                        <p><strong>Collesalvetti.</strong> <strong id="stat-arlo-collesalvetti">–</strong> ARLO installati, alla rotatoria e accanto a C [01] ARL. Preordini segnalati per nov-26 nel comparto sud-est. Nel Cantiere 2 è completato il tratto basso di Via del Valico a Pisa. Restano tre tratte in progettazione esecutiva con autorizzazione fino al 4 dicembre.</p>
+                        <h3>Dal rilievo del 4–5 dicembre 2026</h3>
+                        <p><strong>Stagno.</strong> Opere civili al ~95% (tutte e 4 le tratte di cantiere eseguite, <strong id="stat-arlo-stagno">–</strong> ARLO installati). Previste attivazioni <code>nov-26</code> (ARLO 27/28) e <code>dic-26</code> (Via Romita / <code>LIVOITA005X</code>) in attesa di chiusura formale fine lavori e collaudi OTDR.</p>
+                        <p><strong>Collesalvetti Capoluogo.</strong> Opere civili Cantiere 2 al ~90% (4 tratte eseguite al 04/12, 1 residua con segni pre-scavo), <strong id="stat-arlo-collesalvetti">–</strong> ARLO installati (Rotatoria + <code>C [14] ARLO</code>) e 4 CRO residenziali attivi su centrale <code>58601M</code> (XGS-PON 10G, incluso <code>LIVOITA0064</code> dal 23/11) oltre al CRO istituzionale <code>LIVOITA005Z</code>.</p>
+                        <p><strong>Vicarello (Case Rosa).</strong> <strong>Attivo — Fase 1 Dorsale Interna &amp; Predisposizione PTE</strong> dal 2 dicembre 2026 su Via Giovanni Falcone tramite riuso di cavidotti e pozzetti SIP/Telecom preesistenti (17 nuovi elementi: 2 dorsali interne, 7 raccordi PTE, 6 pozzetti e 2 bobine).</p>
                     </section>
                     <div id="survey-commercial-availability"></div>
                 </div>
@@ -120,6 +126,7 @@
                             <li><span class="map-swatch" style="--swatch: #2563eb"></span> Armadio fibra (ARLO)</li>
                             <li><span class="map-swatch" style="--swatch: #111827"></span> Armadio rame (ARL)</li>
                             <li><span class="map-swatch" style="--swatch: #6b7280"></span> Centrale</li>
+                            <li><span class="map-swatch" style="--swatch: #64748b"></span> Pozzetto SIP/Telecom</li>
                         </ul></section>
                         <section><h3>Tratte e cantieri</h3><ul>
                             <li><span class="map-swatch" style="--swatch: #007cf5"></span> Progettazione esecutiva</li>
@@ -127,6 +134,8 @@
                             <li><span class="map-swatch" style="--swatch: #00796b"></span> Tratta completata</li>
                             <li><span class="map-swatch" style="--swatch: #fbc02d"></span> Tratta autorizzata o pianificata</li>
                             <li><span class="map-swatch swatch-dashed"></span> Riuso probabile</li>
+                            <li><span class="map-swatch" style="--swatch: #8b5cf6"></span> Dorsale interna (Case Rosa)</li>
+                            <li><span class="map-swatch" style="--swatch: #bc47ab"></span> Raccordo pozzetto–PTE</li>
                         </ul></section>
                         <section><h3>Copertura rilevata</h3><ul>
                             <li><span class="map-swatch" style="--swatch: #42a5f5"></span> Area coperta</li>

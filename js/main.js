@@ -3,6 +3,7 @@ const sidebar = document.getElementById('map-sidebar');
 const toggleSidebar = document.getElementById('toggle-map-sidebar');
 const search = document.getElementById('search-elements');
 const frazione = document.getElementById('frazioni-nav');
+const areaButtons = [...document.querySelectorAll('[data-area-preset]')];
 const filterButtons = [...document.querySelectorAll('.cantiere-filter-btn')];
 let activeFilter = 'all';
 
@@ -37,6 +38,9 @@ function refreshMapResults() {
         return terms.every(term => searchable.includes(term));
     });
 
+    for (const button of areaButtons) {
+        button.setAttribute('aria-pressed', String(button.dataset.areaPreset === frazione.value));
+    }
     for (const button of filterButtons) {
         const filter = button.dataset.filter;
         const count = button.querySelector('[data-filter-count]');
@@ -87,6 +91,18 @@ function initMapControls() {
         refreshMapResults();
         frameMapResults();
     });
+    for (const button of areaButtons) {
+        button.addEventListener('click', () => {
+            const target = button.dataset.areaPreset;
+            frazione.value = frazione.value === target ? '' : target;
+            refreshMapResults();
+            if (frazione.value) frameMapResults();
+            else map.setView(MAP_START_CENTER, 15);
+        });
+    }
+    for (const button of areaButtons) {
+        button.setAttribute('aria-pressed', String(button.dataset.areaPreset === frazione.value));
+    }
     for (const button of filterButtons) {
         button.addEventListener('click', () => {
             activeFilter = button.dataset.filter;

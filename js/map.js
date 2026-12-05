@@ -22,6 +22,8 @@ function getIconHtml(iconName, color) {
         svg = `<svg xmlns="http://www.w3.org/2005/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="16" rx="2" ry="2"></rect><path d="M4 8l8-6 8 6"></path></svg>`;
     } else if (iconName === 'cable-reel') {
         svg = `<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="10" r="7"></circle><circle cx="12" cy="10" r="3"></circle><path d="M12 17v3h8"></path></svg>`;
+    } else if (iconName === 'manhole') {
+        svg = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"></circle><line x1="6" y1="12" x2="18" y2="12"></line><line x1="12" y1="6" x2="12" y2="18"></line></svg>`;
     } else {
         svg = `<svg xmlns="http://www.w3.org/2005/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>`;
     }
@@ -80,7 +82,10 @@ function featureMatchesFilter(feature, filter) {
     const { status, category } = feature.properties;
 
     if (filter === 'completati') {
-        return feature.geometry.type === 'LineString' && status === 'completato';
+        return feature.geometry.type === 'LineString' && (status === 'completato' || status === 'probable_sip_reuse_done');
+    }
+    if (filter === 'riuso_previsto') {
+        return status === 'riuso_previsto' || status === 'probable_sip_reuse_done';
     }
     if (filter === 'autorizzati') {
         return status === 'autorizzato' || status === 'planned';
@@ -95,6 +100,7 @@ function featureColor(props) {
     if (props.geom_type !== 'Point') return props.color;
     if (props.category === 'arlo') return '#2563eb';
     if (props.category === 'arl') return '#111827';
+    if (props.category === 'legacy_manhole') return '#64748b';
     if (props.category.startsWith('centrale_')) return '#6b7280';
     return '#4b5563';
 }
@@ -122,8 +128,8 @@ function loadData(features) {
                 pane: line ? 'linesPane' : 'polygonsPane',
                 bubblingMouseEvents: false,
                 color: props.color,
-                dashArray: props.status === 'riuso_previsto' ? '5 7' : null,
-                weight: line ? 4 : 2,
+                dashArray: (props.status === 'riuso_previsto' || props.status === 'probable_sip_reuse_done') ? '5 7' : null,
+                weight: props.category === 'pte_drop' ? 3 : (line ? 4 : 2),
                 fillOpacity: line ? 0 : 0.16,
                 className: 'network-path'
             };

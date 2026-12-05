@@ -10,6 +10,9 @@ const FEATURE_TYPES = {
     copertura_no: 'Area non coperta',
     infrastruttura: 'Infrastruttura',
     materials_depot: 'Materiali sul campo',
+    legacy_manhole: 'Pozzetto SIP/Telecom',
+    internal_backbone_prep: 'Dorsale interna (predisposizione)',
+    pte_drop: 'Raccordo pozzetto–PTE',
     infratel: 'Rete Infratel',
     rete_sanita: 'Sanità connessa',
     rete_scuole: 'Scuole connesse',
@@ -99,7 +102,7 @@ function renderList(features) {
 
         const title = textElement('span', '', 'result-title');
         const swatch = textElement('span', '', 'map-swatch');
-        if (props.status === 'riuso_previsto') swatch.classList.add('swatch-dashed');
+        if (props.status === 'riuso_previsto' || props.status === 'probable_sip_reuse_done') swatch.classList.add('swatch-dashed');
         swatch.style.setProperty('--swatch', featureColor(props));
         swatch.setAttribute('aria-hidden', 'true');
         title.append(swatch, document.createTextNode(props.name));
