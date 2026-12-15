@@ -4,6 +4,19 @@ Registro delle versioni dei dati cartografici della rete FTTH e cantieri nel Com
 
 ---
 
+## Snapshot 10 — Rilievo del 15 dicembre 2026
+- **File sorgente** `data/kml_snapshots/FTTH Collesalvetti_Snapshot10.kml` (rimosso il flag `<visibility>0</visibility>` a livello Document).
+- **Feature totali censite:** **110** (50 punti, 50 linee, 10 poligoni) — +14 aggiunte, 20 modificate, 0 rimosse rispetto a Snapshot 9.
+- **Sviluppo lineare tracciato** **27,361 km** (+2,086 km da Z.I. La Chiusa Estracom e raccordo finale Vicarello).
+- **Apparati censiti (Snapshot 10):** **38** nel territorio comunale (24 ARL, 7 ARLO, 7 centrali) e un feeder esterno.
+- **Centrali TLC — Sync XGS-PON 10 Gbit/s:** `03B291C7F3419DB5DFC8` (Stagno, ACL `58602A`) attivata in **XGS-PON 10G** dal `07/12/2026`; `01B27264D9419D7C94C9` (Collesalvetti, ACL `58601M`) conferma XGS-PON attiva dal `26/01/2026`.
+- **Vicarello — Primo Maxi ARLO 384 & Topologia Case Rosa:** Aggiunto `0183371C5543A05D6F10` (`V [] ARLO`, installato `12/12/2026`, previsto Gen–Feb 2027), raccordo `0F7AC2521E43A0A470E7` (~12,4 m), pozzetto SIP centrale `0AA552559043A0AE1EEF` e poligoni `Area Coperta Vicarello` / `Area NON Coperta Vicarello`. Confermate le 2 dorsali interne Case Rosa (`civil_works_done`) e i 7 raccordi PTE (rimosso il prefisso `[?]`).
+- **FTTH Commerciale (Estracom) & Zone Industriali:** Aggiunti i 3 poligoni industriali (`Zona Industriale "La Chiusa"`, `Zona Industriale "Stagno"`, `Zona Industriale "Ex C.M.F."`), le 5 tratte FTTH Business Estracom in Z.I. La Chiusa avviate il `14/12/2026` (~2,074 km totali), `Area NON Coperta Guasticce`, e rifinito il confine orientale di `Area Coperta Stagno` per escludere `Z.I. Stagno`.
+- **Collesalvetti Capoluogo — Ripristino bituminoso & Circet Italia:** Verificato il `10/12/2026` il ripristino dell'asfalto su 5 tratte di Cantiere 1 & 2 (inclusa la tratta finale I.C. Anchise Picchi del `07/12/2026`); tecnici **Circet Italia** attivi in giunzione ottica sull'ARLO Rotatoria (`LIVOITA0061`).
+- **Tassonomia `network_segment`:** Tutte le feature sono classificate in `ftth_residential`, `ftth_commercial`, `ftth_institutional`, `backbone_transport` e `passive_support`.
+
+---
+
 ## Snapshot 9 — Rilievo del 4–5 dicembre 2026
 - **File sorgente** `data/kml_snapshots/FTTH Collesalvetti_snapshot9.kml`.
 - **Feature totali censite:** **96** (48 punti, 44 linee, 4 poligoni) — +19 aggiunte, 7 modificate, 0 rimosse rispetto a Snapshot 8.

@@ -3,10 +3,10 @@
   "metadata": {
     "title": "Geo Fibra - Rete FTTH & Tracker Cantieri - Comune di Collesalvetti",
     "author": "Mappatura Originale Cittadina integrata con Albo Pretorio",
-    "total_features": 96,
-    "generated_at": "2026-12-05",
-    "source_snapshot": "Snapshot 9",
-    "source_kml": "data/kml_snapshots/FTTH Collesalvetti_snapshot9.kml",
+    "total_features": 110,
+    "generated_at": "2026-12-15",
+    "source_snapshot": "Snapshot 10",
+    "source_kml": "data/kml_snapshots/FTTH Collesalvetti_Snapshot10.kml",
     "timezone": "Europe/Rome",
     "wholesale_source": "data/wholesale/ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261123.csv",
     "wholesale_records": {
@@ -68,12 +68,13 @@
       }
     },
     "commercial_availability": {
-      "survey_date": "2026-12-04",
-      "provenance": "Verifiche FiberFinder (DB 04/12/2026), FiberCop.com e Wholesale del 23/11/2026.",
+      "survey_date": "2026-12-15",
+      "provenance": "Verifiche FiberFinder, FiberCop.com, Wholesale (23/11/2026) e sopralluoghi sul campo fino al 15/12/2026.",
       "areas": {
         "Stagno": {
           "acl": "58602A",
-          "xgs_pon": false,
+          "xgs_pon": true,
+          "xgs_pon_activated_on": "2026-12-07",
           "clusters": [
             {
               "label": "ARLO 27",
@@ -128,7 +129,7 @@
                 ],
                 "verified_on": "2026-12-04"
               },
-              "note": "Pianificato dic-26 (GPON 1G / 2.5G) dopo l’attivazione wholesale del 9 novembre."
+              "note": "Pianificato dic-26 (GPON e XGS-PON 10G disponibile su centrale 58602A dal 07/12/2026) dopo l’attivazione wholesale del 9 novembre."
             }
           ]
         },
@@ -270,6 +271,7 @@
         "id": "0C11108026419D776229",
         "name": "Cantiere 1 ESEGUITO",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
         "description": "NEW2: Suppongo siano stati utilizzati i pozzetti SIP preesistenti\nNEW: Si notano nuovo segni e operai lavorare dove la fibra non era arrivata nell'ultimo sopralluogo\nOLD: Si notano solamente dei segni blu (oltre ai soliti colori), che indicano Fibercop , sull'asfalto",
@@ -307,7 +309,7 @@
         "status_label": "Completato (Riuso pozzetti SIP preesistenti)",
         "ordinanza": "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-09-14",
         "end_date": "2026-10-02",
         "streets": [
@@ -378,10 +380,11 @@
         "id": "0D01C4A3D9419D77F4F8",
         "name": "Cantiere 1 ESEGUITO",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
-        "description": "Tratta Eseguita Sud-Est (Via del Valico a Pisa, Via Peppino Impastato, Via di Cerretello). Minitrincea sigillata (microtubi Fender 4x10/14) e riuso cavidotti TIM. Ord. 88/2026.",
-        "raw_description": "<div>Tratta stabilita con un walk-in in data 29/09/2026 e 03/10/2026. Si notano minitrincee, matasse di corrugati e birilli. Oltre a una serie di pozzetti Fibercop.<br></div>",
+        "description": "Tratta Eseguita Sud-Est (Via del Valico a Pisa, Via Peppino Impastato, Via di Cerretello). Minitrincea sigillata (microtubi Fender 4x10/14) e riuso cavidotti TIM. Ord. 88/2026.\nSOPRALLUOGO DEL 10/12: Le microtrincee sono già state sostituite da manto stradale bituminoso.",
+        "raw_description": "<div>Tratta stabilita con un walk-in in data 29/09/2026 e 03/10/2026. Si notano minitrincee, matasse di corrugati e birilli. Oltre a una serie di pozzetti Fibercop.<br></div><div>SOPRALLUOGO DEL 10/12: Le microtrincee sono già state sostituite da manto stradale bituminoso.<br></div>",
         "icon": "traffic-cone",
         "color": "#388e3c",
         "length_m": 580.3,
@@ -410,13 +413,13 @@
           ],
           "file_pdf": "data/ordinanze/ordinanza_95_2026_collesalvetti_cantiere1.pdf",
           "stato_base": "eseguito",
-          "note_slittamento": "Tratta Eseguita (Sud-Est): Via del Valico a Pisa, Via Peppino Impastato, Via di Cerretello. Tipologia di posa: minitrincea sigillata (microtubi Fender 4x10/14) + riuso cavidotti storici TIM."
+          "note_slittamento": "Tratta Eseguita Sud-Est (Via del Valico a Pisa, Via Peppino Impastato, Via di Cerretello). Minitrincea sigillata (microtubi Fender 4x10/14) e riuso cavidotti TIM. Ord. 88/2026.\nSOPRALLUOGO DEL 10/12: Le microtrincee sono già state sostituite da manto stradale bituminoso."
         },
-        "status": "completato",
-        "status_label": "Completato (Minitrincea sigillata + riuso TIM)",
+        "status": "asphalt_restored",
+        "status_label": "Ripristino bituminoso completato (10/12/2026)",
         "ordinanza": "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-09-14",
         "end_date": "2026-10-02",
         "streets": [
@@ -424,6 +427,7 @@
           "Via Peppino Impastato",
           "Via di Cerretello"
         ],
+        "civil_status": "civil_works_done",
         "wholesale": {
           "element_id": "LIVOITA0061",
           "acl": "58601M",
@@ -448,9 +452,10 @@
         "id": "01D156648742616017BB",
         "name": "C [] ARLO (Futuro ARLO 01)",
         "category": "arlo",
+        "network_segment": "ftth_residential",
         "frazione": "Collesalvetti",
         "geom_type": "Point",
-        "description": "Primo ARLO della città di Collesalvetti. Posato in una finestra di tempo dal 04/10 al 10/10. Non ha ancora nessuna etichetta per individuarne il numero",
+        "description": "Primo armadio ottico del capoluogo (C [] ARLO, futuro ARLO 01), situato alla rotatoria tra Via Roma, Via Nenni e Via Piero Ciampi. Tecnici Circet Italia al lavoro per giunzioni ottiche e collaudi su CRO LIVOITA0061 (Ord. 118/2026 completata e ripristinata).",
         "raw_description": "<div>Primo ARLO della città di Collesalvetti. Posato in una finestra di tempo dal 04/10 al 10/10. Non ha ancora nessuna etichetta per individuarne il numero</div>",
         "icon": "optical-cabinet",
         "color": "#fbc02d",
@@ -467,11 +472,11 @@
           "range": 77.92100306360227
         },
         "cantiere": null,
-        "status": "installato",
-        "status_label": "Installato (Opere civili completate)",
+        "status": "splicing_blowing",
+        "status_label": "Giunzioni ottiche e collaudo in corso (Circet Italia)",
         "ordinanza": "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null,
@@ -482,6 +487,62 @@
           "status": "ATTIVO",
           "availability_date": "2026-10-26"
         }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0667475FB04339508B70",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.47488704399835,
+          43.59567284434979,
+          14.21499908425572
+        ]
+      },
+      "properties": {
+        "id": "0667475FB04339508B70",
+        "name": "C [14] ARLO",
+        "category": "arlo",
+        "network_segment": "ftth_residential",
+        "frazione": "Collesalvetti",
+        "geom_type": "Point",
+        "description": "Secondo ARLO 384 del capoluogo (C [14] ARLO), montato su plinto in calcestruzzo il 20/11/2026 in Via Roma / Via del Valico a Pisa accanto a C [01] ARL. Etichetta numerica ufficiale 14 verificata sul posto il 27/11/2026; associato a CRO LIVOITA0062 (58601M, ATTIVO dal 09/11/2026).",
+        "raw_description": "<div>Installato il 20/11<br></div>",
+        "icon": "optical-cabinet",
+        "color": "#fbc02d",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.47524978270542,
+          "latitude": 43.59572004953289,
+          "altitude": 21.27710070608877,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 158.0475748934805
+        },
+        "cantiere": null,
+        "status": "installato",
+        "status_label": "Installato (Opere civili completate)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-15",
+        "start_date": null,
+        "end_date": null,
+        "streets": null,
+        "cabinet_model": "ARLO 384",
+        "installation_date": "2026-11-20",
+        "civil_status": "civil_works_done",
+        "wholesale": {
+          "element_id": "LIVOITA0062",
+          "acl": "58601M",
+          "central_office": "Collesalvetti",
+          "status": "ATTIVO",
+          "availability_date": "2026-11-09"
+        },
+        "wholesale_binding": "verified"
       }
     },
     {
@@ -499,6 +560,7 @@
         "id": "038A8E74E7419D783FA8",
         "name": "C [01] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Collesalvetti",
         "geom_type": "Point",
         "description": "Colonnina e-distribuzione\nApparato supplementare\nTombini Telecom e TIM vicini",
@@ -522,7 +584,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -543,6 +605,7 @@
         "id": "0D4F245AFD419D79C210",
         "name": "C [02] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Collesalvetti",
         "geom_type": "Point",
         "description": "Colonnina e-distribuzione\nApparato aggiuntivo\nTombino Telecom datato",
@@ -566,7 +629,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -587,6 +650,7 @@
         "id": "0F23EA90BA419D7FECB9",
         "name": "C [04] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Collesalvetti",
         "geom_type": "Point",
         "description": "Solo ARL",
@@ -610,7 +674,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -631,6 +695,7 @@
         "id": "0F8841432F419D838E0B",
         "name": "C [05] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Collesalvetti",
         "geom_type": "Point",
         "description": "Solo ARL",
@@ -654,7 +719,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -675,6 +740,7 @@
         "id": "030934D8B9419D824C48",
         "name": "C [06] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Collesalvetti",
         "geom_type": "Point",
         "description": "Colonnina e-distribuzione",
@@ -698,7 +764,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -719,6 +785,7 @@
         "id": "0C1639DB3D41C037B01F",
         "name": "C [07] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Collesalvetti",
         "geom_type": "Point",
         "description": "Colonnina e-distribuzione",
@@ -742,7 +809,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -763,6 +830,7 @@
         "id": "051EB54D5C419D7EA6D4",
         "name": "C [08] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Collesalvetti",
         "geom_type": "Point",
         "description": "Solo ARL\nNUMERO DA VERIFICARE IRL",
@@ -786,10 +854,57 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0183371C5543A05D6F10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.46260694624833,
+          43.60746849401348,
+          9.126243634845512
+        ]
+      },
+      "properties": {
+        "id": "0183371C5543A05D6F10",
+        "name": "V [] ARLO",
+        "category": "arlo",
+        "network_segment": "ftth_residential",
+        "frazione": "Vicarello",
+        "geom_type": "Point",
+        "description": "Primo Maxi ARLO di Vicarello (384). Stando alle voci degli operai, verrà messo vendibile a Gen-Feb27",
+        "raw_description": "<div>Primo Maxi ARLO di Vicarello (384). Stando alle voci degli operai, verrà messo vendibile a Gen-Feb27</div>",
+        "icon": "optical-cabinet",
+        "color": "#fbc02d",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46260694624833,
+          "latitude": 43.60746849401348,
+          "altitude": 9.126243634845512,
+          "heading": 7.442162678978488e-13,
+          "tilt": 0.0,
+          "range": 173.0939972570559
+        },
+        "cantiere": null,
+        "status": "installato",
+        "status_label": "Installato (Maxi ARLO 384 — Previsto Gen-Feb 2027)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-12",
+        "start_date": null,
+        "end_date": null,
+        "streets": null,
+        "cabinet_model": "Maxi ARLO 384",
+        "installation_date": "2026-12-12"
       }
     },
     {
@@ -807,6 +922,7 @@
         "id": "06A6E2BD72419DA42506",
         "name": "V [01] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "Piccolo apparato e-distribuzione appeso allo SLAM",
@@ -830,7 +946,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -851,6 +967,7 @@
         "id": "0698C7718E419DA0FA44",
         "name": "V [02] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "Colonnina e-distribuzione\nApparato aggiuntivo\nTombini TIM e INWIT",
@@ -874,7 +991,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -895,6 +1012,7 @@
         "id": "0ECF9F5C0F419DA225A1",
         "name": "V [03] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "Colonnina e-distribuzione",
@@ -918,7 +1036,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -939,6 +1057,7 @@
         "id": "0305AC62A2419D9EC684",
         "name": "V [04] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "Colonnina e-distribuzione",
@@ -962,7 +1081,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -983,6 +1102,7 @@
         "id": "0047495E12419D9FD2E4",
         "name": "V [05] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "Solo ARL\nNUOVO DAL 2025",
@@ -1006,7 +1126,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1027,6 +1147,7 @@
         "id": "0E749B0B68419D9E6D0F",
         "name": "V [06] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "Colonnina e-distribuzione",
@@ -1050,7 +1171,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1071,6 +1192,7 @@
         "id": "0EE4D73D73419DA346CF",
         "name": "V [07] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "Colonnina e-distribuzione",
@@ -1094,7 +1216,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1115,10 +1237,11 @@
         "id": "086A77D7C1419DA6C13B",
         "name": "V [08] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
-        "description": "Colonnina e-distribuzione",
-        "raw_description": "<div>Colonnina e-distribuzione</div>",
+        "description": "Frazione di Mortaiolo, per semplificazione accorpata a Vicarello — Colonnina e-distribuzione",
+        "raw_description": "",
         "icon": "copper-cabinet",
         "color": "#fbc02d",
         "length_m": 0,
@@ -1138,7 +1261,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1159,6 +1282,7 @@
         "id": "0A2895209441C56CED8C",
         "name": "S [27] ARLO",
         "category": "arlo",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "Point",
         "description": "Armadio ottico FiberCop S [27] ARLO a Stagno. Stato: Infrastrutturati / In fase di cablaggio e predisposizione secondaria.",
@@ -1182,7 +1306,7 @@
         "status_label": "Armadio ottico infrastrutturato",
         "ordinanza": "Ordinanza P.M. n. 95/2026 (Reg. Gen. 102/104/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null,
@@ -1210,6 +1334,7 @@
         "id": "073CCE441A419DEDF933",
         "name": "S [28] ARLO",
         "category": "arlo",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "Point",
         "description": "Armadio ottico FiberCop S [28] ARLO a Stagno. Stato: Infrastrutturati / In fase di cablaggio e predisposizione secondaria.",
@@ -1233,7 +1358,7 @@
         "status_label": "Armadio ottico infrastrutturato",
         "ordinanza": "Ordinanza P.M. n. 95/2026 (Reg. Gen. 102/104/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null,
@@ -1261,6 +1386,7 @@
         "id": "01D91831AC4261623108",
         "name": "S [] ARLO (Senza etichetta - Affiancato ad ARL 04)",
         "category": "arlo",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "Point",
         "description": "Armadio ottico FiberCop posato in affiancamento al rame S [04] ARL ([10.353902, 43.589311]) su Via Romita / angolo Via XXV Aprile (privo di etichetta numerica, futuro ARLO 04 - 3° ARLO censito a Stagno). Rilevato nel walk-in dell'11/10/2026. Durante il rilievo erano in chiusura 6 pozzetti del Cantiere 2. Stato: Infrastrutturati / In fase di cablaggio e predisposizione secondaria.",
@@ -1284,7 +1410,7 @@
         "status_label": "Armadio ottico infrastrutturato",
         "ordinanza": "Ordinanza P.M. n. 95/2026 (Reg. Gen. 102/104/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null,
@@ -1312,6 +1438,7 @@
         "id": "0CE71FCC7C42E8337724",
         "name": "S [] ARLO",
         "category": "arlo",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "Point",
         "description": "Quarto armadio ottico FTTH censito a Stagno, installato nei primi giorni di novembre 2026 accanto al cabinet in rame S [07] ARL. Numero da verificare sul posto.",
@@ -1335,7 +1462,7 @@
         "status_label": "Installato (Opere civili completate)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1356,6 +1483,7 @@
         "id": "0B539CBC0B41A1D9DE66",
         "name": "S [02] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Stagno",
         "geom_type": "Point",
         "description": "Con apparato aggiuntivo",
@@ -1379,7 +1507,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1400,6 +1528,7 @@
         "id": "06D2B51C4A41C5796F90",
         "name": "S [03] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Stagno",
         "geom_type": "Point",
         "description": "Con apparato aggiuntivo",
@@ -1423,7 +1552,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1444,6 +1573,7 @@
         "id": "0263F1596941C03C8160",
         "name": "S [04] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Stagno",
         "geom_type": "Point",
         "description": "Colonnina e-distribuzione",
@@ -1467,7 +1597,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1488,6 +1618,7 @@
         "id": "08BC1C303941A1DD1397",
         "name": "S [05] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Stagno",
         "geom_type": "Point",
         "description": "Solo ARL",
@@ -1511,7 +1642,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1532,6 +1663,7 @@
         "id": "00BB5347D44260DC6EF8",
         "name": "S [06] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Stagno",
         "geom_type": "Point",
         "description": "Senza apparati aggiuntivi. Tombino TIM di fronte con segni in vista della copertura FTTH nella via",
@@ -1555,7 +1687,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1576,6 +1708,7 @@
         "id": "0E5AD376F741A1E1369B",
         "name": "S [07] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Stagno",
         "geom_type": "Point",
         "description": "Solo ARL",
@@ -1599,7 +1732,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1620,6 +1753,7 @@
         "id": "0D98E9743941A1DA3CA8",
         "name": "Coppie di corrugati scoperti",
         "category": "infrastruttura",
+        "network_segment": "passive_support",
         "frazione": "Altro",
         "geom_type": "Point",
         "description": "",
@@ -1643,7 +1777,7 @@
         "status_label": "Attivo",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1664,6 +1798,7 @@
         "id": "017CFF11F041A1FE2121",
         "name": "G [01] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Guasticce",
         "geom_type": "Point",
         "description": "Solo ARL\nTombini TIM vicini",
@@ -1687,7 +1822,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1708,6 +1843,7 @@
         "id": "0D6146352741A1FCE21E",
         "name": "G [02] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Guasticce",
         "geom_type": "Point",
         "description": "Colonnina e-distribuzione",
@@ -1731,7 +1867,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1752,6 +1888,7 @@
         "id": "03D89618D341A1FAF659",
         "name": "G [0?] ARL",
         "category": "arl",
+        "network_segment": "passive_support",
         "frazione": "Guasticce",
         "geom_type": "Point",
         "description": "Alimentazione e-distribuzione appesa allo SLAM\nDa verificare numero IRL",
@@ -1775,7 +1912,7 @@
         "status_label": "Attivo (Rete Rame / FTTC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1796,10 +1933,11 @@
         "id": "01B27264D9419D7C94C9",
         "name": "Centrale Comunale (Collesalvetti)",
         "category": "centrale_comunale",
+        "network_segment": "passive_support",
         "frazione": "Collesalvetti",
         "geom_type": "Point",
-        "description": "XGS-PON (10 gigabit)\nTombini Telecom, TIM e Fastweb (quest'ultimo per allacciare Casa di Riposo Santa Caterina)",
-        "raw_description": "<div>XGS-PON (10 gigabit)<br></div><div>Tombini Telecom, TIM e Fastweb (quest'ultimo per allacciare Casa di Riposo Santa Caterina)<br></div>",
+        "description": "Dal 26/01/2026 è attiva la XGS-PON",
+        "raw_description": "<div>Dal 26/01/2026 è attiva la XGS-PON</div>",
         "icon": "building-tower",
         "color": "#fbc02d",
         "length_m": 0,
@@ -1819,10 +1957,12 @@
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
-        "streets": null
+        "streets": null,
+        "xgs_pon": true,
+        "xgs_pon_activated_on": "2026-01-26"
       }
     },
     {
@@ -1840,6 +1980,7 @@
         "id": "01700D6671419DAEA488",
         "name": "Centrale di Frazione (Vicarello)",
         "category": "centrale_frazione",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "",
@@ -1863,7 +2004,7 @@
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1884,6 +2025,7 @@
         "id": "05ACF8364E419DAFCD6E",
         "name": "Centrale di Frazione (Guasticce)",
         "category": "centrale_frazione",
+        "network_segment": "passive_support",
         "frazione": "Guasticce",
         "geom_type": "Point",
         "description": "",
@@ -1907,7 +2049,7 @@
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1928,6 +2070,7 @@
         "id": "0BCA63C363419DB26088",
         "name": "Centrale di Frazione (Nugola)",
         "category": "centrale_frazione",
+        "network_segment": "passive_support",
         "frazione": "Nugola",
         "geom_type": "Point",
         "description": "",
@@ -1951,7 +2094,7 @@
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -1972,6 +2115,7 @@
         "id": "09ECE9F1E7419DB39FB6",
         "name": "Centrale di Frazione (Parrana San Martino)",
         "category": "centrale_frazione",
+        "network_segment": "passive_support",
         "frazione": "Parrana San Martino",
         "geom_type": "Point",
         "description": "Frazione di Parrana San Martino",
@@ -1995,7 +2139,7 @@
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -2016,6 +2160,7 @@
         "id": "057A74F77A419DB426D9",
         "name": "Centrale di Frazione (Parrana San Giusto)",
         "category": "centrale_frazione",
+        "network_segment": "passive_support",
         "frazione": "Parrana San Giusto",
         "geom_type": "Point",
         "description": "Frazione di Parrana San Giusto",
@@ -2039,7 +2184,7 @@
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -2060,10 +2205,11 @@
         "id": "03B291C7F3419DB5DFC8",
         "name": "Centrale di Frazione (Stagno)",
         "category": "centrale_frazione",
+        "network_segment": "passive_support",
         "frazione": "Stagno",
         "geom_type": "Point",
-        "description": "",
-        "raw_description": "",
+        "description": "Dal 07/12/2026 è stata attivata al XGS-PON",
+        "raw_description": "<div>Dal 07/12/2026 è stata attivata al XGS-PON</div>",
         "icon": "building-small",
         "color": "#fbc02d",
         "length_m": 0,
@@ -2083,10 +2229,12 @@
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
-        "streets": null
+        "streets": null,
+        "xgs_pon": true,
+        "xgs_pon_activated_on": "2026-12-07"
       }
     },
     {
@@ -2226,6 +2374,7 @@
         "id": "0F80C4A9C341A1D76E6B",
         "name": "Tratta Stagno (Maggio 2026-Giugno 2026)",
         "category": "tratta_stagno",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "",
@@ -2249,7 +2398,7 @@
         "status_label": "Completato (Posa Fibra Maggio-Giugno 2026 - Ripristino definitivo manto stradale Ord. 112/2026)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -2287,6 +2436,7 @@
         "id": "06D81465DD41A1D7D42C",
         "name": "Tratta Stagno (Maggio 2026-Giugno 2026)",
         "category": "tratta_stagno",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "",
@@ -2310,7 +2460,7 @@
         "status_label": "Completato (Posa Fibra Maggio-Giugno 2026 - Ripristino definitivo manto stradale Ord. 112/2026)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -2688,6 +2838,7 @@
         "id": "0C88D2EDB941A20C5424",
         "name": "INFRATEL",
         "category": "infratel",
+        "network_segment": "backbone_transport",
         "frazione": "Altro",
         "geom_type": "LineString",
         "description": "TORSFNUGOLANUOVA\nUn percorso con un misto di palifica, cavidotto e mini trincea per rilegare in fibra ottica le centrali Fibercop usando il progetto del MISR 2014-2020",
@@ -2711,7 +2862,7 @@
         "status_label": "Completato (Infrastruttura BUL Infratel)",
         "ordinanza": null,
         "operatore": "Infratel / Open Fiber",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -2779,6 +2930,7 @@
         "id": "099D51459541BFC79191",
         "name": "Cantiere 1 ESEGUITO?",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
         "description": "NEW: È probabile che verranno usati i vecchi pozzetti SIP quindi non serviranno opere sull'asfalto e né tantomeno Ordinanze.\nOLD: Si notano solamente dei segni blu (oltre ai soliti colori), che indicano Fibercop , sull'asfalto",
@@ -2816,7 +2968,7 @@
         "status_label": "Eseguito (Probabile riuso pozzetti SIP/Telecom)",
         "ordinanza": "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-09-14",
         "end_date": "2026-10-02",
         "streets": [
@@ -2877,10 +3029,11 @@
         "id": "08DB97EDC341BFC840B3",
         "name": "Cantiere 1 ESEGUITO",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
-        "description": "Tratta Eseguita Sud-Est (Via del Valico a Pisa, Via Peppino Impastato, Via di Cerretello). Minitrincea sigillata (microtubi Fender 4x10/14) e riuso cavidotti TIM. Ord. 88/2026.",
-        "raw_description": "<div>Tratta stabilita con un walk-in in data 29/09/2026 e 03/10/2026. Si notano minitrincee, matasse di corrugati e birilli. Oltre a una serie di pozzetti Fibercop.<br></div>",
+        "description": "Tratta Eseguita Sud-Est (Via del Valico a Pisa, Via Peppino Impastato, Via di Cerretello). Minitrincea sigillata (microtubi Fender 4x10/14) e riuso cavidotti TIM. Ord. 88/2026.\nSOPRALLUOGO DEL 10/12: Le microtrincee sono già state sostituite da manto stradale bituminoso.",
+        "raw_description": "<div>Tratta stabilita con un walk-in in data 29/09/2026 e 03/10/2026. Si notano minitrincee, matasse di corrugati e birilli. Oltre a una serie di pozzetti Fibercop.&nbsp;<br></div><div>SOPRALLUOGO DEL 10/12: Le microtrincee sono già state sostituite da manto stradale bituminoso.<br></div>",
         "icon": "traffic-cone",
         "color": "#388e3c",
         "length_m": 496.3,
@@ -2909,13 +3062,13 @@
           ],
           "file_pdf": "data/ordinanze/ordinanza_95_2026_collesalvetti_cantiere1.pdf",
           "stato_base": "eseguito",
-          "note_slittamento": "Tratta Eseguita (Sud-Est): Via del Valico a Pisa, Via Peppino Impastato, Via di Cerretello. Tipologia di posa: minitrincea sigillata (microtubi Fender 4x10/14) + riuso cavidotti storici TIM."
+          "note_slittamento": "Tratta Eseguita Sud-Est (Via del Valico a Pisa, Via Peppino Impastato, Via di Cerretello). Minitrincea sigillata (microtubi Fender 4x10/14) e riuso cavidotti TIM. Ord. 88/2026.\nSOPRALLUOGO DEL 10/12: Le microtrincee sono già state sostituite da manto stradale bituminoso."
         },
-        "status": "completato",
-        "status_label": "Completato (Minitrincea sigillata + riuso TIM)",
+        "status": "asphalt_restored",
+        "status_label": "Ripristino bituminoso completato (10/12/2026)",
         "ordinanza": "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-09-14",
         "end_date": "2026-10-02",
         "streets": [
@@ -2923,6 +3076,7 @@
           "Via Peppino Impastato",
           "Via di Cerretello"
         ],
+        "civil_status": "civil_works_done",
         "wholesale": {
           "element_id": "LIVOITA0061",
           "acl": "58601M",
@@ -2999,6 +3153,7 @@
         "id": "0B6DD449B041BFC99520",
         "name": "Cantiere 1 ESEGUITO?",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
         "description": "NEW: È probabile che verranno usati i vecchi pozzetti SIP (onnipresenti in questa zona) quindi non serviranno opere sull'asfalto e né tantomeno Ordinanze.\nOLD: Si notano solamente dei segni blu (oltre ai soliti colori), che indicano Fibercop , sull'asfalto",
@@ -3036,7 +3191,7 @@
         "status_label": "Eseguito (Probabile riuso pozzetti SIP/Telecom)",
         "ordinanza": "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-09-14",
         "end_date": "2026-10-02",
         "streets": [
@@ -3214,6 +3369,7 @@
         "id": "08927D586B41BFCD66AB",
         "name": "Area Coperta Collesalvetti",
         "category": "copertura_ok",
+        "network_segment": "ftth_residential",
         "frazione": "Collesalvetti",
         "geom_type": "Polygon",
         "description": "",
@@ -3237,7 +3393,7 @@
         "status_label": "Attivo",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -3387,6 +3543,7 @@
         "id": "08A788CB5441BFCE4768",
         "name": "Area NON Coperta Collesalvetti",
         "category": "copertura_no",
+        "network_segment": "ftth_residential",
         "frazione": "Collesalvetti",
         "geom_type": "Polygon",
         "description": "",
@@ -3410,7 +3567,7 @@
         "status_label": "Attivo",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -3473,6 +3630,7 @@
         "id": "0F1AE3268141C0558FB7",
         "name": "Tratto Scuole Connesse",
         "category": "rete_scuole",
+        "network_segment": "ftth_institutional",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
         "description": "Realizzato nel 2025-2026, una decina di pozzetti marchio Fibercop (logo nuovo). Collega ARL 01 a Scuole medie e la nuova struttura di asilo nido \"I cubi\". Hanno fatto delle mini-trincee",
@@ -3496,7 +3654,7 @@
         "status_label": "Completato (Piano PA Connessa)",
         "ordinanza": null,
         "operatore": "Fastweb / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null,
@@ -3601,6 +3759,7 @@
         "id": "03A16F4CC141C0599BFE",
         "name": "Tratto Sanità Connesse",
         "category": "rete_sanita",
+        "network_segment": "ftth_institutional",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
         "description": "Realizzato nel 2026. Scavo per conto di Fastweb che ha vinto il bando per connettere le strutture sanitarie nel comune. Pozzetti Fastweb e mini-trincee. Collega la centrale Fibercop a Casa di Riposo Santa Caterina e USL Collesalvetti.",
@@ -3624,7 +3783,7 @@
         "status_label": "Completato (Piano PA Connessa)",
         "ordinanza": null,
         "operatore": "Fastweb / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null,
@@ -3650,13 +3809,13 @@
               0.0
             ],
             [
-              10.34587641032678,
-              43.58593018931852,
+              10.34779589795256,
+              43.59000428192986,
               0.0
             ],
             [
-              10.34815421282731,
-              43.58532091143442,
+              10.35027252858602,
+              43.58938584026325,
               0.0
             ],
             [
@@ -3700,13 +3859,13 @@
               0.0
             ],
             [
-              10.34507840686529,
-              43.58289523742851,
+              10.34763711858321,
+              43.58252534439101,
               0.0
             ],
             [
-              10.34367417735082,
-              43.58150071146301,
+              10.34739901041885,
+              43.58148557172872,
               0.0
             ],
             [
@@ -3806,16 +3965,17 @@
         "id": "0F2DA583D541C062FA84",
         "name": "Area Coperta Stagno",
         "category": "copertura_ok",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "Polygon",
-        "description": "Area Coperta Stagno: estesa verso sud e ovest per includere il comparto di Cantiere 3 e Cantiere 4 (Snapshot 5 - 17/10/2026).",
+        "description": "Area Coperta Stagno: estesa verso sud e ovest per includere Cantiere 3 e Cantiere 4, con confine orientale rifinito per escludere la Zona Industriale Stagno (Snapshot 10 - 15/12/2026).",
         "raw_description": "<div>Area aggiornata con l'aggiunta del Cantiere 3 e 4</div>",
         "icon": "polygon-ok",
         "color": "#42a5f5",
         "length_m": 0,
         "length_km": 0.0,
-        "area_m2": 716388.3,
-        "area_km2": 0.7164,
+        "area_m2": 574318.6,
+        "area_km2": 0.5743,
         "lookAt": {
           "longitude": 10.35352531477823,
           "latitude": 43.59263548179091,
@@ -3829,7 +3989,7 @@
         "status_label": "Attivo",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -3974,6 +4134,7 @@
         "id": "095490C3EE4270E4B838",
         "name": "Area NON Coperta Stagno",
         "category": "copertura_no",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "Polygon",
         "description": "Area NON Coperta Stagno: ridotta a stretta fascia orientale (10.3547 - 10.3576, Snapshot 5 - 17/10/2026).",
@@ -3997,7 +4158,146 @@
         "status_label": "Attivo",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0E261D7F0D43A0B7CA40",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.34577159315272,
+              43.58585784566965,
+              0.0
+            ],
+            [
+              10.34600933898474,
+              43.58539473101597,
+              0.0
+            ],
+            [
+              10.34589771583553,
+              43.58518877069159,
+              0.0
+            ],
+            [
+              10.34534771845803,
+              43.58501822801296,
+              0.0
+            ],
+            [
+              10.34385530488919,
+              43.58186706465941,
+              0.0
+            ],
+            [
+              10.34734405715439,
+              43.58173740081298,
+              0.0
+            ],
+            [
+              10.34752587191339,
+              43.58287706039827,
+              0.0
+            ],
+            [
+              10.34798088204976,
+              43.58399171588745,
+              0.0
+            ],
+            [
+              10.34781306889437,
+              43.58430799533328,
+              0.0
+            ],
+            [
+              10.34851606015723,
+              43.58417839820496,
+              0.0
+            ],
+            [
+              10.34910439567484,
+              43.58489115692664,
+              0.0
+            ],
+            [
+              10.34910372843435,
+              43.58530359724347,
+              0.0
+            ],
+            [
+              10.34860531138696,
+              43.58624596191934,
+              0.0
+            ],
+            [
+              10.34805975467371,
+              43.58549833414058,
+              0.0
+            ],
+            [
+              10.34816141352317,
+              43.58599145077412,
+              0.0
+            ],
+            [
+              10.34889425660267,
+              43.58690177406655,
+              0.0
+            ],
+            [
+              10.35010689115976,
+              43.58922222097203,
+              0.0
+            ],
+            [
+              10.34775356914496,
+              43.58985573764202,
+              0.0
+            ],
+            [
+              10.34577159315272,
+              43.58585784566965,
+              0.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0E261D7F0D43A0B7CA40",
+        "name": "Zona Industriale \"Stagno\"",
+        "category": "zona_industriale",
+        "network_segment": "ftth_commercial",
+        "frazione": "Stagno",
+        "geom_type": "Polygon",
+        "description": "Zona Industriale \"Stagno\": distretto produttivo censito per infrastruttura FTTH Business / Commerciale.",
+        "raw_description": "",
+        "icon": "polygon-commercial",
+        "color": "#de37ff",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 205939.2,
+        "area_km2": 0.2059,
+        "lookAt": {
+          "longitude": 10.35129296036347,
+          "latitude": 43.58853008508074,
+          "altitude": 4.637913428751039,
+          "heading": 9.803273400563278,
+          "tilt": 0.0,
+          "range": 1523.134762137925
+        },
+        "cantiere": null,
+        "status": "area_produttiva",
+        "status_label": "Zona Industriale — FTTH Commerciale",
+        "ordinanza": null,
+        "operatore": "Estracom (Gruppo Estra)",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4105,6 +4405,7 @@
         "id": "0AD5AAF68741C10071CC",
         "name": "Cantiere 2 ESEGUITO",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "Tratta del Cantiere 2 Stagno con opere civili completate, verificata nello Snapshot 6 (Ord. 104/2026 e proroga 111/2026).",
@@ -4146,7 +4447,7 @@
         "status_label": "Completato (Posa condotte ultimata)",
         "ordinanza": "Ordinanza P.M. n. 95/2026 (Reg. Gen. 102/104/2026) + Proroga Ord. n. 111 del 16/10/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-09-21",
         "end_date": "2026-10-23",
         "streets": [
@@ -4189,6 +4490,7 @@
         "id": "04D8D17C9141C10125EB",
         "name": "Cantiere 2 ESEGUITO",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "Tratta del Cantiere 2 Stagno con opere civili completate, verificata nello Snapshot 6 (Ord. 104/2026 e proroga 111/2026).",
@@ -4230,7 +4532,7 @@
         "status_label": "Completato (Posa condotte ultimata)",
         "ordinanza": "Ordinanza P.M. n. 95/2026 (Reg. Gen. 102/104/2026) + Proroga Ord. n. 111 del 16/10/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-09-21",
         "end_date": "2026-10-23",
         "streets": [
@@ -4293,6 +4595,7 @@
         "id": "01393CA83D41C1030753",
         "name": "Cantiere 2 ESEGUITO",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "Tratta del Cantiere 2 Stagno con opere civili completate, verificata nello Snapshot 6 (Ord. 104/2026 e proroga 111/2026).",
@@ -4334,7 +4637,7 @@
         "status_label": "Completato (Posa condotte ultimata)",
         "ordinanza": "Ordinanza P.M. n. 95/2026 (Reg. Gen. 102/104/2026) + Proroga Ord. n. 111 del 16/10/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-09-21",
         "end_date": "2026-10-23",
         "streets": [
@@ -4377,6 +4680,7 @@
         "id": "05C7B1F97841C1CA147C",
         "name": "Opera sulla Backbone di 07/2026",
         "category": "tratta_backbone",
+        "network_segment": "backbone_transport",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "Opera di Fibercop su una tratta di backbone in fibra che va verso est quindi presumibilmente verso Collesalvetti. Ordinanza allegata...",
@@ -4400,7 +4704,7 @@
         "status_label": "Completato (Dorsale Fibra SP555)",
         "ordinanza": "Autorizzazione Provinciale SP555 (Luglio 2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4513,6 +4817,7 @@
         "id": "05B932036B41C1D8F728",
         "name": "INFRATEL",
         "category": "infratel",
+        "network_segment": "backbone_transport",
         "frazione": "Altro",
         "geom_type": "LineString",
         "description": "Seconda ed ultima tratta di INFRATEL per rilegare le centrali di Parrana San Martino e Parrana San Giusto in fibra ottica. Prevalentemente in palifica (specialmente a nord-ovest)",
@@ -4536,7 +4841,7 @@
         "status_label": "Completato (Infrastruttura BUL Infratel)",
         "ordinanza": null,
         "operatore": "Infratel / Open Fiber",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4579,6 +4884,7 @@
         "id": "087416D75C41C59E4800",
         "name": "Tratta Stagno (Maggio 2026-Giugno 2026)",
         "category": "tratta_stagno",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "",
@@ -4602,7 +4908,7 @@
         "status_label": "Completato (Posa Fibra Maggio-Giugno 2026 - Ripristino definitivo manto stradale Ord. 112/2026)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4635,6 +4941,7 @@
         "id": "023213B9C541C59EFAE8",
         "name": "Tratta Stagno (Maggio 2026-Giugno 2026)",
         "category": "tratta_stagno",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "",
@@ -4658,7 +4965,7 @@
         "status_label": "Completato (Posa Fibra Maggio-Giugno 2026 - Ripristino definitivo manto stradale Ord. 112/2026)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4686,6 +4993,7 @@
         "id": "03B96D8A3141C59F56F7",
         "name": "Tratta Stagno (Maggio 2026-Giugno 2026)",
         "category": "tratta_stagno",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "",
@@ -4709,7 +5017,7 @@
         "status_label": "Completato (Posa Fibra Maggio-Giugno 2026 - Ripristino definitivo manto stradale Ord. 112/2026)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4747,6 +5055,7 @@
         "id": "0AB38499FF41C59FB9EC",
         "name": "Tratta Stagno (Maggio 2026-Giugno 2026)",
         "category": "tratta_stagno",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "",
@@ -4770,7 +5079,7 @@
         "status_label": "Completato (Posa Fibra Maggio-Giugno 2026 - Ripristino definitivo manto stradale Ord. 112/2026)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4791,6 +5100,7 @@
         "id": "04A0FAC1A941E16312D8",
         "name": "Centrale Feeder (Livorno Nord)",
         "category": "centrale_feeder",
+        "network_segment": "passive_support",
         "frazione": "Altro",
         "geom_type": "Point",
         "description": "Grande centrale Fibercop che funge da \"feeder\" alla centrale comunale di Collesalvetti",
@@ -4814,7 +5124,7 @@
         "status_label": "Attivo (Centrale TLC)",
         "ordinanza": null,
         "operatore": "TIM / FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -4842,6 +5152,7 @@
         "id": "0A173E317742376CD0E8",
         "name": "Cantiere 3 (19/10-23/10)",
         "category": "cantiere_programmato",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "Cantiere 3 Stagno (Ord. 105/2026 + Concessione Suolo 77/2026). Finestra: 19/10/2026 - 23/10/2026 (5 giorni feriali, occupazione 60 mq). Vie: Via Aiaccia e Via Umbria. Stato: Autorizzato / Avvio programmato. Punto di raccordo: innesto sud Via Aiaccia con dorsale SP555.",
@@ -4882,7 +5193,7 @@
         "status_label": "Autorizzato / Avvio programmato (19/10 - 23/10)",
         "ordinanza": "Ordinanza P.M. n. 105/2026 + Concessione Suolo n. 77/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-10-19",
         "end_date": "2026-10-23",
         "streets": [
@@ -4953,6 +5264,7 @@
         "id": "0EB8D0BA5142376E2D37",
         "name": "Cantiere 3 (19/10-23/10)",
         "category": "cantiere_programmato",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "Cantiere 3 Stagno (Ord. 105/2026 + Concessione Suolo 77/2026). Finestra: 19/10/2026 - 23/10/2026 (5 giorni feriali, occupazione 60 mq). Vie: Via Aiaccia e Via Umbria. Stato: Autorizzato / Avvio programmato. Punto di raccordo: innesto sud Via Aiaccia con dorsale SP555.",
@@ -4993,7 +5305,7 @@
         "status_label": "Autorizzato / Avvio programmato (19/10 - 23/10)",
         "ordinanza": "Ordinanza P.M. n. 105/2026 + Concessione Suolo n. 77/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-10-19",
         "end_date": "2026-10-23",
         "streets": [
@@ -5044,6 +5356,7 @@
         "id": "07624940EF4237721F0B",
         "name": "Cantiere 3 (19/10-23/10)",
         "category": "cantiere_programmato",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "Cantiere 3 Stagno (Ord. 105/2026 + Concessione Suolo 77/2026). Finestra: 19/10/2026 - 23/10/2026 (5 giorni feriali, occupazione 60 mq). Vie: Via Aiaccia e Via Umbria. Stato: Autorizzato / Avvio programmato. Punto di raccordo: innesto sud Via Aiaccia con dorsale SP555.",
@@ -5084,7 +5397,7 @@
         "status_label": "Autorizzato / Avvio programmato (19/10 - 23/10)",
         "ordinanza": "Ordinanza P.M. n. 105/2026 + Concessione Suolo n. 77/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-10-19",
         "end_date": "2026-10-23",
         "streets": [
@@ -5125,6 +5438,7 @@
         "id": "0C884334EF423778B430",
         "name": "Cantiere 3 (19/10-23/10)",
         "category": "cantiere_programmato",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "Cantiere 3 Stagno (Ord. 105/2026 + Concessione Suolo 77/2026). Finestra: 19/10/2026 - 23/10/2026 (5 giorni feriali, occupazione 60 mq). Vie: Via Aiaccia e Via Umbria. Stato: Autorizzato / Avvio programmato. Punto di raccordo: innesto sud Via Aiaccia con dorsale SP555.",
@@ -5165,7 +5479,7 @@
         "status_label": "Autorizzato / Avvio programmato (19/10 - 23/10)",
         "ordinanza": "Ordinanza P.M. n. 105/2026 + Concessione Suolo n. 77/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-10-19",
         "end_date": "2026-10-23",
         "streets": [
@@ -5246,10 +5560,11 @@
         "id": "02172672CE42615EB699",
         "name": "Cantiere 1 AGGIUNTO",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
-        "description": "Anello di raccordo rotatoria Via Roma / Via Nenni / Via Ciampi (71,8 m). Opere civili completate: minitrincea sigillata (microtubi Fender 4x10/14), 4 pozzetti FiberCop e riuso cavidotti TIM. Posato ARLO 01. Ord. 88/2026.",
-        "raw_description": "<div>Duranti il walk-in di Domenica 11/10 è sono stati notati 4 pozzetti Fibercop nuovi, microtrincee nuove oltre al primo ARLO della città!</div>",
+        "description": "Anello di raccordo rotatoria Via Roma / Via Nenni / Via Ciampi (71,8 m). Opere civili completate: minitrincea sigillata (microtubi Fender 4x10/14), 4 pozzetti FiberCop e riuso cavidotti TIM. Posato ARLO 01. Ord. 88/2026.\nSOPRALLUOGO DEL 10/12: Le microtrincee sono già state sostituite da manto stradale bituminoso.",
+        "raw_description": "<div>Duranti il walk-in di Domenica 11/10 è sono stati notati 4 pozzetti Fibercop nuovi, microtrincee nuove oltre al primo ARLO della città!<br></div><div>SOPRALLUOGO DEL 10/12: Le microtrincee sono già state sostituite da manto stradale bituminoso.<br></div>",
         "icon": "traffic-cone",
         "color": "#388e3c",
         "length_m": 71.8,
@@ -5276,18 +5591,19 @@
           ],
           "file_pdf": "data/ordinanze/ordinanza_95_2026_collesalvetti_cantiere1.pdf",
           "stato_base": "eseguito",
-          "note_slittamento": "Anello di raccordo rotatoria (71,8 m) eseguito con minitrincea sigillata (microtubi Fender 4x10/14), 4 pozzetti FiberCop e riuso cavidotti TIM preesistenti. Posato ARLO 01."
+          "note_slittamento": "Anello di raccordo rotatoria Via Roma / Via Nenni / Via Ciampi (71,8 m). Opere civili completate: minitrincea sigillata (microtubi Fender 4x10/14), 4 pozzetti FiberCop e riuso cavidotti TIM. Posato ARLO 01. Ord. 88/2026.\nSOPRALLUOGO DEL 10/12: Le microtrincee sono già state sostituite da manto stradale bituminoso."
         },
-        "status": "completato",
-        "status_label": "Completato (Anello raccordo rotatoria + 4 pozzetti)",
+        "status": "asphalt_restored",
+        "status_label": "Ripristino bituminoso completato (10/12/2026)",
         "ordinanza": "Ordinanza P.M. n. 88 del 02/09/2026 (Reg. Gen. 95)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-09-14",
         "end_date": "2026-10-02",
         "streets": [
           "Via Roma (rotatoria Via Nenni / Via Ciampi)"
-        ]
+        ],
+        "civil_status": "civil_works_done"
       }
     },
     {
@@ -5377,6 +5693,7 @@
         "id": "0F45FBA6684261661C70",
         "name": "Cantiere 2 ESEGUITO",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "Tratta completata Cantiere 2 Stagno (Via Romita sud / Via XXV Aprile, 292,9 m). Posa condotte ultimata al walk-in 11/10/2026. Ord. 104/2026 prorogata con Ord. 111/2026.",
@@ -5416,7 +5733,7 @@
         "status_label": "Completato (Posa condotte ultimata)",
         "ordinanza": "Ordinanza P.M. n. 95/2026 (Reg. Gen. 102/104/2026) + Proroga Ord. n. 111 del 16/10/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-09-21",
         "end_date": "2026-10-23",
         "streets": [
@@ -5467,6 +5784,7 @@
         "id": "0C7715154E42E8361D89",
         "name": "Cantiere 4 ESEGUITO",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "Opere civili completate nell’anello nord tra Via Karl Marx, Via Gobetti e Via Curiel (Ord. 110/2026).",
@@ -5506,7 +5824,7 @@
         "status_label": "Completato (Opere civili)",
         "ordinanza": "110/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-10-26",
         "end_date": "2026-11-20",
         "streets": [
@@ -5583,6 +5901,7 @@
         "id": "0766EAF8C74270D6924F",
         "name": "Cantiere 4 (26/10 - 20/11)",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "Ordinanza n.110\nEsito del sopralluogo del 20/11: eseguito",
@@ -5620,7 +5939,7 @@
         "status_label": "Completato (Opere civili)",
         "ordinanza": "110/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-10-26",
         "end_date": "2026-11-20",
         "streets": [
@@ -5676,6 +5995,7 @@
         "id": "012D8BFFFE4270DC0BCC",
         "name": "Cantiere 4 (26/10 - 20/11)",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "Ordinanza n.110\nEsito del sopralluogo del 20/11: eseguito",
@@ -5720,7 +6040,7 @@
         "status_label": "Completato (Opere civili)",
         "ordinanza": "110/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-10-26",
         "end_date": "2026-11-20",
         "streets": [
@@ -5758,6 +6078,7 @@
         "id": "0B718B800C4270DCE3E0",
         "name": "Cantiere 4 (26/10 - 20/11)",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Stagno",
         "geom_type": "LineString",
         "description": "Ordinanza n.110\nEsito del sopralluogo del 20/11: eseguito",
@@ -5802,7 +6123,7 @@
         "status_label": "Completato (Opere civili)",
         "ordinanza": "110/2026",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-10-26",
         "end_date": "2026-11-20",
         "streets": [
@@ -5833,6 +6154,7 @@
         "id": "0AA9E55F2D42E8971D5F",
         "name": "Coppie di fibre",
         "category": "materials_depot",
+        "network_segment": "passive_support",
         "frazione": "Collesalvetti",
         "geom_type": "Point",
         "description": "Le aiuole di fronte alle Scuole Medie stanno venendo usate come stoccaggio per i corrugati (2 o 3 grandi rulli neri, blu e arancioni)",
@@ -5856,7 +6178,7 @@
         "status_label": "Deposito materiali attivo",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null
@@ -5914,6 +6236,7 @@
         "id": "031048DE5942FB3FB694",
         "name": "Cantiere 2 ESEGUITO",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
         "description": "Tratta Cantiere 2 Collesalvetti completata al rilievo del 04/12/2026 (Ordinanza P.M. n. 118/2026).",
@@ -5958,7 +6281,7 @@
         "status_label": "Completato (Opere civili)",
         "ordinanza": "Ordinanza P.M. n. 118/2026 (Reg. Gen. 125/2026, Aut. 28/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-11-16",
         "end_date": "2026-12-04",
         "streets": [
@@ -6002,6 +6325,7 @@
         "id": "044555C2D642FB404208",
         "name": "Cantiere 2 PROG. ESECUTIVA",
         "category": "cantiere_progettazione_esecutiva",
+        "network_segment": "ftth_residential",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
         "description": "Non ancora eseguito stando al rilievo del 04/12. Ma sono visibili segni pre-scavo",
@@ -6046,7 +6370,7 @@
         "status_label": "Progettazione esecutiva (Marcature e corrugati sul posto)",
         "ordinanza": "Ordinanza P.M. n. 118/2026 (Reg. Gen. 125/2026, Aut. 28/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-11-16",
         "end_date": "2026-12-04",
         "streets": [
@@ -6104,10 +6428,11 @@
         "id": "0AFA98819242FB416540",
         "name": "Cantiere 2 ESEGUITO",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
-        "description": "Rilievo del 04/12",
-        "raw_description": "<div>Rilievo del 04/12</div>",
+        "description": "Rilievo del 04/12\nSOPRALLUOGO DEL 10/12: Le microtrincee sono già state sostituite da manto stradale bituminoso.\nTratta finale (~50 m) davanti all'Istituto Comprensivo Anchise Picchi completata il 07/12/2026; tutte le tratte Ord. 118/2026 risultano eseguite e riasfaltate.",
+        "raw_description": "<div>Rilievo del 04/12<br></div><div>SOPRALLUOGO DEL 10/12: Le microtrincee sono già state sostituite da manto stradale bituminoso.<br></div>",
         "icon": "traffic-cone",
         "color": "#388e3c",
         "length_m": 370.4,
@@ -6138,17 +6463,17 @@
           ],
           "file_pdf": "data/ordinanze/17991_AltreOrdinanze_Copia_125_2026.pdf",
           "stato_base": "eseguito",
-          "note_slittamento": "Rilievo del 04/12",
+          "note_slittamento": "Rilievo del 04/12\nSOPRALLUOGO DEL 10/12: Le microtrincee sono già state sostituite da manto stradale bituminoso.\nTratta finale (~50 m) davanti all'Istituto Comprensivo Anchise Picchi completata il 07/12/2026; tutte le tratte Ord. 118/2026 risultano eseguite e riasfaltate.",
           "concessione": {
             "numero": "86/2026",
             "file_pdf": "data/ordinanze/pdf/2026-11-11_COLLE_CONC_86_Fibercop_Collesalvetti.pdf"
           }
         },
-        "status": "completato",
-        "status_label": "Completato (Opere civili)",
+        "status": "asphalt_restored",
+        "status_label": "Ripristino bituminoso completato (10/12/2026)",
         "ordinanza": "Ordinanza P.M. n. 118/2026 (Reg. Gen. 125/2026, Aut. 28/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-11-16",
         "end_date": "2026-12-04",
         "streets": [
@@ -6202,10 +6527,11 @@
         "id": "0DE7916F26423746716E",
         "name": "Cantiere 2 ESEGUITO",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
-        "description": "Esito del sopralluogo del 20/11. Via del Valico a Pisa, tratto basso: nuovo pozzetto prefabbricato FiberCop posato, calcestruzzo perimetrale in maturazione e minitrincea dei microtubi sigillata con malta cementizia.",
-        "raw_description": "<div>Esito del sopralluogo del 20/11<br></div>",
+        "description": "Esito del sopralluogo del 20/11\nSOPRALLUOGO DEL 10/12: Le microtrincee sono già state sostituite da manto stradale bituminoso.. Via del Valico a Pisa, tratto basso: nuovo pozzetto prefabbricato FiberCop posato, calcestruzzo perimetrale in maturazione e minitrincea dei microtubi sigillata con malta cementizia.",
+        "raw_description": "<div>Esito del sopralluogo del 20/11<br></div><div>SOPRALLUOGO DEL 10/12: Le microtrincee sono già state sostituite da manto stradale bituminoso.<br></div>",
         "icon": "traffic-cone",
         "color": "#388e3c",
         "length_m": 182.8,
@@ -6236,17 +6562,17 @@
           ],
           "file_pdf": "data/ordinanze/17991_AltreOrdinanze_Copia_125_2026.pdf",
           "stato_base": "eseguito",
-          "note_slittamento": "Esito del sopralluogo del 20/11. Via del Valico a Pisa, tratto basso: nuovo pozzetto prefabbricato FiberCop posato, calcestruzzo perimetrale in maturazione e minitrincea dei microtubi sigillata con malta cementizia.",
+          "note_slittamento": "Esito del sopralluogo del 20/11\nSOPRALLUOGO DEL 10/12: Le microtrincee sono già state sostituite da manto stradale bituminoso.. Via del Valico a Pisa, tratto basso: nuovo pozzetto prefabbricato FiberCop posato, calcestruzzo perimetrale in maturazione e minitrincea dei microtubi sigillata con malta cementizia.",
           "concessione": {
             "numero": "86/2026",
             "file_pdf": "data/ordinanze/pdf/2026-11-11_COLLE_CONC_86_Fibercop_Collesalvetti.pdf"
           }
         },
-        "status": "completato",
-        "status_label": "Completato (Opere civili)",
+        "status": "asphalt_restored",
+        "status_label": "Ripristino bituminoso completato (10/12/2026)",
         "ordinanza": "Ordinanza P.M. n. 118/2026 (Reg. Gen. 125/2026, Aut. 28/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-11-16",
         "end_date": "2026-12-04",
         "streets": [
@@ -6256,61 +6582,6 @@
           "Via Guido Rossa"
         ],
         "civil_status": "civil_works_done"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "0667475FB04339508B70",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.47488704399835,
-          43.59567284434979,
-          14.21499908425572
-        ]
-      },
-      "properties": {
-        "id": "0667475FB04339508B70",
-        "name": "C [14] ARLO",
-        "category": "arlo",
-        "frazione": "Collesalvetti",
-        "geom_type": "Point",
-        "description": "Secondo ARLO 384 del capoluogo (C [14] ARLO), montato su plinto in calcestruzzo il 20/11/2026 in Via Roma / Via del Valico a Pisa accanto a C [01] ARL. Etichetta numerica ufficiale 14 verificata sul posto il 27/11/2026; associato a CRO LIVOITA0062 (58601M, ATTIVO dal 09/11/2026).",
-        "raw_description": "<div>Installato il 20/11<br></div>",
-        "icon": "optical-cabinet",
-        "color": "#fbc02d",
-        "length_m": 0,
-        "length_km": 0.0,
-        "area_m2": 0,
-        "area_km2": 0.0,
-        "lookAt": {
-          "longitude": 10.47524978270542,
-          "latitude": 43.59572004953289,
-          "altitude": 21.27710070608877,
-          "heading": 0.0,
-          "tilt": 0.0,
-          "range": 158.0475748934805
-        },
-        "cantiere": null,
-        "status": "installato",
-        "status_label": "Installato (Opere civili completate)",
-        "ordinanza": null,
-        "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
-        "start_date": null,
-        "end_date": null,
-        "streets": null,
-        "cabinet_model": "ARLO 384",
-        "installation_date": "2026-11-20",
-        "civil_status": "civil_works_done",
-        "wholesale": {
-          "element_id": "LIVOITA0062",
-          "acl": "58601M",
-          "central_office": "Collesalvetti",
-          "status": "ATTIVO",
-          "availability_date": "2026-11-09"
-        },
-        "wholesale_binding": "verified"
       }
     },
     {
@@ -6345,6 +6616,7 @@
         "id": "00FDE72DB8435E807A3F",
         "name": "Cantiere 2 ESEGUITO",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
         "description": "Tratta Cantiere 2 Collesalvetti completata al rilievo del 04/12/2026 (Ordinanza P.M. n. 118/2026).",
@@ -6389,7 +6661,7 @@
         "status_label": "Completato (Opere civili)",
         "ordinanza": "Ordinanza P.M. n. 118/2026 (Reg. Gen. 125/2026, Aut. 28/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-11-16",
         "end_date": "2026-12-04",
         "streets": [
@@ -6438,6 +6710,7 @@
         "id": "070431457A435E825D6A",
         "name": "Cantiere 2 ESEGUITO",
         "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
         "frazione": "Collesalvetti",
         "geom_type": "LineString",
         "description": "Tratta Cantiere 2 Collesalvetti completata al rilievo del 04/12/2026 (Ordinanza P.M. n. 118/2026).",
@@ -6482,7 +6755,7 @@
         "status_label": "Completato (Opere civili)",
         "ordinanza": "Ordinanza P.M. n. 118/2026 (Reg. Gen. 125/2026, Aut. 28/2026)",
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-05",
+        "data_rilevamento": "2026-12-15",
         "start_date": "2026-11-16",
         "end_date": "2026-12-04",
         "streets": [
@@ -6492,6 +6765,375 @@
           "Via Guido Rossa"
         ],
         "civil_status": "civil_works_done"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "076689776843776430AC",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46387687516088,
+            43.60789261435949,
+            0.0
+          ],
+          [
+            10.4641352130599,
+            43.60775816169055,
+            0.0
+          ],
+          [
+            10.46435922996366,
+            43.60790181189368,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "076689776843776430AC",
+        "name": "Fibre dal pozzetto ai PTE",
+        "category": "pte_drop",
+        "network_segment": "ftth_residential",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
+        "raw_description": "",
+        "icon": "fiber-cable",
+        "color": "#388e3c",
+        "length_m": 49.7,
+        "length_km": 0.05,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46453377499205,
+          "latitude": 43.60781522005345,
+          "altitude": 9.68866553299831,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 274.172852365773
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Raccordo ottico pozzetto–PTE (Confermato)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-12",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "087323BDFD4377647A0F",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46418409525796,
+            43.60730457621548,
+            0.0
+          ],
+          [
+            10.46442496889962,
+            43.60716792753175,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "087323BDFD4377647A0F",
+        "name": "Fibre dal pozzetto ai PTE",
+        "category": "pte_drop",
+        "network_segment": "ftth_residential",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
+        "raw_description": "",
+        "icon": "fiber-cable",
+        "color": "#388e3c",
+        "length_m": 24.6,
+        "length_km": 0.025,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46440186336551,
+          "latitude": 43.60747662117959,
+          "altitude": 9.225054867602005,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 169.9136597833058
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Raccordo ottico pozzetto–PTE (Confermato)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-12",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "079477D3DB4377649B10",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46416710969365,
+            43.60728703260887,
+            0.0
+          ],
+          [
+            10.46393982038899,
+            43.60717091680464,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "079477D3DB4377649B10",
+        "name": "Fibre dal pozzetto ai PTE",
+        "category": "pte_drop",
+        "network_segment": "ftth_residential",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
+        "raw_description": "",
+        "icon": "fiber-cable",
+        "color": "#388e3c",
+        "length_m": 22.4,
+        "length_km": 0.022,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46439792652776,
+          "latitude": 43.60759706177365,
+          "altitude": 9.089641681410859,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 363.3241208247637
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Raccordo ottico pozzetto–PTE (Confermato)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-12",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0291DFC0B8437764CF88",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46500480287033,
+            43.60741729193681,
+            0.0
+          ],
+          [
+            10.46496793208635,
+            43.60756576643125,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0291DFC0B8437764CF88",
+        "name": "Fibre dal pozzetto ai PTE",
+        "category": "pte_drop",
+        "network_segment": "ftth_residential",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
+        "raw_description": "",
+        "icon": "fiber-cable",
+        "color": "#388e3c",
+        "length_m": 16.8,
+        "length_km": 0.017,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46439792656083,
+          "latitude": 43.60759706176854,
+          "altitude": 9.064567266307195,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 363.3491526320722
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Raccordo ottico pozzetto–PTE (Confermato)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-12",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0419A4FC52437764F817",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46495792614511,
+            43.60756990934417,
+            0.0
+          ],
+          [
+            10.46508103445896,
+            43.60770447745848,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0419A4FC52437764F817",
+        "name": "Fibre dal pozzetto ai PTE",
+        "category": "pte_drop",
+        "network_segment": "ftth_residential",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
+        "raw_description": "",
+        "icon": "fiber-cable",
+        "color": "#388e3c",
+        "length_m": 17.9,
+        "length_km": 0.018,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46439792656083,
+          "latitude": 43.60759706176854,
+          "altitude": 9.064567266307195,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 363.3491526320722
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Raccordo ottico pozzetto–PTE (Confermato)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-12",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0FF1C65B234377653F1E",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46363085985058,
+            43.6075218234482,
+            0.0
+          ],
+          [
+            10.46328104833654,
+            43.60766237864749,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0FF1C65B234377653F1E",
+        "name": "Fibre dal pozzetto ai PTE",
+        "category": "pte_drop",
+        "network_segment": "ftth_residential",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
+        "raw_description": "",
+        "icon": "fiber-cable",
+        "color": "#388e3c",
+        "length_m": 32.2,
+        "length_km": 0.032,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46343274636504,
+          "latitude": 43.60751916981951,
+          "altitude": 9.300405684490915,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 108.3023161923848
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Raccordo ottico pozzetto–PTE (Confermato)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-12",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0D9D207EA14377655B33",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46362903973518,
+            43.60750762489187,
+            0.0
+          ],
+          [
+            10.46332643895163,
+            43.60734143026492,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0D9D207EA14377655B33",
+        "name": "Fibre dal pozzetto ai PTE",
+        "category": "pte_drop",
+        "network_segment": "ftth_residential",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
+        "raw_description": "",
+        "icon": "fiber-cable",
+        "color": "#388e3c",
+        "length_m": 30.6,
+        "length_km": 0.031,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46343274636504,
+          "latitude": 43.60751916981951,
+          "altitude": 9.300405684490915,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 108.3023161923848
+        },
+        "cantiere": null,
+        "status": "splicing_blowing",
+        "status_label": "Raccordo ottico pozzetto–PTE (Confermato)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-12",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
       }
     },
     {
@@ -6529,14 +7171,15 @@
       },
       "properties": {
         "id": "0EE86AF60F437763D920",
-        "name": "[?] Dorsale interna Case Rosa",
+        "name": "Dorsale interna Case Rosa",
         "category": "internal_backbone_prep",
+        "network_segment": "ftth_residential",
         "frazione": "Vicarello",
         "geom_type": "LineString",
-        "description": "Started December 2, 2026 inside the 'Case Rosa' condominium complex (Via Giovanni Falcone). FiberCop is pre-deploying internal optical spines and splicing building PTEs via legacy underground ducts without requiring municipal road-cut ordinances, ahead of the primary feeder/ARLO connection in Vicarello.",
-        "raw_description": "<div>Il giorno 2 dicembre, nell'ombra, nel complesso di condomini \"Case Rosa\" in via Giovanni Falcone, è cominciata la preparazione di una espansione interna di infrastruttura FTTH. Questo nonostante manchi un collegamento ad un ARLO. Probabilmente Fibercop, senza chiedere permessi al comune (perché non ne ha bisogno) si sta preparando a portare la dorsale secondaria a Vicarello e intanto porta le fibre (con giunzione ai PTE) nel complesso di condomini più denso e moderno di Vicarello.<br></div>",
+        "description": "Il giorno 2 dicembre, nell'ombra, nel complesso di condomini \"Case Rosa\" in via Giovanni Falcone, è cominciata la preparazione di una espansione interna di infrastruttura FTTH. Questo nonostante manchi un collegamento ad un ARLO. Probabilmente Fibercop, senza chiedere permessi al comune (perché non ne ha bisogno) si sta preparando a portare la dorsale secondaria a Vicarello e intanto porta le fibre (con giunzione ai PTE) nel complesso di condomini più denso e moderno di Vicarello.\nUPDATE SNAPSHOT 10: Adesso è apparso un ARLO da 384 a capo della dorsale!",
+        "raw_description": "<div>Il giorno 2 dicembre, nell'ombra, nel complesso di condomini \"Case Rosa\" in via Giovanni Falcone, è cominciata la preparazione di una espansione interna di infrastruttura FTTH. Questo nonostante manchi un collegamento ad un ARLO. Probabilmente Fibercop, senza chiedere permessi al comune (perché non ne ha bisogno) si sta preparando a portare la dorsale secondaria a Vicarello e intanto porta le fibre (con giunzione ai PTE) nel complesso di condomini più denso e moderno di Vicarello.<br></div><div><br></div><div>UPDATE SNAPSHOT 10: Adesso è apparso un ARLO da 384 a capo della dorsale!</div>",
         "icon": "fiber-cable",
-        "color": "#8b5cf6",
+        "color": "#388e3c",
         "length_m": 227.4,
         "length_km": 0.227,
         "area_m2": 0,
@@ -6550,376 +7193,15 @@
           "range": 274.172852365773
         },
         "cantiere": null,
-        "status": "splicing_blowing",
-        "status_label": "Soffiaggio / predisposizione dorsale interna (Case Rosa)",
+        "status": "civil_works_done",
+        "status_label": "Completato (Dorsale interna Case Rosa — ARLO 384 installato)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-02",
+        "data_rilevamento": "2026-12-12",
         "start_date": null,
         "end_date": null,
-        "streets": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "076689776843776430AC",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.46387687516088,
-            43.60789261435949,
-            0.0
-          ],
-          [
-            10.4641352130599,
-            43.60775816169055,
-            0.0
-          ],
-          [
-            10.46435922996366,
-            43.60790181189368,
-            0.0
-          ]
-        ]
-      },
-      "properties": {
-        "id": "076689776843776430AC",
-        "name": "[?] Fibre dal pozzetto ai PTE",
-        "category": "pte_drop",
-        "frazione": "Vicarello",
-        "geom_type": "LineString",
-        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
-        "raw_description": "",
-        "icon": "fiber-cable",
-        "color": "#bc47ab",
-        "length_m": 49.7,
-        "length_km": 0.05,
-        "area_m2": 0,
-        "area_km2": 0.0,
-        "lookAt": {
-          "longitude": 10.46453377499205,
-          "latitude": 43.60781522005345,
-          "altitude": 9.68866553299831,
-          "heading": 0.0,
-          "tilt": 0.0,
-          "range": 274.172852365773
-        },
-        "cantiere": null,
-        "status": "splicing_blowing",
-        "status_label": "Raccordo ottico pozzetto–PTE (Case Rosa)",
-        "ordinanza": null,
-        "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-02",
-        "start_date": null,
-        "end_date": null,
-        "streets": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "087323BDFD4377647A0F",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.46418409525796,
-            43.60730457621548,
-            0.0
-          ],
-          [
-            10.46442496889962,
-            43.60716792753175,
-            0.0
-          ]
-        ]
-      },
-      "properties": {
-        "id": "087323BDFD4377647A0F",
-        "name": "[?] Fibre dal pozzetto ai PTE",
-        "category": "pte_drop",
-        "frazione": "Vicarello",
-        "geom_type": "LineString",
-        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
-        "raw_description": "",
-        "icon": "fiber-cable",
-        "color": "#bc47ab",
-        "length_m": 24.6,
-        "length_km": 0.025,
-        "area_m2": 0,
-        "area_km2": 0.0,
-        "lookAt": {
-          "longitude": 10.46440186336551,
-          "latitude": 43.60747662117959,
-          "altitude": 9.225054867602005,
-          "heading": 0.0,
-          "tilt": 0.0,
-          "range": 169.9136597833058
-        },
-        "cantiere": null,
-        "status": "splicing_blowing",
-        "status_label": "Raccordo ottico pozzetto–PTE (Case Rosa)",
-        "ordinanza": null,
-        "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-02",
-        "start_date": null,
-        "end_date": null,
-        "streets": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "079477D3DB4377649B10",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.46416710969365,
-            43.60728703260887,
-            0.0
-          ],
-          [
-            10.46393982038899,
-            43.60717091680464,
-            0.0
-          ]
-        ]
-      },
-      "properties": {
-        "id": "079477D3DB4377649B10",
-        "name": "[?] Fibre dal pozzetto ai PTE",
-        "category": "pte_drop",
-        "frazione": "Vicarello",
-        "geom_type": "LineString",
-        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
-        "raw_description": "",
-        "icon": "fiber-cable",
-        "color": "#bc47ab",
-        "length_m": 22.4,
-        "length_km": 0.022,
-        "area_m2": 0,
-        "area_km2": 0.0,
-        "lookAt": {
-          "longitude": 10.46439792652776,
-          "latitude": 43.60759706177365,
-          "altitude": 9.089641681410859,
-          "heading": 0.0,
-          "tilt": 0.0,
-          "range": 363.3241208247637
-        },
-        "cantiere": null,
-        "status": "splicing_blowing",
-        "status_label": "Raccordo ottico pozzetto–PTE (Case Rosa)",
-        "ordinanza": null,
-        "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-02",
-        "start_date": null,
-        "end_date": null,
-        "streets": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "0291DFC0B8437764CF88",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.46500480287033,
-            43.60741729193681,
-            0.0
-          ],
-          [
-            10.46496793208635,
-            43.60756576643125,
-            0.0
-          ]
-        ]
-      },
-      "properties": {
-        "id": "0291DFC0B8437764CF88",
-        "name": "[?] Fibre dal pozzetto ai PTE",
-        "category": "pte_drop",
-        "frazione": "Vicarello",
-        "geom_type": "LineString",
-        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
-        "raw_description": "",
-        "icon": "fiber-cable",
-        "color": "#bc47ab",
-        "length_m": 16.8,
-        "length_km": 0.017,
-        "area_m2": 0,
-        "area_km2": 0.0,
-        "lookAt": {
-          "longitude": 10.46439792656083,
-          "latitude": 43.60759706176854,
-          "altitude": 9.064567266307195,
-          "heading": 0.0,
-          "tilt": 0.0,
-          "range": 363.3491526320722
-        },
-        "cantiere": null,
-        "status": "splicing_blowing",
-        "status_label": "Raccordo ottico pozzetto–PTE (Case Rosa)",
-        "ordinanza": null,
-        "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-02",
-        "start_date": null,
-        "end_date": null,
-        "streets": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "0419A4FC52437764F817",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.46495792614511,
-            43.60756990934417,
-            0.0
-          ],
-          [
-            10.46508103445896,
-            43.60770447745848,
-            0.0
-          ]
-        ]
-      },
-      "properties": {
-        "id": "0419A4FC52437764F817",
-        "name": "[?] Fibre dal pozzetto ai PTE",
-        "category": "pte_drop",
-        "frazione": "Vicarello",
-        "geom_type": "LineString",
-        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
-        "raw_description": "",
-        "icon": "fiber-cable",
-        "color": "#bc47ab",
-        "length_m": 17.9,
-        "length_km": 0.018,
-        "area_m2": 0,
-        "area_km2": 0.0,
-        "lookAt": {
-          "longitude": 10.46439792656083,
-          "latitude": 43.60759706176854,
-          "altitude": 9.064567266307195,
-          "heading": 0.0,
-          "tilt": 0.0,
-          "range": 363.3491526320722
-        },
-        "cantiere": null,
-        "status": "splicing_blowing",
-        "status_label": "Raccordo ottico pozzetto–PTE (Case Rosa)",
-        "ordinanza": null,
-        "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-02",
-        "start_date": null,
-        "end_date": null,
-        "streets": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "0FF1C65B234377653F1E",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.46363085985058,
-            43.6075218234482,
-            0.0
-          ],
-          [
-            10.46328104833654,
-            43.60766237864749,
-            0.0
-          ]
-        ]
-      },
-      "properties": {
-        "id": "0FF1C65B234377653F1E",
-        "name": "[?] Fibre dal pozzetto ai PTE",
-        "category": "pte_drop",
-        "frazione": "Vicarello",
-        "geom_type": "LineString",
-        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
-        "raw_description": "",
-        "icon": "fiber-cable",
-        "color": "#bc47ab",
-        "length_m": 32.2,
-        "length_km": 0.032,
-        "area_m2": 0,
-        "area_km2": 0.0,
-        "lookAt": {
-          "longitude": 10.46343274636504,
-          "latitude": 43.60751916981951,
-          "altitude": 9.300405684490915,
-          "heading": 0.0,
-          "tilt": 0.0,
-          "range": 108.3023161923848
-        },
-        "cantiere": null,
-        "status": "splicing_blowing",
-        "status_label": "Raccordo ottico pozzetto–PTE (Case Rosa)",
-        "ordinanza": null,
-        "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-02",
-        "start_date": null,
-        "end_date": null,
-        "streets": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "0D9D207EA14377655B33",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.46362903973518,
-            43.60750762489187,
-            0.0
-          ],
-          [
-            10.46332643895163,
-            43.60734143026492,
-            0.0
-          ]
-        ]
-      },
-      "properties": {
-        "id": "0D9D207EA14377655B33",
-        "name": "[?] Fibre dal pozzetto ai PTE",
-        "category": "pte_drop",
-        "frazione": "Vicarello",
-        "geom_type": "LineString",
-        "description": "Tratta secondaria dal pozzetto SIP/Telecom esistente al PTE condominiale (complesso Case Rosa, Via Giovanni Falcone, Vicarello).",
-        "raw_description": "",
-        "icon": "fiber-cable",
-        "color": "#bc47ab",
-        "length_m": 30.6,
-        "length_km": 0.031,
-        "area_m2": 0,
-        "area_km2": 0.0,
-        "lookAt": {
-          "longitude": 10.46343274636504,
-          "latitude": 43.60751916981951,
-          "altitude": 9.300405684490915,
-          "heading": 0.0,
-          "tilt": 0.0,
-          "range": 108.3023161923848
-        },
-        "cantiere": null,
-        "status": "splicing_blowing",
-        "status_label": "Raccordo ottico pozzetto–PTE (Case Rosa)",
-        "ordinanza": null,
-        "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-02",
-        "start_date": null,
-        "end_date": null,
-        "streets": null
+        "streets": null,
+        "civil_status": "civil_works_done"
       }
     },
     {
@@ -6942,14 +7224,15 @@
       },
       "properties": {
         "id": "0EE9DE3BB143776E85EB",
-        "name": "[?] Dorsale interna Case Rosa",
+        "name": "Dorsale interna Case Rosa",
         "category": "internal_backbone_prep",
+        "network_segment": "ftth_residential",
         "frazione": "Vicarello",
         "geom_type": "LineString",
-        "description": "Started December 2, 2026 inside the 'Case Rosa' condominium complex (Via Giovanni Falcone). FiberCop is pre-deploying internal optical spines and splicing building PTEs via legacy underground ducts without requiring municipal road-cut ordinances, ahead of the primary feeder/ARLO connection in Vicarello.",
+        "description": "Il giorno 2 dicembre, nell'ombra, nel complesso di condomini \"Case Rosa\" in via Giovanni Falcone, è cominciata la preparazione di una espansione interna di infrastruttura FTTH. Questo nonostante manchi un collegamento ad un ARLO. Probabilmente Fibercop, senza chiedere permessi al comune (perché non ne ha bisogno) si sta preparando a portare la dorsale secondaria a Vicarello e intanto porta le fibre (con giunzione ai PTE) nel complesso di condomini più denso e moderno di Vicarello.",
         "raw_description": "<div>Il giorno 2 dicembre, nell'ombra, nel complesso di condomini \"Case Rosa\" in via Giovanni Falcone, è cominciata la preparazione di una espansione interna di infrastruttura FTTH. Questo nonostante manchi un collegamento ad un ARLO. Probabilmente Fibercop, senza chiedere permessi al comune (perché non ne ha bisogno) si sta preparando a portare la dorsale secondaria a Vicarello e intanto porta le fibre (con giunzione ai PTE) nel complesso di condomini più denso e moderno di Vicarello.<br></div>",
         "icon": "fiber-cable",
-        "color": "#8b5cf6",
+        "color": "#388e3c",
         "length_m": 90.5,
         "length_km": 0.09,
         "area_m2": 0,
@@ -6963,14 +7246,15 @@
           "range": 207.9666887673739
         },
         "cantiere": null,
-        "status": "splicing_blowing",
-        "status_label": "Soffiaggio / predisposizione dorsale interna (Case Rosa)",
+        "status": "civil_works_done",
+        "status_label": "Completato (Dorsale interna Case Rosa — ARLO 384 installato)",
         "ordinanza": null,
         "operatore": "FiberCop",
-        "data_rilevamento": "2026-12-02",
+        "data_rilevamento": "2026-12-12",
         "start_date": null,
         "end_date": null,
-        "streets": null
+        "streets": null,
+        "civil_status": "civil_works_done"
       }
     },
     {
@@ -6979,8 +7263,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.46418036881717,
-          43.60753253118486,
+          10.46266743227228,
+          43.60747746971338,
           9.143036647297462
         ]
       },
@@ -6988,6 +7272,7 @@
         "id": "05C8049E464377729416",
         "name": "Pozzetto SIP",
         "category": "legacy_manhole",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "Pozzetto SIP censito nel complesso Case Rosa (Via Giovanni Falcone, Vicarello) per il riuso dei cavidotti interrati esistenti.",
@@ -7032,6 +7317,7 @@
         "id": "03CF54096C437773B080",
         "name": "Pozzetto SIP",
         "category": "legacy_manhole",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "Pozzetto SIP censito nel complesso Case Rosa (Via Giovanni Falcone, Vicarello) per il riuso dei cavidotti interrati esistenti.",
@@ -7076,6 +7362,7 @@
         "id": "0B7B67AF9D437773E730",
         "name": "Pozzetto Telecom",
         "category": "legacy_manhole",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "Pozzetto Telecom censito nel complesso Case Rosa (Via Giovanni Falcone, Vicarello) per il riuso dei cavidotti interrati esistenti.",
@@ -7120,6 +7407,7 @@
         "id": "07E680FDAF4377741F2C",
         "name": "Pozzetto SIP",
         "category": "legacy_manhole",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "Pozzetto SIP censito nel complesso Case Rosa (Via Giovanni Falcone, Vicarello) per il riuso dei cavidotti interrati esistenti.",
@@ -7164,6 +7452,7 @@
         "id": "005741F40E4377744513",
         "name": "Pozzetto SIP",
         "category": "legacy_manhole",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "Pozzetto SIP censito nel complesso Case Rosa (Via Giovanni Falcone, Vicarello) per il riuso dei cavidotti interrati esistenti.",
@@ -7208,6 +7497,7 @@
         "id": "0D79B194934377747989",
         "name": "Pozzetto SIP",
         "category": "legacy_manhole",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "Pozzetto SIP censito nel complesso Case Rosa (Via Giovanni Falcone, Vicarello) per il riuso dei cavidotti interrati esistenti.",
@@ -7239,12 +7529,57 @@
     },
     {
       "type": "Feature",
+      "id": "0AA552559043A0AE1EEF",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.46418036881717,
+          43.60753253118486,
+          9.143036647297462
+        ]
+      },
+      "properties": {
+        "id": "0AA552559043A0AE1EEF",
+        "name": "Pozzetto SIP",
+        "category": "legacy_manhole",
+        "network_segment": "passive_support",
+        "frazione": "Vicarello",
+        "geom_type": "Point",
+        "description": "Pozzetto SIP censito nel complesso Case Rosa (Via Giovanni Falcone, Vicarello) per il riuso dei cavidotti interrati esistenti.",
+        "raw_description": "",
+        "icon": "manhole",
+        "color": "#fbc02d",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46413081289964,
+          "latitude": 43.60753732391084,
+          "altitude": 9.140660950436327,
+          "heading": 94.25018180229057,
+          "tilt": 0.0,
+          "range": 86.89831309082365
+        },
+        "cantiere": null,
+        "status": "riuso_esistente",
+        "status_label": "Pozzetto SIP/Telecom preesistente (riuso cavidotti)",
+        "ordinanza": null,
+        "operatore": "TIM / FiberCop",
+        "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
       "id": "074AC561CE43777818A4",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.46276089721009,
-          43.60754697590122,
+          10.46246804467515,
+          43.60740796535735,
           9.225087622371023
         ]
       },
@@ -7252,6 +7587,7 @@
         "id": "074AC561CE43777818A4",
         "name": "Coppia di fibre",
         "category": "materials_depot",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "Bobina Tecnikabel – Cavo dorsale/secondaria da 144 fibre (guaina nera)",
@@ -7296,6 +7632,7 @@
         "id": "08FD5A6F0D4377787C4F",
         "name": "Coppie di fibre",
         "category": "materials_depot",
+        "network_segment": "passive_support",
         "frazione": "Vicarello",
         "geom_type": "Point",
         "description": "Bobina Prysmian – Cavo di adduzione/verticale da 24 fibre (guaina grigia)",
@@ -7320,6 +7657,1629 @@
         "ordinanza": null,
         "operatore": "FiberCop",
         "data_rilevamento": "2026-12-02",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0F7AC2521E43A0A470E7",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46261016366225,
+            43.60746599055737,
+            0.0
+          ],
+          [
+            10.46273146363414,
+            43.60749457533645,
+            0.0
+          ],
+          [
+            10.46273180838367,
+            43.60751353789505,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0F7AC2521E43A0A470E7",
+        "name": "Ultimo tratto che collega la dorsale all'ARLO",
+        "category": "cantiere_eseguito",
+        "network_segment": "ftth_residential",
+        "frazione": "Vicarello",
+        "geom_type": "LineString",
+        "description": "Ultimo tratto (~12,4 m) che collega la dorsale interna Case Rosa al nuovo Maxi ARLO 384 tramite corrugati blu nel doppio pozzetto SIP adiacente.",
+        "raw_description": "",
+        "icon": "fiber-cable",
+        "color": "#388e3c",
+        "length_m": 12.4,
+        "length_km": 0.012,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46257750642484,
+          "latitude": 43.60744507261938,
+          "altitude": 9.151252857292382,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 73.13256318547246
+        },
+        "cantiere": null,
+        "status": "completato",
+        "status_label": "Completato (Raccordo dorsale–ARLO 384)",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-12",
+        "start_date": null,
+        "end_date": null,
+        "streets": null,
+        "civil_status": "civil_works_done"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01CA1728B743A0BD937F",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.39201005373208,
+              43.59688923196205,
+              0.0
+            ],
+            [
+              10.39174586467865,
+              43.59681666060371,
+              0.0
+            ],
+            [
+              10.3916184290415,
+              43.59662110521923,
+              0.0
+            ],
+            [
+              10.39149647546507,
+              43.59604895671886,
+              0.0
+            ],
+            [
+              10.39054761327926,
+              43.59602192639007,
+              0.0
+            ],
+            [
+              10.39036742037507,
+              43.59594251544508,
+              0.0
+            ],
+            [
+              10.39036378533574,
+              43.59554882421146,
+              0.0
+            ],
+            [
+              10.39083121523085,
+              43.59476429109699,
+              0.0
+            ],
+            [
+              10.39086804939351,
+              43.59405858411176,
+              0.0
+            ],
+            [
+              10.3906318615766,
+              43.59400967487603,
+              0.0
+            ],
+            [
+              10.39052401453483,
+              43.5939484076373,
+              0.0
+            ],
+            [
+              10.3905048575565,
+              43.59376431813642,
+              0.0
+            ],
+            [
+              10.39071707763871,
+              43.59155572681666,
+              0.0
+            ],
+            [
+              10.39080865830042,
+              43.59151838717143,
+              0.0
+            ],
+            [
+              10.39836852106825,
+              43.59143715144852,
+              0.0
+            ],
+            [
+              10.39882573621919,
+              43.59155806914521,
+              0.0
+            ],
+            [
+              10.40252879706921,
+              43.59455912044307,
+              0.0
+            ],
+            [
+              10.40228018694085,
+              43.59478485600848,
+              0.0
+            ],
+            [
+              10.40204983675013,
+              43.5948322519671,
+              0.0
+            ],
+            [
+              10.4020339356164,
+              43.59504540785196,
+              0.0
+            ],
+            [
+              10.40058847785791,
+              43.5949862803963,
+              0.0
+            ],
+            [
+              10.4006120250123,
+              43.59536609681933,
+              0.0
+            ],
+            [
+              10.40133976902737,
+              43.5953951102778,
+              0.0
+            ],
+            [
+              10.40142058850947,
+              43.59612569401774,
+              0.0
+            ],
+            [
+              10.40135929921156,
+              43.59622484731764,
+              0.0
+            ],
+            [
+              10.40080045608436,
+              43.59622799975443,
+              0.0
+            ],
+            [
+              10.40065388386632,
+              43.5966371351076,
+              0.0
+            ],
+            [
+              10.4007198427949,
+              43.59675546877884,
+              0.0
+            ],
+            [
+              10.40069379634878,
+              43.59681354808094,
+              0.0
+            ],
+            [
+              10.40038174115597,
+              43.59702081968543,
+              0.0
+            ],
+            [
+              10.40021752644075,
+              43.59707073427113,
+              0.0
+            ],
+            [
+              10.39201005373208,
+              43.59688923196205,
+              0.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01CA1728B743A0BD937F",
+        "name": "Zona Industriale \"Ex C.M.F.\"",
+        "category": "zona_industriale",
+        "network_segment": "ftth_commercial",
+        "frazione": "Guasticce",
+        "geom_type": "Polygon",
+        "description": "Zona Industriale \"Ex C.M.F.\": distretto produttivo censito per infrastruttura FTTH Business / Commerciale.",
+        "raw_description": "",
+        "icon": "polygon-commercial",
+        "color": "#de37ff",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 496937.2,
+        "area_km2": 0.4969,
+        "lookAt": {
+          "longitude": 10.39320894757684,
+          "latitude": 43.59667990708502,
+          "altitude": 1.758926573587123,
+          "heading": 9.881807402266464,
+          "tilt": 0.2529394869698287,
+          "range": 860.8643423389005
+        },
+        "cantiere": null,
+        "status": "area_produttiva",
+        "status_label": "Zona Industriale — FTTH Commerciale",
+        "ordinanza": null,
+        "operatore": "Estracom (Gruppo Estra)",
+        "data_rilevamento": "2026-12-15",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0D7DE09D0A43A0B2E7D1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.46979136090291,
+              43.59285642236645,
+              0.0
+            ],
+            [
+              10.4706448213313,
+              43.59289305791423,
+              0.0
+            ],
+            [
+              10.47077487193472,
+              43.59269459337304,
+              0.0
+            ],
+            [
+              10.4715915098626,
+              43.5926743159549,
+              0.0
+            ],
+            [
+              10.47230542432231,
+              43.59528469836739,
+              0.0
+            ],
+            [
+              10.4720985235755,
+              43.59568615721435,
+              0.0
+            ],
+            [
+              10.47211660127443,
+              43.59613232770494,
+              0.0
+            ],
+            [
+              10.47252887626344,
+              43.59621781261931,
+              0.0
+            ],
+            [
+              10.47295312526337,
+              43.59777567497748,
+              0.0
+            ],
+            [
+              10.4734342904618,
+              43.59930776560474,
+              0.0
+            ],
+            [
+              10.47506296293065,
+              43.6011440273194,
+              0.0
+            ],
+            [
+              10.47516224069202,
+              43.60177398424351,
+              0.0
+            ],
+            [
+              10.4734610204819,
+              43.60211534257128,
+              0.0
+            ],
+            [
+              10.47225388427019,
+              43.60203798117492,
+              0.0
+            ],
+            [
+              10.47150017530626,
+              43.6044420069297,
+              0.0
+            ],
+            [
+              10.46498897098607,
+              43.60220927661099,
+              0.0
+            ],
+            [
+              10.46544943812367,
+              43.60148241212723,
+              0.0
+            ],
+            [
+              10.46526428081335,
+              43.60124975114665,
+              0.0
+            ],
+            [
+              10.465412817091,
+              43.6010654700836,
+              0.0
+            ],
+            [
+              10.46563903551917,
+              43.60115632798256,
+              0.0
+            ],
+            [
+              10.46708562686131,
+              43.59948991250454,
+              0.0
+            ],
+            [
+              10.46640302536726,
+              43.59900825490084,
+              0.0
+            ],
+            [
+              10.46742577306141,
+              43.59714875425735,
+              0.0
+            ],
+            [
+              10.46785042200858,
+              43.59716213970084,
+              0.0
+            ],
+            [
+              10.46797579295932,
+              43.59604677808302,
+              0.0
+            ],
+            [
+              10.4681344358597,
+              43.59608126989134,
+              0.0
+            ],
+            [
+              10.46979136090291,
+              43.59285642236645,
+              0.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0D7DE09D0A43A0B2E7D1",
+        "name": "Zona Industriale \"La Chiusa\"",
+        "category": "zona_industriale",
+        "network_segment": "ftth_commercial",
+        "frazione": "Collesalvetti",
+        "geom_type": "Polygon",
+        "description": "Zona Industriale \"La Chiusa\": distretto produttivo censito per infrastruttura FTTH Business / Commerciale.",
+        "raw_description": "",
+        "icon": "polygon-commercial",
+        "color": "#de37ff",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 544127.7,
+        "area_km2": 0.5441,
+        "lookAt": {
+          "longitude": 10.4757805137903,
+          "latitude": 43.59786235813344,
+          "altitude": 13.41083638089376,
+          "heading": 9.850106334538417,
+          "tilt": 0.0,
+          "range": 2157.382815338206
+        },
+        "cantiere": null,
+        "status": "area_produttiva",
+        "status_label": "Zona Industriale — FTTH Commerciale",
+        "ordinanza": null,
+        "operatore": "Estracom (Gruppo Estra)",
+        "data_rilevamento": "2026-12-15",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0A5B43571C43B13A1058",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.47203246805516,
+            43.59612347250315,
+            0.0
+          ],
+          [
+            10.47100325943731,
+            43.59686346630234,
+            0.0
+          ],
+          [
+            10.47096792493125,
+            43.59698602913949,
+            0.0
+          ],
+          [
+            10.47099600204115,
+            43.5970626798937,
+            0.0
+          ],
+          [
+            10.47217341246886,
+            43.59793079336383,
+            0.0
+          ],
+          [
+            10.47215930997093,
+            43.59803802525418,
+            0.0
+          ],
+          [
+            10.46875241088643,
+            43.60051085060324,
+            0.0
+          ],
+          [
+            10.46748963467291,
+            43.59977004633063,
+            0.0
+          ],
+          [
+            10.46723566532554,
+            43.59972406108167,
+            0.0
+          ],
+          [
+            10.46662892508105,
+            43.60017362465541,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0A5B43571C43B13A1058",
+        "name": "Z.I. \"La Chiusa\"",
+        "category": "cantiere_commerciale",
+        "network_segment": "ftth_commercial",
+        "frazione": "Collesalvetti",
+        "geom_type": "LineString",
+        "description": "Lavori di posa infrastruttura FTTH Business a carico di Estracom (gruppo Estra) cominciati il 14/12/2026.",
+        "raw_description": "<div>Lavori di posa infrastruttura FTTH Business a carico di Estracom (gruppo Estra) cominciati il 14/12/2026.</div>",
+        "icon": "traffic-cone",
+        "color": "#de37ff",
+        "length_m": 897.1,
+        "length_km": 0.897,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.47021980804595,
+          "latitude": 43.59906761306306,
+          "altitude": 22.32075866686605,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 1210.440948234609
+        },
+        "cantiere": null,
+        "status": "in_progress",
+        "status_label": "Lavori in corso (FTTH Business Estracom, dal 14/12/2026)",
+        "ordinanza": null,
+        "operatore": "Estracom",
+        "data_rilevamento": "2026-12-15",
+        "start_date": "2026-12-14",
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0F1692BEA143B13B0348",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.47098646838011,
+            43.59703772007045,
+            0.0
+          ],
+          [
+            10.47070617698587,
+            43.59696813345413,
+            0.0
+          ],
+          [
+            10.46959724024991,
+            43.59779038102389,
+            0.0
+          ],
+          [
+            10.46785805638048,
+            43.59904722536877,
+            0.0
+          ],
+          [
+            10.46722010179927,
+            43.59961576557473,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0F1692BEA143B13B0348",
+        "name": "Z.I. \"La Chiusa\"",
+        "category": "cantiere_commerciale",
+        "network_segment": "ftth_commercial",
+        "frazione": "Collesalvetti",
+        "geom_type": "LineString",
+        "description": "TRATTA NON VERIFICATA DAL SOPRALLUOGO DEL 15/12.\nLavori di posa infrastruttura FTTH Business a carico di Estracom (gruppo Estra) cominciati il 14/12/2026.",
+        "raw_description": "<div>TRATTA NON VERIFICATA DAL SOPRALLUOGO DEL 15/12.<br></div><div><br></div><div>Lavori di posa infrastruttura FTTH Business a carico di Estracom (gruppo Estra) cominciati il 14/12/2026.<br></div>",
+        "icon": "traffic-cone",
+        "color": "#de37ff",
+        "length_m": 431.0,
+        "length_km": 0.431,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46778008891837,
+          "latitude": 43.5994424061151,
+          "altitude": 11.73666700052244,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 291.8950474538361
+        },
+        "cantiere": null,
+        "status": "planned_unverified",
+        "status_label": "Tratta pianificata (non verificata al sopralluogo 15/12)",
+        "ordinanza": null,
+        "operatore": "Estracom",
+        "data_rilevamento": "2026-12-15",
+        "start_date": "2026-12-14",
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0F0D516B9943B13B5F59",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.4687423018312,
+            43.60052698656683,
+            0.0
+          ],
+          [
+            10.46849338975708,
+            43.60064630595058,
+            0.0
+          ],
+          [
+            10.46755983957159,
+            43.60156071973857,
+            0.0
+          ],
+          [
+            10.4672838031109,
+            43.60194745802215,
+            0.0
+          ],
+          [
+            10.46691127651535,
+            43.60266029043716,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0F0D516B9943B13B5F59",
+        "name": "Z.I. \"La Chiusa\"",
+        "category": "cantiere_commerciale",
+        "network_segment": "ftth_commercial",
+        "frazione": "Collesalvetti",
+        "geom_type": "LineString",
+        "description": "Lavori di posa infrastruttura FTTH Business a carico di Estracom (gruppo Estra) cominciati il 14/12/2026.",
+        "raw_description": "<div>Lavori di posa infrastruttura FTTH Business a carico di Estracom (gruppo Estra) cominciati il 14/12/2026.<br></div>",
+        "icon": "traffic-cone",
+        "color": "#de37ff",
+        "length_m": 283.6,
+        "length_km": 0.284,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46822591239207,
+          "latitude": 43.60212236397887,
+          "altitude": 16.89309727992773,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 512.6870608269383
+        },
+        "cantiere": null,
+        "status": "in_progress",
+        "status_label": "Lavori in corso (FTTH Business Estracom, dal 14/12/2026)",
+        "ordinanza": null,
+        "operatore": "Estracom",
+        "data_rilevamento": "2026-12-15",
+        "start_date": "2026-12-14",
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "06CB1768A443B13BFB5E",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.46882637164614,
+            43.60059748918511,
+            0.0
+          ],
+          [
+            10.47012436627407,
+            43.60138253660043,
+            0.0
+          ],
+          [
+            10.46931403137215,
+            43.60293914311417,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "06CB1768A443B13BFB5E",
+        "name": "Z.I. \"La Chiusa\"",
+        "category": "cantiere_commerciale",
+        "network_segment": "ftth_commercial",
+        "frazione": "Collesalvetti",
+        "geom_type": "LineString",
+        "description": "Lavori di posa infrastruttura FTTH Business a carico di Estracom (gruppo Estra) cominciati il 14/12/2026.",
+        "raw_description": "<div>Lavori di posa infrastruttura FTTH Business a carico di Estracom (gruppo Estra) cominciati il 14/12/2026.<br></div>",
+        "icon": "traffic-cone",
+        "color": "#de37ff",
+        "length_m": 321.2,
+        "length_km": 0.321,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.46979642799557,
+          "latitude": 43.60233271403904,
+          "altitude": 13.21728535269175,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 516.3628890198015
+        },
+        "cantiere": null,
+        "status": "in_progress",
+        "status_label": "Lavori in corso (FTTH Business Estracom, dal 14/12/2026)",
+        "ordinanza": null,
+        "operatore": "Estracom",
+        "data_rilevamento": "2026-12-15",
+        "start_date": "2026-12-14",
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0BC1261D4743B13C314C",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.47021144499114,
+            43.60141135426903,
+            0.0
+          ],
+          [
+            10.47057089596053,
+            43.60155446883523,
+            0.0
+          ],
+          [
+            10.47185639063168,
+            43.60183369353079,
+            0.0
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0BC1261D4743B13C314C",
+        "name": "Z.I. \"La Chiusa\"",
+        "category": "cantiere_commerciale",
+        "network_segment": "ftth_commercial",
+        "frazione": "Collesalvetti",
+        "geom_type": "LineString",
+        "description": "Lavori di posa infrastruttura FTTH Business a carico di Estracom (gruppo Estra) cominciati il 14/12/2026.",
+        "raw_description": "<div>Lavori di posa infrastruttura FTTH Business a carico di Estracom (gruppo Estra) cominciati il 14/12/2026.<br></div>",
+        "icon": "traffic-cone",
+        "color": "#de37ff",
+        "length_m": 141.1,
+        "length_km": 0.141,
+        "area_m2": 0,
+        "area_km2": 0.0,
+        "lookAt": {
+          "longitude": 10.4714049553278,
+          "latitude": 43.60171137499019,
+          "altitude": 15.54566003643778,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 514.0345137433178
+        },
+        "cantiere": null,
+        "status": "in_progress",
+        "status_label": "Lavori in corso (FTTH Business Estracom, dal 14/12/2026)",
+        "ordinanza": null,
+        "operatore": "Estracom",
+        "data_rilevamento": "2026-12-15",
+        "start_date": "2026-12-14",
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0C63CEF6A543B1440F24",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.46263629905898,
+              43.60791707270561,
+              0.0
+            ],
+            [
+              10.46259196417541,
+              43.60787518647791,
+              0.0
+            ],
+            [
+              10.46261617870289,
+              43.60777162388978,
+              0.0
+            ],
+            [
+              10.46281390752023,
+              43.60730843901195,
+              0.0
+            ],
+            [
+              10.46296386703436,
+              43.60715580624798,
+              0.0
+            ],
+            [
+              10.46322591926589,
+              43.60700073710095,
+              0.0
+            ],
+            [
+              10.46334831527808,
+              43.60695637501799,
+              0.0
+            ],
+            [
+              10.4634437852805,
+              43.60690000147131,
+              0.0
+            ],
+            [
+              10.46456209140075,
+              43.60692990991159,
+              0.0
+            ],
+            [
+              10.46465734466595,
+              43.60697900162637,
+              0.0
+            ],
+            [
+              10.46467627440019,
+              43.60702475870436,
+              0.0
+            ],
+            [
+              10.46476957005217,
+              43.60703062383728,
+              0.0
+            ],
+            [
+              10.46476234953628,
+              43.60718765254358,
+              0.0
+            ],
+            [
+              10.46534335690464,
+              43.60721050203153,
+              0.0
+            ],
+            [
+              10.46543219767642,
+              43.60724727097411,
+              0.0
+            ],
+            [
+              10.46548933852208,
+              43.60733597526804,
+              0.0
+            ],
+            [
+              10.46546552033659,
+              43.60744174916593,
+              0.0
+            ],
+            [
+              10.46547249160833,
+              43.60750837819519,
+              0.0
+            ],
+            [
+              10.46559607671502,
+              43.60753775984307,
+              0.0
+            ],
+            [
+              10.46546902143458,
+              43.60781317369855,
+              0.0
+            ],
+            [
+              10.46534390665363,
+              43.60804704827711,
+              0.0
+            ],
+            [
+              10.46525241915171,
+              43.60813575754916,
+              0.0
+            ],
+            [
+              10.46510971229728,
+              43.60819240759109,
+              0.0
+            ],
+            [
+              10.46491578012616,
+              43.60821446207918,
+              0.0
+            ],
+            [
+              10.46381095001802,
+              43.60819026308634,
+              0.0
+            ],
+            [
+              10.46355580695332,
+              43.60813611886432,
+              0.0
+            ],
+            [
+              10.46263629905898,
+              43.60791707270561,
+              0.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0C63CEF6A543B1440F24",
+        "name": "Area Coperta Vicarello",
+        "category": "copertura_ok",
+        "network_segment": "ftth_residential",
+        "frazione": "Vicarello",
+        "geom_type": "Polygon",
+        "description": "",
+        "raw_description": "",
+        "icon": "polygon-ok",
+        "color": "#42a5f5",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 27074.3,
+        "area_km2": 0.0271,
+        "lookAt": {
+          "longitude": 10.46400143151547,
+          "latitude": 43.60760778682415,
+          "altitude": 9.218179261893686,
+          "heading": 0.0,
+          "tilt": 0.0,
+          "range": 589.4946120172973
+        },
+        "cantiere": null,
+        "status": "attivo",
+        "status_label": "Attivo",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-15",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "0ECF7D238443B148D454",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.45888111061977,
+              43.60798724649561,
+              0.0
+            ],
+            [
+              10.45927457592633,
+              43.60838205272678,
+              0.0
+            ],
+            [
+              10.45992413874418,
+              43.60828521964334,
+              0.0
+            ],
+            [
+              10.46030125484153,
+              43.60854900109042,
+              0.0
+            ],
+            [
+              10.46096701724218,
+              43.60856872299399,
+              0.0
+            ],
+            [
+              10.46122627677059,
+              43.6086300675647,
+              0.0
+            ],
+            [
+              10.46256488496318,
+              43.61049575930375,
+              0.0
+            ],
+            [
+              10.46376605873229,
+              43.60829501563788,
+              0.0
+            ],
+            [
+              10.46522856889978,
+              43.60823744789342,
+              0.0
+            ],
+            [
+              10.46547688081257,
+              43.60797011612289,
+              0.0
+            ],
+            [
+              10.46607620997879,
+              43.60676772918977,
+              0.0
+            ],
+            [
+              10.46808953845734,
+              43.60679083391165,
+              0.0
+            ],
+            [
+              10.46981303703795,
+              43.6071504522877,
+              0.0
+            ],
+            [
+              10.47027580055098,
+              43.60677303653547,
+              0.0
+            ],
+            [
+              10.47065471447036,
+              43.60698930683681,
+              0.0
+            ],
+            [
+              10.47027781196762,
+              43.60746807675028,
+              0.0
+            ],
+            [
+              10.47158457572458,
+              43.60829199607844,
+              0.0
+            ],
+            [
+              10.47134661119116,
+              43.60866365770815,
+              0.0
+            ],
+            [
+              10.47241826280659,
+              43.60937647279486,
+              0.0
+            ],
+            [
+              10.47217536204353,
+              43.60980591828228,
+              0.0
+            ],
+            [
+              10.46931714098707,
+              43.60871920821281,
+              0.0
+            ],
+            [
+              10.46914589365162,
+              43.60908263778554,
+              0.0
+            ],
+            [
+              10.46840769379102,
+              43.60963095485764,
+              0.0
+            ],
+            [
+              10.46819970095129,
+              43.60962094777346,
+              0.0
+            ],
+            [
+              10.46787779049068,
+              43.61057051234682,
+              0.0
+            ],
+            [
+              10.46705703847315,
+              43.61134116149861,
+              0.0
+            ],
+            [
+              10.46919925490052,
+              43.61234771686423,
+              0.0
+            ],
+            [
+              10.46890092631768,
+              43.61293789592995,
+              0.0
+            ],
+            [
+              10.46949794197,
+              43.61447197666958,
+              0.0
+            ],
+            [
+              10.46897207266565,
+              43.61630112562927,
+              0.0
+            ],
+            [
+              10.46742683515267,
+              43.61617418911082,
+              0.0
+            ],
+            [
+              10.46505110587139,
+              43.61600942434891,
+              0.0
+            ],
+            [
+              10.4647226123741,
+              43.61761883227894,
+              0.0
+            ],
+            [
+              10.46411640527569,
+              43.6175858278377,
+              0.0
+            ],
+            [
+              10.46390238087165,
+              43.61844085195398,
+              0.0
+            ],
+            [
+              10.46481115083305,
+              43.61907570879406,
+              0.0
+            ],
+            [
+              10.46448693552447,
+              43.61938370646251,
+              0.0
+            ],
+            [
+              10.46411952212786,
+              43.61990852607432,
+              0.0
+            ],
+            [
+              10.46390534532579,
+              43.61995046515789,
+              0.0
+            ],
+            [
+              10.46353950295379,
+              43.61970037978727,
+              0.0
+            ],
+            [
+              10.46281784318403,
+              43.61927010731198,
+              0.0
+            ],
+            [
+              10.46229324490589,
+              43.61886183703227,
+              0.0
+            ],
+            [
+              10.46208837034114,
+              43.61840100790755,
+              0.0
+            ],
+            [
+              10.46139808068472,
+              43.61855516539641,
+              0.0
+            ],
+            [
+              10.46083844037281,
+              43.61869046140669,
+              0.0
+            ],
+            [
+              10.45992658109147,
+              43.61874788842607,
+              0.0
+            ],
+            [
+              10.45918472452403,
+              43.61858755079765,
+              0.0
+            ],
+            [
+              10.458309112157,
+              43.61827101532181,
+              0.0
+            ],
+            [
+              10.45803030570867,
+              43.61791989362828,
+              0.0
+            ],
+            [
+              10.45885344873273,
+              43.61708437448257,
+              0.0
+            ],
+            [
+              10.45933892447342,
+              43.61709249835879,
+              0.0
+            ],
+            [
+              10.46044502475137,
+              43.61760484421535,
+              0.0
+            ],
+            [
+              10.46128267588505,
+              43.61657920457279,
+              0.0
+            ],
+            [
+              10.45967904981303,
+              43.61605015067303,
+              0.0
+            ],
+            [
+              10.46014135265102,
+              43.61546257086462,
+              0.0
+            ],
+            [
+              10.46115258098627,
+              43.61520626061721,
+              0.0
+            ],
+            [
+              10.46305077150376,
+              43.6156194181852,
+              0.0
+            ],
+            [
+              10.46335949617007,
+              43.61520852990422,
+              0.0
+            ],
+            [
+              10.4599545231949,
+              43.61459527862402,
+              0.0
+            ],
+            [
+              10.46001290978406,
+              43.61424994699808,
+              0.0
+            ],
+            [
+              10.46132563783161,
+              43.61333168567707,
+              0.0
+            ],
+            [
+              10.46232969375379,
+              43.61273828449856,
+              0.0
+            ],
+            [
+              10.46221765800701,
+              43.61255594488934,
+              0.0
+            ],
+            [
+              10.46122184330054,
+              43.61232841667817,
+              0.0
+            ],
+            [
+              10.46161871043589,
+              43.61176040990857,
+              0.0
+            ],
+            [
+              10.46071425471983,
+              43.61118558245696,
+              0.0
+            ],
+            [
+              10.46064667866803,
+              43.61083956877303,
+              0.0
+            ],
+            [
+              10.46001014520885,
+              43.61049235700705,
+              0.0
+            ],
+            [
+              10.46022610850014,
+              43.6097996188616,
+              0.0
+            ],
+            [
+              10.45927330910644,
+              43.61025482760994,
+              0.0
+            ],
+            [
+              10.45867327846559,
+              43.60979495762184,
+              0.0
+            ],
+            [
+              10.45826520256881,
+              43.60939234342496,
+              0.0
+            ],
+            [
+              10.45889274424002,
+              43.60906484094625,
+              0.0
+            ],
+            [
+              10.4589599810505,
+              43.60885040005792,
+              0.0
+            ],
+            [
+              10.45910472686208,
+              43.60868296758456,
+              0.0
+            ],
+            [
+              10.45932858492011,
+              43.60854895791837,
+              0.0
+            ],
+            [
+              10.45888111061977,
+              43.60798724649561,
+              0.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0ECF7D238443B148D454",
+        "name": "Area NON Coperta Vicarello",
+        "category": "copertura_no",
+        "network_segment": "ftth_residential",
+        "frazione": "Vicarello",
+        "geom_type": "Polygon",
+        "description": "",
+        "raw_description": "",
+        "icon": "polygon-no",
+        "color": "#ef5350",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 764341.1,
+        "area_km2": 0.7643,
+        "lookAt": {
+          "longitude": 10.45972750808405,
+          "latitude": 43.60882285073699,
+          "altitude": 8.253552893087823,
+          "heading": 35.51804906590998,
+          "tilt": 0.0,
+          "range": 727.2756592641964
+        },
+        "cantiere": null,
+        "status": "attivo",
+        "status_label": "Attivo",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-15",
+        "start_date": null,
+        "end_date": null,
+        "streets": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "099C739DB443B14B31DF",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.40368260794939,
+              43.59714153124317,
+              0.0
+            ],
+            [
+              10.40389395222741,
+              43.59695562622564,
+              0.0
+            ],
+            [
+              10.40443588844869,
+              43.59703260236356,
+              0.0
+            ],
+            [
+              10.40478859786348,
+              43.59697370318847,
+              0.0
+            ],
+            [
+              10.4045803884693,
+              43.596623745477,
+              0.0
+            ],
+            [
+              10.40452690554451,
+              43.596150437832,
+              0.0
+            ],
+            [
+              10.4052313202419,
+              43.59583009738171,
+              0.0
+            ],
+            [
+              10.40546434255391,
+              43.59546494565486,
+              0.0
+            ],
+            [
+              10.40573992365135,
+              43.59535561703512,
+              0.0
+            ],
+            [
+              10.4060966533568,
+              43.59545189386485,
+              0.0
+            ],
+            [
+              10.40645814665772,
+              43.59602243707763,
+              0.0
+            ],
+            [
+              10.40665044699565,
+              43.59597203268067,
+              0.0
+            ],
+            [
+              10.40736866970396,
+              43.59616975508531,
+              0.0
+            ],
+            [
+              10.40769408903116,
+              43.59606358395215,
+              0.0
+            ],
+            [
+              10.4080471309253,
+              43.59610286242073,
+              0.0
+            ],
+            [
+              10.40799956846225,
+              43.59583640153811,
+              0.0
+            ],
+            [
+              10.41020809564439,
+              43.59619321185707,
+              0.0
+            ],
+            [
+              10.41035195320164,
+              43.5969706766574,
+              0.0
+            ],
+            [
+              10.41173243822405,
+              43.59688283736379,
+              0.0
+            ],
+            [
+              10.41193876571798,
+              43.59797490570818,
+              0.0
+            ],
+            [
+              10.41601927934727,
+              43.59778006613305,
+              0.0
+            ],
+            [
+              10.41587900991576,
+              43.59714691358714,
+              0.0
+            ],
+            [
+              10.41667801198994,
+              43.59723391766507,
+              0.0
+            ],
+            [
+              10.41668064247953,
+              43.59771190423432,
+              0.0
+            ],
+            [
+              10.4162403891918,
+              43.5985335712948,
+              0.0
+            ],
+            [
+              10.41406894532359,
+              43.59857333331541,
+              0.0
+            ],
+            [
+              10.41394083429868,
+              43.59945562964819,
+              0.0
+            ],
+            [
+              10.40657847852629,
+              43.59974106693566,
+              0.0
+            ],
+            [
+              10.40635869804465,
+              43.60107868765225,
+              0.0
+            ],
+            [
+              10.40566450533098,
+              43.60111948382922,
+              0.0
+            ],
+            [
+              10.40580170349723,
+              43.59938496447269,
+              0.0
+            ],
+            [
+              10.40454183925354,
+              43.5992926751779,
+              0.0
+            ],
+            [
+              10.40457556976598,
+              43.59877943294344,
+              0.0
+            ],
+            [
+              10.40521123411398,
+              43.59872246980194,
+              0.0
+            ],
+            [
+              10.40513832030819,
+              43.59775202767357,
+              0.0
+            ],
+            [
+              10.40206422033011,
+              43.59767520950161,
+              0.0
+            ],
+            [
+              10.40202472395239,
+              43.59724856385959,
+              0.0
+            ],
+            [
+              10.40368260794939,
+              43.59714153124317,
+              0.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "099C739DB443B14B31DF",
+        "name": "Area NON Coperta Guasticce",
+        "category": "copertura_no",
+        "network_segment": "ftth_residential",
+        "frazione": "Guasticce",
+        "geom_type": "Polygon",
+        "description": "",
+        "raw_description": "",
+        "icon": "polygon-no",
+        "color": "#ef5350",
+        "length_m": 0,
+        "length_km": 0.0,
+        "area_m2": 291526.0,
+        "area_km2": 0.2915,
+        "lookAt": {
+          "longitude": 10.40659438558402,
+          "latitude": 43.59822312531678,
+          "altitude": 3.810201761019651,
+          "heading": 352.3817746706412,
+          "tilt": 0.0,
+          "range": 1166.590506322682
+        },
+        "cantiere": null,
+        "status": "attivo",
+        "status_label": "Attivo",
+        "ordinanza": null,
+        "operatore": "FiberCop",
+        "data_rilevamento": "2026-12-15",
         "start_date": null,
         "end_date": null,
         "streets": null

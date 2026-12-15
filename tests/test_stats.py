@@ -238,7 +238,7 @@ class TestDocuments(unittest.TestCase):
         log = read("data/kml_snapshots/CHANGELOG_DATI.md")
         for n in (1, 2, 3, 4, 5):
             k = kml_summary(snapshot_kml_path(n))
-            sect = log.split(f"## Snapshot {n}", 1)[1].split("\n## ", 1)[0]
+            sect = re.split(rf"^## Snapshot {n}\b", log, maxsplit=1, flags=re.M)[1].split("\n## ", 1)[0]
             m = re.search(r"Feature totali censite:\*\* \*\*(\d+)\*\* \((\d+) punti, (\d+) linee, (\d+) poligoni\)", sect)
             self.assertEqual(tuple(int(x) for x in m.groups()),
                              (k["placemarks"], k["points"], k["lines"], k["polygons"]), f"Snapshot {n}")
@@ -343,6 +343,53 @@ class TestSnapshot9Survey(unittest.TestCase):
         self.assertIn("LIVOITA0064", wholesale)
         self.assertEqual((wholesale["LIVOITA0064"]["acl"], wholesale["LIVOITA0064"]["availability_date"]),
                          ("58601M", "2026-11-23"))
+        self.assertEqual(read("public/data/network_data.json"), read("data/network_data.json"))
+
+
+class TestSnapshot10Survey(unittest.TestCase):
+    def test_snapshot10_segments_estracom_vicarello_and_xgs_pon(self):
+        from kml_to_geojson import parse_kml
+
+        previous = {f["id"]: f for f in parse_kml(p(snapshot_kml_path(9)))["features"]}
+        current = parse_kml(p(snapshot_kml_path(10)))
+        features = {f["id"]: f for f in current["features"]}
+
+        self.assertEqual(len(features), 110)
+        self.assertEqual(len(features.keys() - previous.keys()), 14)
+        self.assertEqual(previous.keys() - features.keys(), set())
+
+        valid_segments = {
+            "ftth_residential",
+            "ftth_commercial",
+            "ftth_institutional",
+            "backbone_transport",
+            "passive_support",
+        }
+        self.assertTrue(all(f["properties"].get("network_segment") in valid_segments for f in features.values()))
+
+        # Stagno XGS-PON 10G
+        stagno_co = features["03B291C7F3419DB5DFC8"]["properties"]
+        self.assertTrue(stagno_co["xgs_pon"])
+        self.assertEqual(stagno_co["xgs_pon_activated_on"], "2026-12-07")
+        self.assertTrue(current["metadata"]["commercial_availability"]["areas"]["Stagno"]["xgs_pon"])
+
+        # Vicarello Maxi ARLO 384 & link
+        vic_arlo = features["0183371C5543A05D6F10"]["properties"]
+        self.assertEqual((vic_arlo["category"], vic_arlo["frazione"], vic_arlo["cabinet_model"]),
+                         ("arlo", "Vicarello", "Maxi ARLO 384"))
+        self.assertEqual(features["0F7AC2521E43A0A470E7"]["properties"]["status"], "completato")
+        self.assertIn("Mortaiolo", features["086A77D7C1419DA6C13B"]["properties"]["description"])
+
+        # Estracom commercial FTTH
+        estracom_lines = [f for f in features.values() if f["properties"]["category"] == "cantiere_commerciale"]
+        self.assertEqual(len(estracom_lines), 5)
+        self.assertTrue(all(f["properties"]["network_segment"] == "ftth_commercial" for f in estracom_lines))
+        self.assertEqual(features["0F1692BEA143B13B0348"]["properties"]["status"], "planned_unverified")
+
+        # Capoluogo asphalt restoration
+        for i in ("0D01C4A3D9419D77F4F8", "08DB97EDC341BFC840B3", "02172672CE42615EB699", "0DE7916F26423746716E", "0AFA98819242FB416540"):
+            self.assertEqual(features[i]["properties"]["status"], "asphalt_restored")
+
         self.assertEqual(read("public/data/network_data.json"), read("data/network_data.json"))
 
 

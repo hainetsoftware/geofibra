@@ -1,10 +1,11 @@
 {
-  "survey_date": "2026-12-04",
-  "provenance": "Verifiche FiberFinder (DB 04/12/2026), FiberCop.com e Wholesale del 23/11/2026.",
+  "survey_date": "2026-12-15",
+  "provenance": "Verifiche FiberFinder, FiberCop.com, Wholesale (23/11/2026) e sopralluoghi sul campo fino al 15/12/2026.",
   "areas": {
     "Stagno": {
       "acl": "58602A",
-      "xgs_pon": false,
+      "xgs_pon": true,
+      "xgs_pon_activated_on": "2026-12-07",
       "clusters": [
         {
           "label": "ARLO 27",
@@ -50,7 +51,7 @@
             "speeds_gbps": [1, 2.5],
             "verified_on": "2026-12-04"
           },
-          "note": "Pianificato dic-26 (GPON 1G / 2.5G) dopo l’attivazione wholesale del 9 novembre."
+          "note": "Pianificato dic-26 (GPON e XGS-PON 10G disponibile su centrale 58602A dal 07/12/2026) dopo l’attivazione wholesale del 9 novembre."
         }
       ]
     },

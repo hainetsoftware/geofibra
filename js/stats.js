@@ -3,7 +3,7 @@ window.FTTH_STATS = {
   "equipment": {
     "by_category_municipal": {
       "arl": 24,
-      "arlo": 6,
+      "arlo": 7,
       "centrale_comunale": 1,
       "centrale_frazione": 6
     },
@@ -46,14 +46,14 @@ window.FTTH_STATS = {
       },
       "Vicarello": {
         "arl": 8,
-        "arlo": 0,
+        "arlo": 1,
         "centrali": 1,
-        "totale": 9
+        "totale": 10
       }
     },
     "by_operator": null,
     "by_operator_note": "Il dato operatore non e' presente nel KML/GeoJSON: nessuna ripartizione prodotta.",
-    "cabinets_municipal": 30,
+    "cabinets_municipal": 31,
     "centrali_municipal": 7,
     "definition": "Point con category in arl, arlo, centrale_comunale, centrale_frazione, centrale_feeder",
     "excluded_points": [
@@ -95,6 +95,10 @@ window.FTTH_STATS = {
       },
       {
         "category": "legacy_manhole",
+        "name": "Pozzetto SIP"
+      },
+      {
+        "category": "legacy_manhole",
         "name": "Pozzetto Telecom"
       }
     ],
@@ -104,51 +108,53 @@ window.FTTH_STATS = {
         "name": "Centrale Feeder (Livorno Nord)"
       }
     ],
-    "total_all": 38,
+    "total_all": 39,
     "total_external": 1,
-    "total_municipal": 37
+    "total_municipal": 38
   },
   "features": {
     "by_category": {
       "arl": 24,
-      "arlo": 6,
-      "cantiere_eseguito": 19,
+      "arlo": 7,
+      "cantiere_commerciale": 5,
+      "cantiere_eseguito": 20,
       "cantiere_progettazione_esecutiva": 1,
       "cantiere_programmato": 4,
       "centrale_comunale": 1,
       "centrale_feeder": 1,
       "centrale_frazione": 6,
-      "copertura_no": 2,
-      "copertura_ok": 2,
+      "copertura_no": 4,
+      "copertura_ok": 3,
       "infrastruttura": 1,
       "infratel": 2,
       "internal_backbone_prep": 2,
-      "legacy_manhole": 6,
+      "legacy_manhole": 7,
       "materials_depot": 3,
       "pte_drop": 7,
       "rete_sanita": 1,
       "rete_scuole": 1,
       "tratta_backbone": 1,
-      "tratta_stagno": 6
+      "tratta_stagno": 6,
+      "zona_industriale": 3
     },
-    "lines": 44,
-    "points": 48,
-    "polygons": 4,
-    "total": 96
+    "lines": 50,
+    "points": 50,
+    "polygons": 10,
+    "total": 110
   },
   "length_km": {
     "by_frazione": {
       "Altro": 9.995,
-      "Collesalvetti": 4.233,
+      "Collesalvetti": 6.307,
       "Stagno": 10.535,
-      "Vicarello": 0.512
+      "Vicarello": 0.524
     },
-    "total": 25.275
+    "total": 27.361
   },
   "methodology_version": "1.0",
   "snapshot": {
-    "date": "2026-12-05",
-    "id": "Snapshot 9",
-    "source_kml": "data/kml_snapshots/FTTH Collesalvetti_snapshot9.kml"
+    "date": "2026-12-15",
+    "id": "Snapshot 10",
+    "source_kml": "data/kml_snapshots/FTTH Collesalvetti_Snapshot10.kml"
   }
 };

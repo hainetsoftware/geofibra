@@ -47,6 +47,7 @@ def get_type_label(category):
         'pte_drop': 'Raccordo Ottico Pozzetto–PTE',
         'cantiere_non_eseguito': 'Cantiere FTTH (Tratta Non Eseguita)',
         'cantiere_programmato': 'Cantiere FTTH (Nuova Ordinanza Programmata)',
+        'cantiere_commerciale': 'Cantiere FTTH Business (Estracom)',
         'tratta_stagno': 'Tratta Fibra Posa',
         'tratta_backbone': 'Dorsale / Backbone Fibra',
         'rete_scuole': 'Tratta Scuole Connesse',
@@ -54,7 +55,8 @@ def get_type_label(category):
         'infratel': 'Infrastruttura Infratel BUL',
         'infrastruttura': 'Infrastruttura / Corrugati',
         'copertura_ok': 'Area Coperta FTTH',
-        'copertura_no': 'Area NON Coperta'
+        'copertura_no': 'Area NON Coperta',
+        'zona_industriale': 'Zona Industriale (FTTH Commerciale)'
     }
     return mapping.get(category, category.replace('_', ' ').capitalize())
 
