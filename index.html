@@ -49,6 +49,21 @@
                         <button type="button" class="ui-button" data-area-preset="Collesalvetti" aria-pressed="false">Collesalvetti</button>
                         <button type="button" class="ui-button" data-area-preset="Stagno" aria-pressed="false">Stagno</button>
                         <button type="button" class="ui-button" data-area-preset="Vicarello" aria-pressed="false">Vicarello</button>
+                        <button type="button" class="ui-button" data-area-preset="Guasticce" aria-pressed="false">Guasticce</button>
+                        <button type="button" class="ui-button" data-area-preset="Zone Industriali" aria-pressed="false"><span class="map-swatch" style="--swatch: #de37ff" aria-hidden="true"></span>Zone Industriali</button>
+                    </div>
+                    <div id="segment-legend-filter" role="group" aria-label="Filtra per segmento di rete" style="margin-top: 10px;">
+                        <div class="filter-heading">
+                            <span class="field-label">Segmento di rete</span>
+                        </div>
+                        <div class="filter-options">
+                            <button type="button" class="ui-button segment-filter-btn" data-segment="all" aria-pressed="true">Tutti</button>
+                            <button type="button" class="ui-button segment-filter-btn" data-segment="ftth_residential" aria-pressed="false"><span class="map-swatch" style="--swatch: #007cf5" aria-hidden="true"></span>Residenziale <span data-segment-count></span></button>
+                            <button type="button" class="ui-button segment-filter-btn" data-segment="ftth_commercial" aria-pressed="false"><span class="map-swatch" style="--swatch: #de37ff" aria-hidden="true"></span>Commerciale B2B <span data-segment-count></span></button>
+                            <button type="button" class="ui-button segment-filter-btn" data-segment="ftth_institutional" aria-pressed="false"><span class="map-swatch" style="--swatch: #303f9f" aria-hidden="true"></span>Bandi Pubblici <span data-segment-count></span></button>
+                            <button type="button" class="ui-button segment-filter-btn" data-segment="backbone_transport" aria-pressed="false"><span class="map-swatch" style="--swatch: #9b59b6" aria-hidden="true"></span>Backbone <span data-segment-count></span></button>
+                            <button type="button" class="ui-button segment-filter-btn" data-segment="passive_support" aria-pressed="false"><span class="map-swatch" style="--swatch: #64748b" aria-hidden="true"></span>Passiva &amp; Rame <span data-segment-count></span></button>
+                        </div>
                     </div>
                     <div id="cantieri-legend-filter" role="group" aria-label="Filtra per stato delle tratte">
                         <div class="filter-heading">
@@ -94,10 +109,11 @@
                         <dl id="frazioni-stats" class="frazione-stats"></dl>
                     </section>
                     <section class="survey-notes">
-                        <h3>Dal rilievo del 4–5 dicembre 2026</h3>
-                        <p><strong>Stagno.</strong> Opere civili al ~95% (tutte e 4 le tratte di cantiere eseguite, <strong id="stat-arlo-stagno">–</strong> ARLO installati). Previste attivazioni <code>nov-26</code> (ARLO 27/28) e <code>dic-26</code> (Via Romita / <code>LIVOITA005X</code>) in attesa di chiusura formale fine lavori e collaudi OTDR.</p>
-                        <p><strong>Collesalvetti Capoluogo.</strong> Opere civili Cantiere 2 al ~90% (4 tratte eseguite al 04/12, 1 residua con segni pre-scavo), <strong id="stat-arlo-collesalvetti">–</strong> ARLO installati (Rotatoria + <code>C [14] ARLO</code>) e 4 CRO residenziali attivi su centrale <code>58601M</code> (XGS-PON 10G, incluso <code>LIVOITA0064</code> dal 23/11) oltre al CRO istituzionale <code>LIVOITA005Z</code>.</p>
-                        <p><strong>Vicarello (Case Rosa).</strong> <strong>Attivo — Fase 1 Dorsale Interna &amp; Predisposizione PTE</strong> dal 2 dicembre 2026 su Via Giovanni Falcone tramite riuso di cavidotti e pozzetti SIP/Telecom preesistenti (17 nuovi elementi: 2 dorsali interne, 7 raccordi PTE, 6 pozzetti e 2 bobine).</p>
+                        <h3>Dal rilievo del 15 dicembre 2026</h3>
+                        <p><strong>Stagno.</strong> Centrale <code>58602A</code> aggiornata a <strong>XGS-PON 10 Gbit/s</strong> dal 07/12/2026. Cantieri 1–4 completati, <strong id="stat-arlo-stagno">–</strong> ARLO installati (3 CRO attivi) e confine di copertura rifinito rispetto alla Z.I. Stagno.</p>
+                        <p><strong>Collesalvetti Capoluogo.</strong> Cantieri 1 &amp; 2 (Ord. 118/2026) completati al 100% con ripristino bituminoso verificato il 10/12 (inclusa tratta finale I.C. Anchise Picchi del 07/12). <strong id="stat-arlo-collesalvetti">–</strong> ARLO installati (Rotatoria <code>LIVOITA0061</code> con tecnici <strong>Circet Italia</strong> in giunzione ottica + <code>C [14] ARLO</code> / <code>LIVOITA0062</code>) e 5 CRO attivi su <code>58601M</code> (XGS-PON 10G).</p>
+                        <p><strong>Vicarello (Case Rosa).</strong> Installato il primo <strong>Maxi ARLO 384</strong> il 12/12/2026 su Via Giovanni Falcone (vendibilità prevista Gen–Feb 2027), con raccordo finale da 12,4 m al doppio pozzetto SIP, dorsale interna e 7 raccordi PTE confermati.</p>
+                        <p><strong>FTTH Commerciale (Estracom).</strong> Avviati il 14/12/2026 i lavori di posa FTTH Business in <strong>Z.I. La Chiusa</strong> (~1,64 km verificati + ~0,43 km pianificati); censite anche <strong>Z.I. Stagno</strong> e <strong>Z.I. Ex C.M.F.</strong> (Guasticce).</p>
                     </section>
                     <div id="survey-commercial-availability"></div>
                 </div>
@@ -137,9 +153,12 @@
                             <li><span class="map-swatch" style="--swatch: #8b5cf6"></span> Dorsale interna (Case Rosa)</li>
                             <li><span class="map-swatch" style="--swatch: #bc47ab"></span> Raccordo pozzetto–PTE</li>
                         </ul></section>
-                        <section><h3>Copertura rilevata</h3><ul>
-                            <li><span class="map-swatch" style="--swatch: #42a5f5"></span> Area coperta</li>
+                        <section><h3>Segmenti &amp; Copertura</h3><ul>
+                            <li><span class="map-swatch" style="--swatch: #42a5f5"></span> Area coperta FTTH</li>
                             <li><span class="map-swatch" style="--swatch: #ef5350"></span> Area non coperta</li>
+                            <li><span class="map-swatch" style="--swatch: #de37ff"></span> Zona Industriale / Estracom B2B</li>
+                            <li><span class="map-swatch" style="--swatch: #303f9f"></span> Bandi Pubblici (Scuole &amp; Sanità)</li>
+                            <li><span class="map-swatch" style="--swatch: #9b59b6"></span> Backbone / Dorsali</li>
                         </ul></section>
                     </div>
                 </details>

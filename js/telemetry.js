@@ -17,7 +17,17 @@ const FEATURE_TYPES = {
     rete_sanita: 'Sanità connessa',
     rete_scuole: 'Scuole connesse',
     tratta_backbone: 'Dorsale',
-    tratta_stagno: 'Tratta di rete'
+    tratta_stagno: 'Tratta di rete',
+    zona_industriale: 'Zona industriale (FTTH Business)',
+    cantiere_commerciale: 'Cantiere FTTH Business (Estracom)'
+};
+
+const SEGMENT_LABELS = {
+    ftth_residential: 'FTTH Residenziale',
+    ftth_commercial: 'FTTH Commerciale / B2B',
+    ftth_institutional: 'Bandi Pubblici (Scuole & Sanità)',
+    backbone_transport: 'Backbone & Dorsali',
+    passive_support: 'Infrastruttura Passiva & Rame'
 };
 
 const lengthFormat = new Intl.NumberFormat('it-IT', { maximumFractionDigits: 3 });
@@ -176,10 +186,17 @@ function showMapInspection(feature) {
     const content = document.getElementById('inspection-content');
     const title = textElement('h2', props.name);
     title.tabIndex = -1;
-    const meta = [props.frazione, featureType(props), props.operatore].filter(Boolean);
+    const meta = [props.frazione, featureType(props), SEGMENT_LABELS[props.network_segment], props.operatore].filter(Boolean);
     if (props.length_m > 0) meta.push(`${lengthFormat.format(props.length_m)} m`);
     if (props.area_m2 > 0) meta.push(`${lengthFormat.format(props.area_m2)} m²`);
     content.replaceChildren(title, textElement('p', meta.join(' · '), 'muted'));
+
+    if (props.xgs_pon) {
+        const xgsText = props.xgs_pon_activated_on
+            ? `XGS-PON 10 Gbit/s attivo dal ${dateLabel(props.xgs_pon_activated_on)}`
+            : 'XGS-PON 10 Gbit/s attivo';
+        content.append(inspectionSection('Tecnologia OLT', [xgsText, 'Retrocompatibile GPON 1 / 2,5 Gbit/s'], 'green'));
+    }
 
     const date = dateLabel(props.data_rilevamento);
     const staged = worksite?.stato_base === 'staged_for_digging';

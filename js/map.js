@@ -82,18 +82,28 @@ function featureMatchesFilter(feature, filter) {
     const { status, category } = feature.properties;
 
     if (filter === 'completati') {
-        return feature.geometry.type === 'LineString' && (status === 'completato' || status === 'probable_sip_reuse_done');
+        return feature.geometry.type === 'LineString' && (
+            status === 'completato' ||
+            status === 'probable_sip_reuse_done' ||
+            status === 'civil_works_done' ||
+            status === 'asphalt_restored'
+        );
     }
     if (filter === 'riuso_previsto') {
         return status === 'riuso_previsto' || status === 'probable_sip_reuse_done';
     }
     if (filter === 'autorizzati') {
-        return status === 'autorizzato' || status === 'planned';
+        return status === 'autorizzato' || status === 'planned' || status === 'in_progress' || status === 'planned_unverified';
     }
     if (filter === 'progettazione_esecutiva') {
         return category === 'cantiere_progettazione_esecutiva';
     }
     return status === filter;
+}
+
+function featureMatchesSegment(feature, segment) {
+    if (!segment || segment === 'all') return true;
+    return feature.properties.network_segment === segment;
 }
 
 function featureColor(props) {
@@ -128,7 +138,7 @@ function loadData(features) {
                 pane: line ? 'linesPane' : 'polygonsPane',
                 bubblingMouseEvents: false,
                 color: props.color,
-                dashArray: (props.status === 'riuso_previsto' || props.status === 'probable_sip_reuse_done') ? '5 7' : null,
+                dashArray: (props.status === 'riuso_previsto' || props.status === 'probable_sip_reuse_done' || props.status === 'planned_unverified') ? '5 7' : null,
                 weight: props.category === 'pte_drop' ? 3 : (line ? 4 : 2),
                 fillOpacity: line ? 0 : 0.16,
                 className: 'network-path'

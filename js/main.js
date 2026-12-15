@@ -4,7 +4,9 @@ const toggleSidebar = document.getElementById('toggle-map-sidebar');
 const search = document.getElementById('search-elements');
 const frazione = document.getElementById('frazioni-nav');
 const areaButtons = [...document.querySelectorAll('[data-area-preset]')];
+const segmentButtons = [...document.querySelectorAll('.segment-filter-btn')];
 const filterButtons = [...document.querySelectorAll('.cantiere-filter-btn')];
+let activeSegment = 'all';
 let activeFilter = 'all';
 
 function setSidebarOpen(open) {
@@ -39,16 +41,28 @@ function refreshMapResults() {
     });
 
     for (const button of areaButtons) {
-        button.setAttribute('aria-pressed', String(button.dataset.areaPreset === frazione.value));
+        const preset = button.dataset.areaPreset;
+        const pressed = preset === 'Zone Industriali'
+            ? (activeSegment === 'ftth_commercial' && !frazione.value)
+            : preset === frazione.value;
+        button.setAttribute('aria-pressed', String(pressed));
     }
+    const segmentScoped = matching.filter(feature => featureMatchesFilter(feature, activeFilter));
+    for (const button of segmentButtons) {
+        const segment = button.dataset.segment;
+        const count = button.querySelector('[data-segment-count]');
+        if (count) count.textContent = segmentScoped.filter(feature => featureMatchesSegment(feature, segment)).length;
+        button.setAttribute('aria-pressed', String(segment === activeSegment));
+    }
+    const statusScoped = matching.filter(feature => featureMatchesSegment(feature, activeSegment));
     for (const button of filterButtons) {
         const filter = button.dataset.filter;
         const count = button.querySelector('[data-filter-count]');
-        if (count) count.textContent = matching.filter(feature => featureMatchesFilter(feature, filter)).length;
+        if (count) count.textContent = statusScoped.filter(feature => featureMatchesFilter(feature, filter)).length;
         button.setAttribute('aria-pressed', String(filter === activeFilter));
     }
-    document.getElementById('reset-map-filters').hidden = !(terms.length || frazione.value || activeFilter !== 'all');
-    const results = matching.filter(feature => featureMatchesFilter(feature, activeFilter));
+    document.getElementById('reset-map-filters').hidden = !(terms.length || frazione.value || activeSegment !== 'all' || activeFilter !== 'all');
+    const results = statusScoped.filter(feature => featureMatchesFilter(feature, activeFilter));
     clearMapSelection();
     loadData(results);
     renderList(results);
@@ -63,6 +77,7 @@ function frameMapResults() {
 function resetMapFilters() {
     search.value = '';
     frazione.value = '';
+    activeSegment = 'all';
     activeFilter = 'all';
     refreshMapResults();
 }
@@ -94,14 +109,27 @@ function initMapControls() {
     for (const button of areaButtons) {
         button.addEventListener('click', () => {
             const target = button.dataset.areaPreset;
+            if (target === 'Zone Industriali') {
+                const togglingOff = activeSegment === 'ftth_commercial' && !frazione.value;
+                frazione.value = '';
+                activeSegment = togglingOff ? 'all' : 'ftth_commercial';
+                refreshMapResults();
+                if (!togglingOff) frameMapResults();
+                else map.setView(MAP_START_CENTER, 15);
+                return;
+            }
             frazione.value = frazione.value === target ? '' : target;
             refreshMapResults();
             if (frazione.value) frameMapResults();
             else map.setView(MAP_START_CENTER, 15);
         });
     }
-    for (const button of areaButtons) {
-        button.setAttribute('aria-pressed', String(button.dataset.areaPreset === frazione.value));
+    for (const button of segmentButtons) {
+        button.addEventListener('click', () => {
+            activeSegment = button.dataset.segment;
+            refreshMapResults();
+            if (activeSegment !== 'all') frameMapResults();
+        });
     }
     for (const button of filterButtons) {
         button.addEventListener('click', () => {
