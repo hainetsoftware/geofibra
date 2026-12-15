@@ -31,7 +31,7 @@ WHOLESALE_REPORTS = {
     7: "ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261102.csv",
     8: "ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261116.csv",
     9: "ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261123.csv",
-    10: "ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261123.csv",
+    10: "ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261214.csv",
 }
 ORDINANCE_ARCHIVE = DATA_DIR / "ordinanze/ordinanze.json"
 COLLESALVETTI_CANTIERE_2 = "cantiere 2 prog. esecutiva"
@@ -71,6 +71,7 @@ WHOLESALE_ELEMENTS = {
     "01D91831AC4261623108": "LIVOITA005X",  # ARLO presso S [04] ARL
     "0F1AE3268141C0558FB7": "LIVOITA005Z",  # Scuole
     "03A16F4CC141C0599BFE": "LIVOITA005Z",  # Sanità
+    "0183371C5543A05D6F10": "LIVOITA0065",  # Vicarello Maxi ARLO 384 (Case Rosa)
 }
 WHOLESALE_CENTRALS = {"58601M": "Collesalvetti", "58602A": "Stagno"}
 ROLLOUT = {
@@ -991,7 +992,7 @@ def parse_kml(kml_path):
                 feature["properties"]["wholesale_binding"] = "verified" if (snapshot_number is not None and snapshot_number >= 9) else "tentative"
             elif rollout is None and element_id in ROLLOUT:
                 feature["properties"]["commercial_rollout"] = ROLLOUT[element_id]
-            if category == "arlo" and wholesale_records[element_id]["status"] == "ATTIVO" and status_code != "splicing_blowing":
+            if category == "arlo" and wholesale_records[element_id]["status"] == "ATTIVO" and status_code != "splicing_blowing" and pid != VICARELLO_MAXI_ARLO:
                 feature["properties"]["status_label"] = (
                     "Installato (Opere civili completate)" if status_code == "installato"
                     else "Armadio ottico infrastrutturato"

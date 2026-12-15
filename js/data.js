@@ -9,7 +9,7 @@ window.FTTH_NETWORK_DATA = {
     "source_snapshot": "Snapshot 10",
     "source_kml": "data/kml_snapshots/FTTH Collesalvetti_Snapshot10.kml",
     "timezone": "Europe/Rome",
-    "wholesale_source": "data/wholesale/ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261123.csv",
+    "wholesale_source": "data/wholesale/ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261214.csv",
     "wholesale_records": {
       "LIVOITA005Y": {
         "element_id": "LIVOITA005Y",
@@ -66,11 +66,25 @@ window.FTTH_NETWORK_DATA = {
         "central_office": "Collesalvetti",
         "status": "ATTIVO",
         "availability_date": "2026-11-23"
+      },
+      "LIVOITA0065": {
+        "element_id": "LIVOITA0065",
+        "acl": "58601M",
+        "central_office": "Collesalvetti",
+        "status": "ATTIVO",
+        "availability_date": "2026-12-07"
+      },
+      "LIVOITA0066": {
+        "element_id": "LIVOITA0066",
+        "acl": "58601M",
+        "central_office": "Collesalvetti",
+        "status": "ATTIVO",
+        "availability_date": "2026-12-14"
       }
     },
     "commercial_availability": {
       "survey_date": "2026-12-15",
-      "provenance": "Verifiche FiberFinder, FiberCop.com, Wholesale (23/11/2026) e sopralluoghi sul campo fino al 15/12/2026.",
+      "provenance": "Verifiche FiberFinder, FiberCop.com, Wholesale (14/12/2026) e sopralluoghi sul campo fino al 15/12/2026.",
       "areas": {
         "Stagno": {
           "acl": "58602A",
@@ -905,7 +919,14 @@ window.FTTH_NETWORK_DATA = {
         "end_date": null,
         "streets": null,
         "cabinet_model": "Maxi ARLO 384",
-        "installation_date": "2026-12-12"
+        "installation_date": "2026-12-12",
+        "wholesale": {
+          "element_id": "LIVOITA0065",
+          "acl": "58601M",
+          "central_office": "Collesalvetti",
+          "status": "ATTIVO",
+          "availability_date": "2026-12-07"
+        }
       }
     },
     {

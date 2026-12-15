@@ -25,9 +25,9 @@
 
 | Area / Cluster | Centrale / Operatore | Stato Infrastruttura & Rete (15/12/2026) |
 |---|---|---|
-| **Collesalvetti Capoluogo** | `58601M` (FiberCop) | **XGS-PON 10G attivo** (`26/01/2026`). **5 CRO attivi** (`LIVOITA005Z`, `0061`, `0062`, `0063`, `0064`). **2 ARLO** installati (`Rotatoria` + `C [14] ARLO`). Cantieri 1 & 2 (Ord. 118/2026) completati al 100% e **ripristinati con asfalto** (`10/12/2026`, inclusa tratta finale *I.C. Anchise Picchi* del `07/12/2026`). Tecnici **Circet Italia** in giunzione ottica sull'ARLO Rotatoria (`LIVOITA0061`). |
+| **Collesalvetti Capoluogo** | `58601M` (FiberCop) | **XGS-PON 10G attivo** (`26/01/2026`). **5 CRO attivi** sul capoluogo (`LIVOITA005Z`, `0061`, `0062`, `0063`, `0064`; **7 CRO totali** sotto ACL `58601M` includendo Vicarello). **2 ARLO** installati (`Rotatoria` + `C [14] ARLO`). Cantieri 1 & 2 (Ord. 118/2026) completati al 100% e **ripristinati con asfalto** (`10/12/2026`, inclusa tratta finale *I.C. Anchise Picchi* del `07/12/2026`). Tecnici **Circet Italia** in giunzione ottica sull'ARLO Rotatoria (`LIVOITA0061`). |
 | **Stagno** | `58602A` (FiberCop) | **XGS-PON 10G attivato** (`07/12/2026`). **3 CRO attivi** (`LIVOITA0060` / `S [27]`, `LIVOITA005Y` / `S [28]`, `LIVOITA005X`). **4 ARLO** installati sul posto. Cantieri 1–4 completati al 100%. Confine `Area Coperta Stagno` rifinito per escludere la `Z.I. Stagno`. |
-| **Vicarello** | `Vicarello` (FiberCop) | Fase 1 attiva dal `02/12/2026` nel complesso *Case Rosa* (Via Giovanni Falcone) tramite riuso di cavidotti e pozzetti `SIP`/`Telecom`. Primo **Maxi ARLO 384** installato il `12/12/2026` (target vendibilità retail **Gen–Feb 2027**), con raccordo finale da 12,4 m, dorsale interna e 7 raccordi PTE confermati. |
+| **Vicarello** | `58601M` (logico) / Centrale Vicarello (Via Volterrana) | Fase 1 attiva dal `02/12/2026` nel complesso *Case Rosa* (Via Giovanni Falcone) tramite riuso di cavidotti e pozzetti `SIP`/`Telecom`. Primo **Maxi ARLO 384** installato il `12/12/2026` (abbinato a `LIVOITA0065`, `ATTIVO` dal `07/12/2026`; target vendibilità retail **Gen–Feb 2027**), con raccordo finale da 12,4 m, dorsale interna e 7 raccordi PTE confermati. Secondo CRO attivo **`LIVOITA0066`** (`ATTIVO` dal `14/12/2026`, in attesa di posa armadio in Vicarello centro/nord). *Nota: i CRO di Vicarello sono attestati logicamente su ACL `58601M` nel registro wholesale, ma transitano fisicamente tramite la Centrale di Frazione Vicarello su Via Volterrana.* |
 | **Guasticce & Frazioni Collinari** | `58601M` / Infratel BUL | Mappate `Area NON Coperta Guasticce`, `Z.I. Ex C.M.F.` e le dorsali `INFRATEL` MISR 2014–2020 verso Nugola, Parrana San Martino e Parrana San Giusto. |
 | **Aree Produttive (FTTH Business)** | **Estracom** (Gruppo Estra) | Avviati il `14/12/2026` gli scavi FTTH Business in **Z.I. La Chiusa** (`~1,64 km` verificati + `~0,43 km` mappati). Censiti i poligoni industriali di **Z.I. La Chiusa**, **Z.I. Stagno** e **Z.I. Ex C.M.F.** (Guasticce). |
 
@@ -52,6 +52,7 @@ Tutti i conteggi sono calcolati deterministicamente sul rilievo **Snapshot 10 de
 | Categoria Elemento | Quantità | Dettaglio / Note |
 |---|:---:|---|
 | **Feature Geospaziali Totali** | **110** | 50 punti, 50 linee, 10 poligoni di perimetro |
+| **CRO Wholesale Attivi (14/12/2026)** | **10** | **7** sotto ACL `58601M` (Collesalvetti Capoluogo + Vicarello) e **3** sotto ACL `58602A` (Stagno) |
 | **Estensione Tracciati Rete** | **27,361 km** | Somma metrica di tutte le tratte stradali, B2B e dorsali |
 
 <!-- AUTO-STATS:BEGIN equipment -->

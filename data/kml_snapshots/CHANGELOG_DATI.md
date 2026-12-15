@@ -14,6 +14,7 @@ Registro delle versioni dei dati cartografici della rete FTTH e cantieri nel Com
 - **FTTH Commerciale (Estracom) & Zone Industriali:** Aggiunti i 3 poligoni industriali (`Zona Industriale "La Chiusa"`, `Zona Industriale "Stagno"`, `Zona Industriale "Ex C.M.F."`), le 5 tratte FTTH Business Estracom in Z.I. La Chiusa avviate il `14/12/2026` (~2,074 km totali), `Area NON Coperta Guasticce`, e rifinito il confine orientale di `Area Coperta Stagno` per escludere `Z.I. Stagno`.
 - **Collesalvetti Capoluogo — Ripristino bituminoso & Circet Italia:** Verificato il `10/12/2026` il ripristino dell'asfalto su 5 tratte di Cantiere 1 & 2 (inclusa la tratta finale I.C. Anchise Picchi del `07/12/2026`); tecnici **Circet Italia** attivi in giunzione ottica sull'ARLO Rotatoria (`LIVOITA0061`).
 - **Tassonomia `network_segment`:** Tutte le feature sono classificate in `ftth_residential`, `ftth_commercial`, `ftth_institutional`, `backbone_transport` e `passive_support`.
+- **Wholesale CSV (07/12 e 14/12/2026):** Aggiunto `data/wholesale/ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261214.csv` con **10 CRO attivi** sul Comune (**7** su ACL `58601M` e **3** su ACL `58602A`): `LIVOITA0065` (`ATTIVO` dal `07/12/2026`, abbinato al Maxi ARLO 384 di Vicarello Case Rosa `0183371C5543A05D6F10`) e `LIVOITA0066` (`ATTIVO` dal `14/12/2026`, secondo CRO per Vicarello centro/nord in attesa di posa armadio). I CRO di Vicarello risultano attestati logicamente su `58601M` nel registro wholesale pur transitando fisicamente dalla Centrale di Frazione Vicarello (Via Volterrana).
 
 ---
 

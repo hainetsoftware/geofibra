@@ -373,10 +373,16 @@ class TestSnapshot10Survey(unittest.TestCase):
         self.assertEqual(stagno_co["xgs_pon_activated_on"], "2026-12-07")
         self.assertTrue(current["metadata"]["commercial_availability"]["areas"]["Stagno"]["xgs_pon"])
 
-        # Vicarello Maxi ARLO 384 & link
+        # Vicarello Maxi ARLO 384, LIVOITA0065/0066 & link
         vic_arlo = features["0183371C5543A05D6F10"]["properties"]
         self.assertEqual((vic_arlo["category"], vic_arlo["frazione"], vic_arlo["cabinet_model"]),
                          ("arlo", "Vicarello", "Maxi ARLO 384"))
+        self.assertEqual(vic_arlo["wholesale"]["element_id"], "LIVOITA0065")
+        self.assertEqual(vic_arlo["wholesale"]["availability_date"], "2026-12-07")
+        wholesale = current["metadata"]["wholesale_records"]
+        self.assertEqual(len(wholesale), 10)
+        self.assertEqual(wholesale["LIVOITA0066"]["acl"], "58601M")
+        self.assertEqual(wholesale["LIVOITA0066"]["availability_date"], "2026-12-14")
         self.assertEqual(features["0F7AC2521E43A0A470E7"]["properties"]["status"], "completato")
         self.assertIn("Mortaiolo", features["086A77D7C1419DA6C13B"]["properties"]["description"])
 

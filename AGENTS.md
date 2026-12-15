@@ -58,7 +58,7 @@ Keep field evidence, ordinance validity, and wholesale availability separate. Th
 
 1. Archive the new KML under `data/kml_snapshots/`. Compare it to the previous snapshot by Placemark ID, geometry, name, and style. Record additions, removals, geometry changes, and field observations in `CHANGELOG_DATI.md`.
 2. Cross-reference trench features with `data/ordinanze/ordinanze.json` and the source PDF. Record the authorization window separately from survey dates and observed progress.
-3. Enrich ARLO pins with verified wholesale metadata from `data/wholesale/`. Preserve the Element ID (`LIVOITA...`), ACL code, and availability date.
+3. Enrich ARLO pins with verified wholesale metadata from `data/wholesale/`. Preserve the Element ID (`LIVOITA...`), ACL code, and availability date. Current municipal total (`ELENCO_CRO_CNO_SOLO_COLLSALVETTI_20261214.csv`): **10 active CROs** (**7** under ACL `58601M` covering Collesalvetti Capoluogo + Vicarello, **3** under ACL `58602A` covering Stagno). Vicarello CROs (`LIVOITA0065` bound to Case Rosa Maxi ARLO 384 `0183371C5543A05D6F10`, and `LIVOITA0066` awaiting cabinet placement in northern/central Vicarello) are logically parented under ACL `58601M` in FiberCop's wholesale registry while physically transiting via *Centrale di Frazione Vicarello* on Via Volterrana.
 4. Update the parser's default source and survey date when promoting a new snapshot. Run the pipeline from the repository root and commit source changes alongside their generated outputs.
 
    ```bash
