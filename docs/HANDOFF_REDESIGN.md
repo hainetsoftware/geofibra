@@ -124,6 +124,6 @@ La dashboard usa la palette chiara di FWA Map Italia in `css/app.css`. Le emoji 
 ## 7. Cosa NON va Modificato o Rotto
 
 - **Non inventare ordinanze o date:** Consultare l’indice corrente per distinguere gli atti collegati dalle corrispondenze per strada.
-- **Conteggi di Snapshot 9:** I dati ufficiali della rete sono 96 feature, 25,275 km, 37 apparati comunali (+1 esterno; 48 è il numero dei *punti*, non degli apparati). I conteggi sono in `data/stats.json` (generato da `scripts/compute_stats.py`). Qualsiasi modifica deve passare dalla rigenerazione deterministica tramite `scripts/kml_to_geojson.py`.
+- **Conteggi di Snapshot 10:** I dati ufficiali della rete sono 110 feature, 27,361 km, 38 apparati comunali (+1 esterno; 50 è il numero dei *punti*, non degli apparati). I conteggi sono in `data/stats.json` (generato da `scripts/compute_stats.py`). Qualsiasi modifica deve passare dalla rigenerazione deterministica tramite `scripts/kml_to_geojson.py`.
 - **Non rompere il pulsante di download Excel:** In `index.html` il pulsante di download ha selettore `a[href="data/rete_ftth_collesalvetti.xlsx"][download]` nella vista Dati del rilievo e punta al percorso relativo `data/rete_ftth_collesalvetti.xlsx`.
 - **Non rimuovere la doppia numerazione delle ordinanze:** Polizia Municipale e Registro Generale del Comune sono due numerazioni distinte e necessarie per la trasparenza civica.

@@ -3,7 +3,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![GIS: Leaflet 1.9.4](https://img.shields.io/badge/GIS-Leaflet%201.9.4-brightgreen.svg)](https://leafletjs.com/)
-[![Data: Snapshot 8](https://img.shields.io/badge/Data-Snapshot%208%20(20%2F11%2F2026)-orange.svg)](#-official-data--metrics-snapshot-8)
+[![Data: Snapshot 10](https://img.shields.io/badge/Data-Snapshot%2010%20(15%2F12%2F2026)-orange.svg)](#-official-data--metrics-snapshot-10)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Active-success.svg)](#-deployment-on-github-pages)
 
 ---
@@ -22,7 +22,7 @@ The initiative provides transparency for local citizens regarding street excavat
 ## 📑 Table of Contents
 
 1. [Key Features](#-key-features)
-2. [Official Data & Metrics (Snapshot 8)](#-official-data--metrics-snapshot-8)
+2. [Official Data & Metrics (Snapshot 10)](#-official-data--metrics-snapshot-10)
 3. [Municipal Decrees & Works Tracker](#-municipal-decrees--works-tracker)
 4. [The Technical & Educational Wiki](#-the-technical--educational-wiki)
 5. [Repository Architecture](#-repository-architecture)
@@ -59,31 +59,32 @@ The initiative provides transparency for local citizens regarding street excavat
 
 ---
 
-## 📊 Official Data & Metrics (Snapshot 8)
+## 📊 Official Data & Metrics (Snapshot 10)
 
-All metrics are deterministically computed from the official geospatial survey **Snapshot 8 (20/11/2026)**:
+All metrics are deterministically computed from the official geospatial survey **Snapshot 10 (15/12/2026)**:
 
 | Category | Quantity | Details / Notes |
 |---|:---:|---|
-| **Total Geospatial Features** | **96** | 48 point elements, 44 line traces, 4 area polygons |
-| **Total Mapped Route Length** | **25.275 km** | Cumulative length of microtrenches and backbone lines |
+| **Total Geospatial Features** | **110** | 50 point elements, 50 line traces, 10 area polygons |
+| **Total Mapped Route Length** | **27.361 km** | Cumulative length of residential microtrenches, Estracom B2B trenches, and backbone lines |
 
 <!-- AUTO-STATS:BEGIN equipment -->
-Equipment = a surveyed network point (ARL/ARLO cabinet or central office). Lines, polygons and infrastructure points are not equipment. Of the 48 points in the snapshot, 38 are equipment (37 inside the municipality + 1 outside it) and the remaining points (10) are excluded.
+Equipment = a surveyed network point (ARL/ARLO cabinet or central office). Lines, polygons and infrastructure points are not equipment. Of the 50 points in the snapshot, 39 are equipment (38 inside the municipality + 1 outside it) and the remaining points (11) are excluded.
 
 | Equipment type | GIS category | Quantity | Notes |
 |---|---|:---:|---|
 | **Copper cabinet (ARL)** | `arl` | **24** | |
-| **Optical cabinet (ARLO)** | `arlo` | **6** | |
-| *Total cabinets (ARL + ARLO)* | | *30* | |
+| **Optical cabinet (ARLO)** | `arlo` | **7** | |
+| *Total cabinets (ARL + ARLO)* | | *31* | |
 | **Municipal central office** | `centrale_comunale` | **1** | |
 | **Fraction central offices** | `centrale_frazione` | **6** | |
-| **Total equipment within the municipality** | | **37** | |
+| **Total equipment within the municipality** | | **38** | |
 | Equipment outside the municipality (not included in the total): Centrale Feeder (Livorno Nord) | `centrale_feeder` | 1 | outside the municipal territory |
 | Non-equipment points (excluded from the count): Coppia di fibre | `materials_depot` | 1 | infrastructure point, not equipment |
 | Non-equipment points (excluded from the count): Coppie di corrugati scoperti | `infrastruttura` | 1 | infrastructure point, not equipment |
 | Non-equipment points (excluded from the count): Coppie di fibre | `materials_depot` | 1 | infrastructure point, not equipment |
 | Non-equipment points (excluded from the count): Coppie di fibre | `materials_depot` | 1 | infrastructure point, not equipment |
+| Non-equipment points (excluded from the count): Pozzetto SIP | `legacy_manhole` | 1 | infrastructure point, not equipment |
 | Non-equipment points (excluded from the count): Pozzetto SIP | `legacy_manhole` | 1 | infrastructure point, not equipment |
 | Non-equipment points (excluded from the count): Pozzetto SIP | `legacy_manhole` | 1 | infrastructure point, not equipment |
 | Non-equipment points (excluded from the count): Pozzetto SIP | `legacy_manhole` | 1 | infrastructure point, not equipment |
@@ -97,15 +98,15 @@ Equipment = a surveyed network point (ARL/ARLO cabinet or central office). Lines
 <!-- AUTO-STATS:BEGIN frazioni -->
 | Fraction | Equipment | ARLO | ARL | Central offices | Routes (km) | Share % km |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Stagno** | 11 | 4 | 6 | 1 | 10.535 km | 41.7% |
-| **Collesalvetti** | 10 | 2 | 7 | 1 | 4.233 km | 16.7% |
-| **Vicarello** | 9 | 0 | 8 | 1 | 0.512 km | 2.0% |
+| **Stagno** | 11 | 4 | 6 | 1 | 10.535 km | 38.5% |
+| **Collesalvetti** | 10 | 2 | 7 | 1 | 6.307 km | 23.1% |
+| **Vicarello** | 10 | 1 | 8 | 1 | 0.524 km | 1.9% |
 | **Guasticce** | 4 | 0 | 3 | 1 | 0.000 km | 0.0% |
 | **Nugola** | 1 | 0 | 0 | 1 | 0.000 km | 0.0% |
 | **Parrana San Martino** | 1 | 0 | 0 | 1 | 0.000 km | 0.0% |
 | **Parrana San Giusto** | 1 | 0 | 0 | 1 | 0.000 km | 0.0% |
-| **Other / unassigned** | 0 | 0 | 0 | 0 | 9.995 km | 39.5% |
-| **Total** | 37 | 6 | 24 | 7 | 25.275 km | 100.0% |
+| **Other / unassigned** | 0 | 0 | 0 | 0 | 9.995 km | 36.5% |
+| **Total** | 38 | 7 | 24 | 7 | 27.361 km | 100.0% |
 
 *Equipment is counted per fraction inside the municipality only; route km also include the INFRATEL BUL backbone and routes with no fraction (`Altro`).*
 <!-- AUTO-STATS:END frazioni -->

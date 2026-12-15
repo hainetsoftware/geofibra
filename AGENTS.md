@@ -28,9 +28,21 @@
 
 - `planned` — Authorized by ordinance and awaiting physical works.
 - `executive_design` — Spray markings on tarmac, conduit validation, or Fender reels staged on site. Use `staged_for_digging` in `cantiere.stato_base` when field observations confirm staging for excavation.
+- `in_progress` / `planned_unverified` — Active or mapped B2B / civil rollout (e.g., Estracom in Z.I. La Chiusa).
 - `civil_works_done` — Microtrenching complete, subducts installed, and temporary white mortar applied.
-- `splicing_blowing` — Cable blowing into subducts, PTE installation, and optical fusion splicing.
+- `asphalt_restored` — Temporary mortar replaced with permanent bituminous asphalt paving (verified in Collesalvetti Capoluogo on `2026-12-10`).
+- `splicing_blowing` — Cable blowing into subducts, PTE installation, and optical fusion splicing (e.g., Circet Italia inside `LIVOITA0061`).
 - `completed` — Wholesale CRO marked `ATTIVO` by FiberCop, with pre-order availability indicated by “In arrivo” where observed.
+
+### Network Segment Taxonomy (`network_segment`)
+
+Every feature in `data/network_data.json` and `public/data/network_data.json` carries `properties.network_segment`:
+
+- `ftth_residential` — Mass-market residential FTTH (FiberCop / Fastweb ARLO cabinets, trenches, PTE drops, residential coverage/non-coverage polygons).
+- `ftth_commercial` — Commercial / Industrial B2B FTTH (Estracom Z.I. La Chiusa trenches and industrial zone polygons `Z.I. "La Chiusa"`, `Z.I. "Stagno"`, `Z.I. "Ex C.M.F."`).
+- `ftth_institutional` — Public tenders (`rete_scuole`, `rete_sanita`).
+- `backbone_transport` — Inter-exchange and BUL backbones (`infratel`, `tratta_backbone`).
+- `passive_support` — Central offices (`centrale_*`), copper `arl` cabinets, legacy `SIP`/`Telecom` manholes, and material depots.
 
 Keep field evidence, ordinance validity, and wholesale availability separate. The lifecycle above describes the domain. The current parser and UI also use legacy codes such as `completato` for civil works. Check existing filters and exports before changing emitted codes.
 
@@ -40,7 +52,7 @@ Keep field evidence, ordinance validity, and wholesale availability separate. Th
 - Trench routes use `linesPane` at z-index 450. Use non-bubbling click events and stop propagation with `L.DomEvent.stopPropagation(e)`.
 - Cabinet pins (ARLO, ARL, and centrali) use `markersPane` at z-index 600.
 - When a trench overlaps a coverage polygon, clicking the trench must open the trench's inspection popup. Clicking exposed coverage opens the polygon popup.
-- Executive-design routes use blue (`#007cf5`) by default. Use yellow (`#ffd700`) for routes with field evidence that they are staged for digging and excavation has yet to begin (`cantiere.stato_base = staged_for_digging`). In Snapshot 7 this applies to the four `Cantiere 2 PROG. ESECUTIVA` routes in Collesalvetti. Google Earth can regenerate or share managed style IDs across categories. Classify the route and apply its worksite status before assigning the map color.
+- Executive-design routes use blue (`#007cf5`) by default. Use yellow (`#ffd700`) for routes with field evidence that they are staged for digging and excavation has yet to begin (`cantiere.stato_base = staged_for_digging`). Industrial zone polygons and Estracom B2B trenches use magenta (`#de37ff`). Google Earth can regenerate or share managed style IDs across categories. Classify the route and apply its worksite status before assigning the map color.
 
 ## 5. Development Workflow
 
