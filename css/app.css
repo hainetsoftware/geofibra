@@ -606,6 +606,11 @@ ul.map-results {
     flex-shrink: 0;
 }
 
+.sidebar-toolbar .ui-button {
+    border-radius: var(--radius-pill);
+    padding: 5px 12px;
+}
+
 .sidebar-content {
     flex: 1;
     min-height: 0;
@@ -1212,6 +1217,45 @@ dl.survey-stats {
     background: var(--inner-surface);
     border: var(--divider);
     border-radius: var(--radius-card);
+}
+
+.legend-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding-bottom: 6px;
+    border-bottom: var(--divider);
+}
+
+.legend-header strong {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-primary);
+}
+
+.legend-close-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border: var(--divider);
+    border-radius: var(--radius-pill);
+    background: var(--inner-surface-elevated);
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+    transition: background 140ms ease, color 140ms ease;
+}
+
+.legend-close-btn:hover {
+    background: var(--inner-surface-subtle);
+    color: var(--text-primary);
 }
 
 .legend-groups section + section {

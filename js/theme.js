@@ -112,6 +112,12 @@
             const themeBtn = event.target.closest('[data-theme-toggle]');
             if (themeBtn) {
                 applyTheme(getTheme() === 'dark' ? 'light' : 'dark');
+                return;
+            }
+            const closeLegendBtn = event.target.closest('[data-close-legend]');
+            if (closeLegendBtn) {
+                const details = closeLegendBtn.closest('details');
+                if (details) details.open = false;
             }
         });
     });
