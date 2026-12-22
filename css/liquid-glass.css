@@ -265,21 +265,37 @@ html {
   font-family: var(--font-mono);
 }
 
-/* Subtle Custom Scrollbars matching Dark/Light Glass Surfaces */
+/* Subtle Custom Scrollbars matching Dark/Light Glass Surfaces
+   Inset track margin keeps thumbs neatly inside rounded card/drawer corners */
 .geo-app *::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 10px;
+  height: 10px;
 }
 
 .geo-app *::-webkit-scrollbar-track {
   background: transparent;
+  margin-block: 12px;
+  margin-inline: 12px;
 }
 
 .geo-app *::-webkit-scrollbar-thumb {
-  background: rgba(148, 163, 184, 0.28);
+  background-color: rgba(148, 163, 184, 0.34);
   border-radius: 9999px;
+  border: 3px solid transparent;
+  background-clip: content-box;
 }
 
 .geo-app *::-webkit-scrollbar-thumb:hover {
-  background: rgba(148, 163, 184, 0.48);
+  background-color: rgba(148, 163, 184, 0.56);
+}
+
+.geo-app *::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .geo-app * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(148, 163, 184, 0.38) transparent;
+  }
 }

@@ -48,6 +48,13 @@
             </div>
             <section id="map-explore" class="explore-view" aria-label="Ricerca e filtri">
                 <div class="explore-controls">
+                    <button type="button" class="proximity-promo" data-open-proximity>
+                        <span class="proximity-promo-top">
+                            <span class="proximity-promo-title"><span class="emoji" aria-hidden="true">📍</span> Cerca per indirizzo</span>
+                            <span class="new-badge">NEW</span>
+                        </span>
+                        <span class="proximity-promo-sub">Scopri ARLO, tratte e copertura più vicini a casa tua</span>
+                    </button>
                     <h2>Esplora la rete</h2>
                     <label for="search-elements">Cerca sulla mappa</label>
                     <div class="search-field">
@@ -160,7 +167,7 @@
                 <button type="button" id="toggle-map-sidebar" class="ui-button" aria-controls="map-sidebar" aria-expanded="true"><span class="emoji" aria-hidden="true">🔎</span> <span>Nascondi pannello</span></button>
                 <span class="map-ctrl-sep" aria-hidden="true"></span>
                 <div class="map-toolbar-actions">
-                    <button type="button" id="open-proximity" class="ui-button" aria-controls="proximity-panel"><span class="emoji" aria-hidden="true">📍</span> Vicino a</button>
+                    <button type="button" id="open-proximity" class="ui-button is-new-feature" data-open-proximity aria-controls="proximity-panel"><span class="emoji" aria-hidden="true">📍</span> Vicino a <span class="new-badge">NEW</span></button>
                     <button type="button" id="open-survey" class="ui-button" aria-controls="telemetry-panel"><span class="emoji" aria-hidden="true">📊</span> Dati</button>
                     <fieldset id="map-basemap" class="basemap-picker">
                         <legend class="sr-only">Sfondo della mappa</legend>

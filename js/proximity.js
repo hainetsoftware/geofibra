@@ -436,7 +436,7 @@
     }
 
     function initProximity() {
-        const openBtn = document.getElementById('open-proximity');
+        const openBtns = document.querySelectorAll('[data-open-proximity]');
         const form = document.getElementById('proximity-form');
         const input = document.getElementById('proximity-address-input');
         const pickBtn = document.getElementById('proximity-pick-map');
@@ -444,14 +444,14 @@
 
         if (!form || !input) return;
 
-        if (openBtn) {
-            openBtn.addEventListener('click', () => {
+        openBtns.forEach((btn) => {
+            btn.addEventListener('click', () => {
                 if (typeof window.showSidebarView === 'function') {
                     window.showSidebarView('proximity-panel');
                 }
                 input.focus();
             });
-        }
+        });
 
         form.addEventListener('submit', (e) => {
             e.preventDefault();
