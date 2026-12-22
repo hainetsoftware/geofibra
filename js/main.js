@@ -154,6 +154,7 @@ function initApp() {
 
     initMap();
     initMapControls();
+    if (typeof window.initProximity === 'function') window.initProximity();
     updateTelemetry();
 
     const tracker = document.getElementById('modal-cantieri');

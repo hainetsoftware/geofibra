@@ -687,9 +687,191 @@ ul.map-results {
 .sidebar-content code {
     font-family: var(--font-mono);
     font-size: 11px;
-    padding: 1px 4px;
-    border-radius: 4px;
+    padding: 1px 5px;
+    border-radius: 6px;
     background: var(--inner-surface-elevated);
+}
+
+/* ==========================================================================
+   Proximity Lookup (#proximity-panel) — Flat tonal cards inside drawer
+   ========================================================================== */
+
+#map.is-picking-point {
+    cursor: crosshair;
+}
+
+.proximity-pin-icon {
+    background: transparent;
+    border: none;
+}
+
+.proximity-pin {
+    display: block;
+    width: 18px;
+    height: 18px;
+    border-radius: 9999px;
+    background: var(--isp-accent);
+    border: 3px solid #ffffff;
+    box-shadow: 0 0 0 5px rgba(56, 189, 248, 0.35), 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.proximity-form {
+    display: flex;
+    gap: 6px;
+    align-items: stretch;
+}
+
+.proximity-form input[type="search"] {
+    flex: 1;
+    min-width: 0;
+}
+
+.proximity-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.proximity-actions .ui-button {
+    border-radius: var(--radius-pill);
+    min-height: 26px;
+    padding: 3px 10px;
+    font-size: 11px;
+}
+
+.proximity-chip {
+    background: var(--inner-surface-subtle);
+    color: var(--text-secondary);
+}
+
+.proximity-status {
+    font-size: 11.5px;
+    color: var(--text-muted);
+    padding: 6px 10px;
+    border-radius: var(--radius-ctrl);
+    background: var(--inner-surface-subtle);
+    border: var(--divider);
+}
+
+.proximity-status.is-error {
+    background: var(--tone-err-bg);
+    color: var(--tone-err-ink);
+    border-color: rgba(239, 68, 68, 0.28);
+}
+
+.proximity-results {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.proximity-card {
+    background: var(--inner-surface-subtle);
+    border: var(--divider);
+    border-radius: var(--radius-card);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.proximity-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-secondary);
+}
+
+.proximity-origin-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.proximity-origin-coords {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.proximity-badge {
+    display: inline-flex;
+    align-self: flex-start;
+    padding: 3px 9px;
+    border-radius: var(--radius-pill);
+    font-size: 11px;
+    font-weight: 650;
+    background: var(--tone-neutral-bg);
+    color: var(--tone-neutral-ink);
+}
+
+.proximity-badge.ok {
+    background: var(--tone-ok-bg);
+    color: var(--tone-ok-ink);
+}
+
+.proximity-badge.warn {
+    background: var(--tone-warn-bg);
+    color: var(--tone-warn-ink);
+}
+
+.proximity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.proximity-item {
+    width: 100%;
+    text-align: left;
+    border: var(--divider);
+    border-radius: var(--radius-ctrl);
+    padding: 8px 10px;
+    background: var(--inner-surface-elevated);
+    color: var(--text-primary);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    transition: background 140ms ease, border-color 140ms ease;
+}
+
+.proximity-item:hover {
+    border-color: var(--focus-ring);
+}
+
+.proximity-item-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.proximity-item-name {
+    font-size: 12px;
+    font-weight: 650;
+    overflow-wrap: anywhere;
+}
+
+.proximity-dist {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--focus-ring);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.proximity-item-meta {
+    font-size: 11px;
+    color: var(--text-secondary);
+}
+
+.proximity-clear-btn {
+    border-radius: var(--radius-pill);
+    align-self: flex-start;
 }
 
 dl.survey-stats {
@@ -768,9 +950,9 @@ dl.survey-stats {
     border: none;
     background: transparent;
     color: var(--text-primary);
-    border-radius: var(--radius-shell-btn);
-    min-height: 30px;
-    padding: 5px 9px;
+    border-radius: var(--radius-pill);
+    min-height: 32px;
+    padding: 0 10px;
     font-size: 11.5px;
     font-weight: 600;
     white-space: nowrap;
@@ -848,10 +1030,10 @@ dl.survey-stats {
 
 /* Reposition & style Leaflet Zoom Control as sibling Liquid Glass pill */
 .leaflet-top.leaflet-right .leaflet-control-zoom {
-    margin-top: 72px;
+    margin-top: 80px;
     margin-right: 16px;
     border: none;
-    border-radius: 16px;
+    border-radius: var(--radius-shell);
     overflow: hidden;
     background: var(--glass-fill);
     backdrop-filter: var(--glass-blur);
@@ -933,7 +1115,7 @@ dl.survey-stats {
     border: none;
     background: transparent;
     border-radius: var(--radius-shell-btn);
-    padding: 5px 11px;
+    padding: 5px 12px;
     font-size: 11.5px;
     font-weight: 600;
     color: var(--text-primary);
@@ -1480,9 +1662,9 @@ dl.survey-stats {
         width: auto;
         max-width: none;
         height: 44px;
-        padding: 0 8px;
+        padding: 0 6px;
         justify-content: space-between;
-        border-radius: 16px;
+        border-radius: var(--radius-pill);
     }
 
     .leaflet-top.leaflet-right .leaflet-control-zoom {

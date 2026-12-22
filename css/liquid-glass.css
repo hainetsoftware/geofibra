@@ -63,10 +63,10 @@
   --radius-card: 16px;
   --radius-ctrl: 8px;
   --radius-shell: 20px;
-  --radius-shell-btn: 14px;
-  --radius-seg: 12px;
-  --radius-seg-btn: 10px;
-  --radius-input: 10px;
+  --radius-shell-btn: 16px;
+  --radius-seg: 9999px;
+  --radius-seg-btn: 9999px;
+  --radius-input: 8px;
 
   color-scheme: dark;
 }

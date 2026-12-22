@@ -131,6 +131,28 @@
                     <div id="survey-commercial-availability"></div>
                 </div>
             </section>
+            <section id="proximity-panel" class="sidebar-view" aria-labelledby="proximity-heading" hidden>
+                <div class="sidebar-toolbar">
+                    <button type="button" class="ui-button" data-back-to-map-results><span class="emoji" aria-hidden="true">↩️</span> Torna ai risultati</button>
+                </div>
+                <div class="sidebar-content proximity-content">
+                    <h2 id="proximity-heading" tabindex="-1">Infrastrutture più vicine</h2>
+                    <p class="muted">Inserisci un indirizzo nel Comune di Collesalvetti per trovare ARLO, tratte, centrali e copertura più vicini.</p>
+                    <form id="proximity-form" class="proximity-form">
+                        <label for="proximity-address-input" class="sr-only">Indirizzo a Collesalvetti</label>
+                        <input id="proximity-address-input" type="search" placeholder="Es. Via Roma 10, Collesalvetti…" autocomplete="street-address">
+                        <button type="submit" class="ui-button primary">Cerca</button>
+                    </form>
+                    <div class="proximity-actions">
+                        <button type="button" id="proximity-pick-map" class="ui-button" aria-pressed="false">Punto su mappa</button>
+                        <button type="button" class="ui-button proximity-chip" data-proximity-example="Via Roma, Collesalvetti">Via Roma</button>
+                        <button type="button" class="ui-button proximity-chip" data-proximity-example="Via Aurelia, Stagno">Stagno</button>
+                        <button type="button" class="ui-button proximity-chip" data-proximity-example="Via Giovanni Falcone, Vicarello">Vicarello</button>
+                    </div>
+                    <p id="proximity-status" class="proximity-status" role="status">Inserisci un indirizzo oppure clicca un punto sulla mappa.</p>
+                    <div id="proximity-results" class="proximity-results"></div>
+                </div>
+            </section>
         </aside>
 
         <section class="map-workspace" aria-label="Cartografia">
@@ -138,7 +160,8 @@
                 <button type="button" id="toggle-map-sidebar" class="ui-button" aria-controls="map-sidebar" aria-expanded="true"><span class="emoji" aria-hidden="true">🔎</span> <span>Nascondi pannello</span></button>
                 <span class="map-ctrl-sep" aria-hidden="true"></span>
                 <div class="map-toolbar-actions">
-                    <button type="button" id="open-survey" class="ui-button" aria-controls="telemetry-panel"><span class="emoji" aria-hidden="true">📊</span> Dati del rilievo</button>
+                    <button type="button" id="open-proximity" class="ui-button" aria-controls="proximity-panel"><span class="emoji" aria-hidden="true">📍</span> Vicino a</button>
+                    <button type="button" id="open-survey" class="ui-button" aria-controls="telemetry-panel"><span class="emoji" aria-hidden="true">📊</span> Dati</button>
                     <fieldset id="map-basemap" class="basemap-picker">
                         <legend class="sr-only">Sfondo della mappa</legend>
                         <label><input type="radio" name="basemap" value="topo" checked><span><span class="emoji" aria-hidden="true">🗺️</span> OSM</span></label>
@@ -266,7 +289,7 @@
                         'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',
                         'sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo='
                     );
-                    for (const src of ['data', 'stats', 'cantieri_tracker', 'map', 'telemetry', 'main']) {
+                    for (const src of ['data', 'stats', 'cantieri_tracker', 'map', 'telemetry', 'proximity', 'main']) {
                         await loadScript('js/' + src + '.js');
                     }
                     if (!loading.hidden) throw new Error('La mappa non è stata inizializzata.');

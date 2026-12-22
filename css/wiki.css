@@ -244,7 +244,7 @@ html[data-theme="light"] .geo-app.wiki-page {
     padding: 0.85em 1.1em;
     border-left: 3px solid var(--isp-accent);
     background: var(--accent-light);
-    border-radius: 0 var(--radius-ctrl) var(--radius-ctrl) 0;
+    border-radius: 0 var(--radius-card) var(--radius-card) 0;
 }
 
 .wiki-prose blockquote > :last-child {
@@ -260,7 +260,7 @@ html[data-theme="light"] .geo-app.wiki-page {
 .wiki-prose code {
     font-family: var(--font-mono);
     padding: 0.12em 0.35em;
-    border-radius: 5px;
+    border-radius: 6px;
     background: var(--inner-surface-elevated);
     font-size: 0.88em;
     color: var(--text-primary);
