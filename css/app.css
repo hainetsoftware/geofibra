@@ -151,8 +151,8 @@ html[data-theme="dark"] .geo-app:has(#map-basemap input[value="topo"]:checked) #
     left: 16px;
     z-index: 1030;
     height: 52px;
-    width: auto;
-    max-width: min(460px, calc(100vw - 32px));
+    width: fit-content;
+    max-width: calc(100vw - 32px);
     border-radius: var(--radius-pill);
     padding: 0 8px 0 14px;
     display: flex;
@@ -170,6 +170,8 @@ html[data-theme="dark"] .geo-app:has(#map-basemap input[value="topo"]:checked) #
     letter-spacing: -0.01em;
     white-space: nowrap;
     flex-shrink: 0;
+    position: relative;
+    z-index: 2;
 }
 
 .brand-mark {
@@ -200,8 +202,10 @@ html[data-theme="dark"] .geo-app:has(#map-basemap input[value="topo"]:checked) #
 .site-header nav {
     display: inline-flex;
     align-items: center;
-    gap: 3px;
+    gap: 2px;
     flex-shrink: 0;
+    position: relative;
+    z-index: 2;
 }
 
 .site-header nav .ui-button {
@@ -214,6 +218,7 @@ html[data-theme="dark"] .geo-app:has(#map-basemap input[value="topo"]:checked) #
     font-size: 11.5px;
     font-weight: 600;
     white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .site-header nav .ui-button:hover {
@@ -736,18 +741,27 @@ dl.survey-stats {
     top: 16px;
     right: 16px;
     z-index: 1020;
-    border-radius: var(--radius-shell);
-    padding: 6px;
+    height: 52px;
+    border-radius: var(--radius-pill);
+    padding: 0 8px;
     display: flex;
     align-items: center;
     gap: 4px;
-    max-width: calc(100vw - 448px);
+    width: fit-content;
+    max-width: calc(100vw - 32px);
 }
 
 .map-toolbar-actions {
     display: flex;
     align-items: center;
     gap: 4px;
+    position: relative;
+    z-index: 2;
+}
+
+.map-toolbar > * {
+    position: relative;
+    z-index: 2;
 }
 
 .map-toolbar .ui-button {
@@ -1017,38 +1031,64 @@ dl.survey-stats {
 
 /* ==========================================================================
    5. Native Dialogs (#modal-cantieri, #archivio-atti, #archivio-pdf)
-      Outer shell uses tonal surface + crisp rim, inner cards are flat tonal
+      Outer shell uses true Liquid Glass; inner cards are flat tonal (no nesting)
    ========================================================================== */
 
 .archivio-dialog {
     padding: 0;
     color: var(--text-primary);
-    background: var(--canvas-bg);
-    border: var(--divider);
+    background: var(--glass-fill);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: none;
     box-shadow: var(--glass-shadow);
+    text-shadow: var(--clear-scrim);
     border-radius: var(--radius-drawer);
     overflow: hidden;
+    isolation: isolate;
+}
+
+.archivio-dialog::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    border-radius: inherit;
+    background: var(--specular-gradient);
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+    z-index: 1;
 }
 
 .archivio-dialog::backdrop {
     background: var(--modal-backdrop);
-    backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
 }
 
 .tracker-dialog {
-    width: min(64rem, calc(100% - 24px));
-    max-height: calc(100dvh - 24px);
+    position: fixed;
+    inset: 0;
+    width: min(64rem, calc(100% - 32px));
+    max-height: calc(100dvh - 32px);
     margin: auto;
 }
 
 #archivio-atti {
-    inset: 12px 12px 12px auto;
+    position: fixed;
+    inset: 16px 16px 16px auto;
     margin: 0;
-    width: min(46rem, calc(100% - 24px));
+    width: min(46rem, calc(100% - 32px));
     max-width: 100%;
-    height: calc(100dvh - 24px);
-    max-height: calc(100dvh - 24px);
+    height: calc(100dvh - 32px);
+    max-height: calc(100dvh - 32px);
 }
 
 .archivio-dialog[open] {
@@ -1057,6 +1097,8 @@ dl.survey-stats {
 }
 
 #archivio-pdf {
+    position: fixed;
+    inset: 0;
     margin: auto;
     width: min(68rem, 96vw);
     height: 92dvh;
@@ -1070,7 +1112,9 @@ dl.survey-stats {
     gap: 12px;
     padding: 14px 18px;
     border-bottom: var(--divider);
-    background: var(--inner-surface);
+    background: transparent;
+    position: relative;
+    z-index: 2;
 }
 
 .archivio-dialog h2 {
@@ -1089,6 +1133,8 @@ dl.survey-stats {
     min-height: 0;
     border: 0;
     background: var(--inner-surface-elevated);
+    position: relative;
+    z-index: 2;
 }
 
 #archivio-pdf header a {
@@ -1097,9 +1143,12 @@ dl.survey-stats {
 
 .archivio-scroll {
     overflow: auto;
-    padding: clamp(12px, 2.5vw, 20px);
+    padding: 14px;
     flex: 1;
     min-height: 0;
+    position: relative;
+    z-index: 2;
+    text-shadow: none;
 }
 
 .geo-app .tracker-intro {
@@ -1399,26 +1448,21 @@ dl.survey-stats {
 }
 
 /* ==========================================================================
-   6. Responsive Layout — NetScout <= 816px + Mobile Home (< 768px)
+   6. Responsive Layout — Zero overlapping pills across every viewport width
    ========================================================================== */
 
-@media (max-width: 1024px) and (min-width: 768px) {
-    .map-sidebar {
-        width: 340px;
+@media (max-width: 1240px) and (min-width: 768px) {
+    .brand-place {
+        display: none;
     }
 
     .map-footer {
         display: none;
     }
-
-    .map-toolbar {
-        max-width: calc(100vw - 380px);
-        flex-wrap: wrap;
-        justify-content: flex-end;
-    }
 }
 
-@media (max-width: 816px) and (min-width: 768px) {
+/* Stack top bars into two clean full-width floating pills when they would collide */
+@media (max-width: 1179px) and (min-width: 768px) {
     .site-header {
         top: 12px;
         left: 12px;
@@ -1426,20 +1470,45 @@ dl.survey-stats {
         width: auto;
         max-width: none;
         height: 48px;
+        padding: 0 8px 0 14px;
     }
 
     .map-toolbar {
         top: 68px;
         left: 12px;
         right: 12px;
+        width: auto;
         max-width: none;
+        height: 44px;
+        padding: 0 8px;
         justify-content: space-between;
         border-radius: 16px;
     }
 
     .leaflet-top.leaflet-right .leaflet-control-zoom {
-        margin-top: 122px;
+        margin-top: 124px;
         margin-right: 12px;
+    }
+
+    .map-sidebar {
+        top: 124px;
+        left: 12px;
+        width: 340px;
+        height: calc(100vh - 136px);
+        height: calc(100dvh - 136px);
+    }
+}
+
+/* Bottom-sheet drawer on tablet / narrow desktop (768px - 919px) */
+@media (max-width: 919px) and (min-width: 768px) {
+    .site-header nav .ui-button {
+        padding: 0 8px;
+        font-size: 11px;
+    }
+
+    .map-toolbar .ui-button {
+        padding: 4px 7px;
+        font-size: 11px;
     }
 
     .map-sidebar {
@@ -1448,7 +1517,7 @@ dl.survey-stats {
         right: 12px;
         bottom: 12px;
         width: auto;
-        height: min(52dvh, 460px);
+        height: min(50dvh, 440px);
         border-radius: var(--radius-drawer);
     }
 
@@ -1456,8 +1525,7 @@ dl.survey-stats {
         transform: translateY(calc(100% + 24px));
     }
 
-    .map-key,
-    .map-footer {
+    .map-key {
         display: none;
     }
 }

@@ -6,6 +6,20 @@
 .geo-app.wiki-page {
     min-height: 100dvh;
     overflow-y: auto;
+    background:
+        radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.14), transparent 36%),
+        radial-gradient(circle at 88% 18%, rgba(99, 102, 241, 0.12), transparent 38%),
+        radial-gradient(circle at 50% 92%, rgba(14, 165, 233, 0.08), transparent 44%),
+        var(--canvas-bg);
+    background-attachment: fixed;
+}
+
+html[data-theme="light"] .geo-app.wiki-page {
+    background:
+        radial-gradient(circle at 12% 8%, rgba(14, 165, 233, 0.16), transparent 38%),
+        radial-gradient(circle at 88% 18%, rgba(59, 130, 246, 0.12), transparent 40%),
+        var(--canvas-bg);
+    background-attachment: fixed;
 }
 
 .wiki-header {
@@ -22,6 +36,11 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+}
+
+.wiki-header > * {
+    position: relative;
+    z-index: 2;
 }
 
 .wiki-brand,
@@ -72,14 +91,28 @@
     top: 76px;
     max-height: calc(100dvh - 92px);
     overflow: auto;
-    padding: 16px;
-    border: var(--divider);
+    padding: 14px;
     border-radius: var(--radius-drawer);
-    background: var(--inner-surface);
+}
+
+#wiki-sidebar > * {
+    position: relative;
+    z-index: 2;
+}
+
+.wiki-sidebar-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    border-bottom: var(--divider);
+    flex-wrap: wrap;
 }
 
 #wiki-index-heading {
-    margin-bottom: 10px;
+    margin: 0;
     font-size: 11px;
     font-weight: 700;
     text-transform: uppercase;
@@ -127,18 +160,19 @@
 
 #wiki-loading {
     padding: 14px 18px;
-    border: var(--divider);
     border-radius: var(--radius-card);
-    background: var(--inner-surface);
     color: var(--text-secondary);
     font-size: 13px;
 }
 
 #wiki-article-container {
     padding: clamp(18px, 3.5vw, 36px);
-    background: var(--inner-surface);
-    border: var(--divider);
     border-radius: var(--radius-drawer);
+}
+
+#wiki-article-container > * {
+    position: relative;
+    z-index: 2;
 }
 
 .wiki-article-meta {
@@ -364,7 +398,8 @@
 
     #wiki-sidebar {
         display: none;
-        position: static;
+        position: relative;
+        top: auto;
         max-height: min(58dvh, 30rem);
         margin-bottom: 12px;
     }

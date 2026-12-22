@@ -23,15 +23,22 @@
     </header>
 
     <div class="wiki-layout">
-        <aside id="wiki-sidebar" aria-labelledby="wiki-index-heading">
-            <h2 id="wiki-index-heading">Indice della Wiki</h2>
+        <aside id="wiki-sidebar" class="liquid-glass" aria-labelledby="wiki-index-heading">
+            <div class="wiki-sidebar-top">
+                <h2 id="wiki-index-heading">Indice della Wiki</h2>
+                <div class="segmented" role="group" aria-label="Modalità trasparenza vetro">
+                    <button type="button" data-glass-mode-btn="clear" aria-pressed="false">Clear</button>
+                    <button type="button" data-glass-mode-btn="default" class="active" aria-pressed="true">Default</button>
+                    <button type="button" data-glass-mode-btn="tinted" aria-pressed="false">Tinted</button>
+                </div>
+            </div>
             <label for="wiki-search-input" class="sr-only">Cerca nella Wiki</label>
             <input type="search" id="wiki-search-input" placeholder="Cerca una voce…">
             <nav id="wiki-nav-list" aria-label="Voci della Wiki"></nav>
         </aside>
         <main class="wiki-main">
-            <p id="wiki-loading" role="status">Caricamento della voce…</p>
-            <article id="wiki-article-container" hidden>
+            <p id="wiki-loading" class="liquid-glass" role="status">Caricamento della voce…</p>
+            <article id="wiki-article-container" class="liquid-glass" hidden>
                 <div class="wiki-article-meta">
                     <span id="article-category-badge" class="status-tag"></span>
                     <span id="article-updated-date" class="muted"></span>
