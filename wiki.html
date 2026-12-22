@@ -1,20 +1,23 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="it" data-glass-mode="default" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wiki Tecnica Fibra Ottica | Geo Fibra Collesalvetti</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
+    <link rel="stylesheet" href="css/liquid-glass.css">
     <link rel="stylesheet" href="css/app.css">
     <link rel="stylesheet" href="css/wiki.css">
+    <script src="js/theme.js"></script>
     <script src="vendor/marked.min.js"></script>
 </head>
 <body class="geo-app wiki-page">
-    <header class="site-header wiki-header">
-        <a class="wiki-brand" href="wiki.html"><span class="brand-mark">GEO FIBRA</span> <strong>Wiki</strong></a>
+    <header class="site-header wiki-header liquid-glass">
+        <a class="wiki-brand" href="wiki.html"><span class="brand-mark"><span class="brand-dot" aria-hidden="true"></span>GEO FIBRA</span> <strong>Wiki</strong></a>
         <div class="wiki-header-actions">
             <button type="button" id="btn-toggle-sidebar" class="ui-button" aria-controls="wiki-sidebar" aria-expanded="false"><span class="emoji" aria-hidden="true">📖</span> Indice</button>
+            <button type="button" class="ui-button theme-toggle-btn" data-theme-toggle aria-label="Passa al tema chiaro"><span data-theme-label>Light</span></button>
             <a href="index.html" class="ui-button"><span class="emoji" aria-hidden="true">🧭</span> Mappa</a>
         </div>
     </header>

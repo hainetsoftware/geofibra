@@ -1,0 +1,285 @@
+/* ==========================================================================
+   NetScout Liquid Glass Design System (OS 26 / 27 HIG) — Base Tokens
+   Migrated faithfully from /Users/luna/Documents/antigravity/netscout
+   ========================================================================== */
+
+:root {
+  /* Selective Accent: only primary CTA buttons, active tabs/states, and live focus */
+  --isp-accent: #38bdf8;
+  --isp-accent-ink: #04131e;
+
+  /* Neutral Dark Tokens (Default) */
+  --canvas-bg: #080d17;
+  --glass-fill: rgba(20, 25, 34, 0.22);
+  --glass-blur: blur(32px) saturate(190%);
+  --glass-shadow:
+    inset 0 1px 1px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -1px 1px 0 rgba(255, 255, 255, 0.12),
+    0 20px 40px -12px rgba(0, 0, 0, 0.45);
+  --specular-gradient: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.4) 0%,
+    rgba(255, 255, 255, 0.14) 48%,
+    rgba(255, 255, 255, 0.1) 100%
+  );
+  --clear-scrim: none;
+
+  /* Tonal Drawer Content Tokens (solid/tonal, NO nested backdrop-filter) */
+  --inner-surface: rgba(17, 22, 32, 0.78);
+  --inner-surface-elevated: rgba(25, 32, 46, 0.86);
+  --inner-surface-subtle: rgba(255, 255, 255, 0.045);
+  --divider-color: rgba(255, 255, 255, 0.08);
+  --divider: 1px solid var(--divider-color);
+
+  --text-primary: #f8fafc;
+  --text-secondary: rgba(226, 232, 240, 0.74);
+  --text-muted: rgba(148, 163, 184, 0.78);
+  --focus-ring: #93c5fd;
+
+  /* Tonal Semantic States */
+  --tone-ok-bg: rgba(34, 197, 94, 0.14);
+  --tone-ok-ink: #86efac;
+  --tone-warn-bg: rgba(245, 158, 11, 0.16);
+  --tone-warn-ink: #fcd34d;
+  --tone-err-bg: rgba(239, 68, 68, 0.16);
+  --tone-err-ink: #fca5a5;
+  --tone-neutral-bg: rgba(148, 163, 184, 0.14);
+  --tone-neutral-ink: #cbd5e1;
+
+  /* Dialog Backdrop */
+  --modal-backdrop: rgba(4, 8, 16, 0.62);
+
+  /* Motion / Spring Curves */
+  --spring-ease: cubic-bezier(0.22, 1.26, 0.36, 1);
+  --spring-duration: 380ms;
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Concentric Radii (R_inner = R_outer - padding) */
+  --radius-pill: 9999px;
+  --radius-drawer: 28px;
+  --radius-card: 16px;
+  --radius-ctrl: 8px;
+  --radius-shell: 20px;
+  --radius-shell-btn: 14px;
+  --radius-seg: 12px;
+  --radius-seg-btn: 10px;
+  --radius-input: 10px;
+
+  color-scheme: dark;
+}
+
+/* Light Theme Override */
+html[data-theme="light"] {
+  --isp-accent: #0369a1;
+  --isp-accent-ink: #ffffff;
+
+  --canvas-bg: #dbe6f2;
+  --glass-fill: rgba(248, 250, 252, 0.58);
+  --glass-shadow:
+    inset 0 1px 1px 0 rgba(255, 255, 255, 0.72),
+    inset 0 -1px 1px 0 rgba(255, 255, 255, 0.28),
+    0 20px 40px -12px rgba(15, 23, 42, 0.22);
+  --specular-gradient: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.85) 0%,
+    rgba(255, 255, 255, 0.42) 50%,
+    rgba(148, 163, 184, 0.28) 100%
+  );
+
+  --inner-surface: rgba(255, 255, 255, 0.86);
+  --inner-surface-elevated: rgba(241, 245, 249, 0.94);
+  --inner-surface-subtle: rgba(15, 23, 42, 0.045);
+  --divider-color: rgba(0, 0, 0, 0.06);
+  --divider: 1px solid var(--divider-color);
+
+  --text-primary: #0f172a;
+  --text-secondary: rgba(15, 23, 42, 0.72);
+  --text-muted: rgba(51, 65, 85, 0.74);
+  --focus-ring: #0284c7;
+
+  --tone-ok-bg: rgba(22, 163, 74, 0.12);
+  --tone-ok-ink: #15803d;
+  --tone-warn-bg: rgba(217, 119, 6, 0.14);
+  --tone-warn-ink: #b45309;
+  --tone-err-bg: rgba(220, 38, 38, 0.12);
+  --tone-err-ink: #b91c1c;
+  --tone-neutral-bg: rgba(15, 23, 42, 0.07);
+  --tone-neutral-ink: #334155;
+
+  --modal-backdrop: rgba(15, 23, 42, 0.38);
+
+  color-scheme: light;
+}
+
+/* OS 27 Transparency Modes (Dark) */
+html[data-glass-mode="clear"] {
+  --glass-fill: rgba(20, 25, 34, 0.12);
+  --glass-blur: blur(28px) saturate(190%);
+  --clear-scrim: 0 1px 3px rgba(0, 0, 0, 0.65);
+}
+
+html[data-glass-mode="default"] {
+  --glass-fill: rgba(20, 25, 34, 0.22);
+  --glass-blur: blur(32px) saturate(190%);
+  --clear-scrim: none;
+}
+
+html[data-glass-mode="tinted"] {
+  --glass-fill: rgba(20, 25, 34, 0.48);
+  --glass-blur: blur(32px) saturate(190%);
+  --clear-scrim: none;
+}
+
+/* OS 27 Transparency Modes (Light) */
+html[data-theme="light"][data-glass-mode="clear"] {
+  --glass-fill: rgba(248, 250, 252, 0.12);
+  --glass-blur: blur(28px) saturate(190%);
+  --clear-scrim: 0 1px 2px rgba(255, 255, 255, 0.85);
+}
+
+html[data-theme="light"][data-glass-mode="default"] {
+  --glass-fill: rgba(248, 250, 252, 0.58);
+  --glass-blur: blur(32px) saturate(190%);
+  --clear-scrim: none;
+}
+
+html[data-theme="light"][data-glass-mode="tinted"] {
+  --glass-fill: rgba(248, 250, 252, 0.82);
+  --glass-blur: blur(32px) saturate(190%);
+  --clear-scrim: none;
+}
+
+/* Reduced Transparency Override -> Tinted high-legibility fill */
+@media (prefers-reduced-transparency: reduce) {
+  html[data-glass-mode] {
+    --glass-fill: rgba(20, 25, 34, 0.48);
+    --clear-scrim: none;
+  }
+
+  html[data-theme="light"][data-glass-mode] {
+    --glass-fill: rgba(248, 250, 252, 0.82);
+    --clear-scrim: none;
+  }
+}
+
+/* Reduced Motion Override */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --spring-duration: 1ms;
+  }
+}
+
+/* Global Typography & Base Defaults */
+html {
+  background: var(--canvas-bg);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.geo-app {
+  background: var(--canvas-bg);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Liquid Glass Sibling Floating Shell
+   RULE: Apply ONLY to outer floating shells — NEVER nest glass-on-glass. */
+.liquid-glass {
+  position: relative;
+  background: var(--glass-fill);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-shadow);
+  text-shadow: var(--clear-scrim);
+  isolation: isolate;
+}
+
+/* Asymmetric directional specular rim (bright top-left -> soft bottom-right) */
+.liquid-glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background: var(--specular-gradient);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Three-way segmented control (clear | default | tinted) */
+.segmented {
+  display: inline-flex;
+  background: var(--inner-surface);
+  border: var(--divider);
+  border-radius: var(--radius-seg);
+  padding: 2px;
+  gap: 2px;
+}
+
+.segmented button {
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: var(--radius-seg-btn);
+  cursor: pointer;
+  text-transform: capitalize;
+  transition: background 140ms ease, color 140ms ease;
+}
+
+.segmented button:hover:not(:disabled):not(.active) {
+  background: var(--inner-surface-subtle);
+  color: var(--text-primary);
+}
+
+.segmented button.active,
+.segmented button[aria-pressed="true"] {
+  background: var(--inner-surface-elevated);
+  color: var(--text-primary);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14);
+  font-weight: 650;
+}
+
+.segmented button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Shared Mono Utility */
+.mono {
+  font-family: var(--font-mono);
+}
+
+/* Subtle Custom Scrollbars matching Dark/Light Glass Surfaces */
+.geo-app *::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.geo-app *::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.geo-app *::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 9999px;
+}
+
+.geo-app *::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.48);
+}

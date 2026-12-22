@@ -1,27 +1,32 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="it" data-glass-mode="default" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Geo Fibra Collesalvetti | Osservatorio Civico FTTH</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    
+
+    <link rel="stylesheet" href="css/liquid-glass.css">
     <link rel="stylesheet" href="css/app.css">
+    <script src="js/theme.js"></script>
 </head>
 <body class="geo-app">
-    <header class="site-header">
-        <h1><span class="brand-mark">GEO FIBRA</span> <span class="brand-place">Collesalvetti</span></h1>
+    <header class="site-header liquid-glass">
+        <h1><span class="brand-mark"><span class="brand-dot" aria-hidden="true"></span>GEO FIBRA</span> <span class="brand-place">Collesalvetti</span></h1>
         <nav aria-label="Navigazione principale">
             <a class="ui-button desktop-nav" href="index.html" aria-current="page"><span class="emoji" aria-hidden="true">🧭</span> Mappa</a>
             <button class="ui-button desktop-nav" id="btn-open-cantieri" type="button"><span class="emoji" aria-hidden="true">🚧</span> Cantieri <span id="cantieri-count-badge" class="nav-count" hidden></span></button>
-            <button class="ui-button" type="button" data-open-archivio><span class="emoji" aria-hidden="true">🗂️</span> Archivio Atti</button>
+            <button class="ui-button" type="button" data-open-archivio><span class="emoji" aria-hidden="true">🗂️</span> Atti</button>
             <a class="ui-button" href="wiki.html"><span class="emoji" aria-hidden="true">📖</span> Wiki</a>
         </nav>
     </header>
 
     <main id="mobile-blocker" class="mobile-home">
-        <section>
-            <h2>Rete in fibra e lavori stradali</h2>
+        <section class="liquid-glass">
+            <div class="mobile-home-top">
+                <h2>Rete in fibra e lavori stradali</h2>
+                <button type="button" class="ui-button" data-theme-toggle aria-label="Cambia tema"><span data-theme-label>Light</span></button>
+            </div>
             <p>Consulta le ordinanze per via o numero di atto e scopri come funziona la rete FTTH a Collesalvetti.</p>
             <div class="mobile-actions">
                 <button type="button" class="ui-button primary" data-open-archivio><span class="emoji" aria-hidden="true">🗂️</span> Consulta gli atti</button>
@@ -32,7 +37,15 @@
     </main>
 
     <main id="desktop-app-container" class="dashboard">
-        <aside id="map-sidebar" class="map-sidebar" aria-label="Esplorazione della mappa">
+        <aside id="map-sidebar" class="map-sidebar liquid-glass" aria-label="Esplorazione della mappa">
+            <div class="drawer-glass-bar">
+                <span class="drawer-bar-title">Osservatorio FTTH</span>
+                <div class="segmented" role="group" aria-label="Modalità trasparenza vetro">
+                    <button type="button" data-glass-mode-btn="clear" aria-pressed="false">Clear</button>
+                    <button type="button" data-glass-mode-btn="default" class="active" aria-pressed="true">Default</button>
+                    <button type="button" data-glass-mode-btn="tinted" aria-pressed="false">Tinted</button>
+                </div>
+            </div>
             <section id="map-explore" class="explore-view" aria-label="Ricerca e filtri">
                 <div class="explore-controls">
                     <h2>Esplora la rete</h2>
@@ -121,21 +134,24 @@
         </aside>
 
         <section class="map-workspace" aria-label="Cartografia">
-            <div class="map-toolbar">
+            <div class="map-toolbar liquid-glass">
                 <button type="button" id="toggle-map-sidebar" class="ui-button" aria-controls="map-sidebar" aria-expanded="true"><span class="emoji" aria-hidden="true">🔎</span> <span>Nascondi pannello</span></button>
+                <span class="map-ctrl-sep" aria-hidden="true"></span>
                 <div class="map-toolbar-actions">
                     <button type="button" id="open-survey" class="ui-button" aria-controls="telemetry-panel"><span class="emoji" aria-hidden="true">📊</span> Dati del rilievo</button>
                     <fieldset id="map-basemap" class="basemap-picker">
                         <legend class="sr-only">Sfondo della mappa</legend>
-                        <label><input type="radio" name="basemap" value="topo" checked><span><span class="emoji" aria-hidden="true">🗺️</span> OpenStreetMap</span></label>
+                        <label><input type="radio" name="basemap" value="topo" checked><span><span class="emoji" aria-hidden="true">🗺️</span> OSM</span></label>
                         <label><input type="radio" name="basemap" value="satellite"><span><span class="emoji" aria-hidden="true">🛰️</span> Satellite</span></label>
                     </fieldset>
+                    <span class="map-ctrl-sep" aria-hidden="true"></span>
+                    <button type="button" class="ui-button theme-toggle-btn" data-theme-toggle aria-label="Passa al tema chiaro"><span data-theme-label>Light</span></button>
                 </div>
             </div>
             <div class="map-viewport">
                 <div id="map" aria-label="Mappa della rete a Collesalvetti"></div>
-                <p id="map-loading" role="status">Caricamento della mappa…</p>
-                <details class="map-key">
+                <p id="map-loading" class="liquid-glass" role="status">Caricamento della mappa…</p>
+                <details class="map-key liquid-glass">
                     <summary class="ui-button"><span class="emoji" aria-hidden="true">📋</span> Legenda</summary>
                     <div class="legend-groups">
                         <section><h3>Apparati</h3><ul>
@@ -163,7 +179,7 @@
                     </div>
                 </details>
             </div>
-            <footer class="map-footer"><span id="snapshot-nav-label"></span><span>Rilievi civici · Atti pubblici</span></footer>
+            <footer class="map-footer liquid-glass"><span id="snapshot-nav-label"></span><span>Rilievi civici · Atti pubblici</span></footer>
         </section>
     </main>
 
